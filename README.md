@@ -64,10 +64,10 @@ npm run preview  # Preview production build
 
 - **`/admin/login`**: GitHub OAuth sign-in screen (no hardcoded passwords or tokens in client code).
 - **`/admin/mla-import`**: Protected route powered by `GET /api/auth/session`. Supports client-side `.docx` upload via **mammoth** (rejects `.zip` archives with extraction guidance), field mapping, Old vs New diff preview against `src/data/constituencies.json`, `Commit to GitHub` (`POST /api/admin/commit-constituencies`), and fallback `Download constituencies.json`.
-- **Edge Functions (`/functions/api/`)**: Cloudflare Pages Functions compatible (`_lib/auth.js`, `auth/login.js`, `auth/callback.js`, `auth/session.js`, `auth/logout.js`, `admin/commit-constituencies.js`).
+- **Vercel Serverless Functions (`/api/`)**: Native Node.js `(req, res)` handlers (`_lib/auth.js`, `auth/login.js`, `auth/callback.js`, `auth/session.js`, `auth/logout.js`, `admin/commit-constituencies.js`) with `vercel.json` excluding `/api/*` from SPA rewrites.
 
-### Required Serverless Environment Secrets
-Copy `.env.example` and configure these in your Cloudflare Pages dashboard (do **not** prefix with `VITE_`):
+### Required Vercel Environment Variables
+Copy `.env.example` and configure these in **Vercel Project Settings → Environment Variables** (do **not** prefix with `VITE_`):
 - `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET` (GitHub OAuth App callback: `https://<your-domain>/api/auth/callback`)
 - `ADMIN_GITHUB_ALLOWLIST` (comma-separated GitHub usernames, e.g. `vayuora-hue`)
 - `GITHUB_TOKEN` (fine-grained PAT with `Contents: Read and write` on `vayuora-hue/vayuora`)

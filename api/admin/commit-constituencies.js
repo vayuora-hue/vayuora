@@ -1,4 +1,4 @@
-import { getAuthenticatedSession, jsonResponse } from '../_lib/auth.js';
+import { getAuthenticatedSession, sendJson } from '../_lib/auth.js';
 
 const TARGET_PATH = 'src/data/constituencies.json';
 const REQUIRED_STRING_FIELDS = [
@@ -45,59 +45,64 @@ function validateConstituenciesSchema(data) {
   return { valid: true };
 }
 
-function utf8ToBase64(str) {
-  const bytes = new TextEncoder().encode(str);
-  let binary = '';
-  for (let i = 0; i < bytes.length; i += 1) {
-    binary += String.fromCharCode(bytes[i]);
-  }
-  return btoa(binary);
-}
-
 /**
- * POST /api/admin/commit-constituencies
+ * POST /api/admin/commit-constituencies (Vercel Serverless Function)
  * 1. Validates signed HttpOnly session cookie + allowlisted GitHub editor.
  * 2. Validates JSON schema strictly before touching the repository.
- * 3. Reads current file SHA & updates src/data/constituencies.json via GitHub Contents API.
+ * 3. Reads current file SHA & commits src/data/constituencies.json via GitHub Contents API.
  */
-export async function onRequestPost({ request, env }) {
-  // 1. Authenticate & authorize
-  const session = await getAuthenticatedSession(request, env);
-  if (!session) {
-    return jsonResponse({ error: 'Unauthorized: Please sign in with an allowlisted GitHub account.' }, 401);
+export default async function handler(req, res) {
+  if (req.method !== 'POST') {
+    res.setHeader('Allow', 'POST');
+    return sendJson(res, 405, { error: 'Method Not Allowed' });
   }
 
-  if (!env.GITHUB_TOKEN || !env.GITHUB_REPO) {
-    return jsonResponse(
-      { error: 'Server misconfigured: Missing GITHUB_TOKEN or GITHUB_REPO env secret.' },
-      500
-    );
+  // 1. Authenticate & authorize
+  const session = getAuthenticatedSession(req);
+  if (!session) {
+    return sendJson(res, 401, {
+      error: 'Unauthorized: Please sign in with an allowlisted GitHub account.',
+    });
+  }
+
+  const githubToken = process.env.GITHUB_TOKEN;
+  const repo = process.env.GITHUB_REPO;
+  const branch = process.env.GITHUB_BRANCH || 'main';
+
+  if (!githubToken || !repo) {
+    return sendJson(res, 500, {
+      error: 'Server misconfigured: Missing GITHUB_TOKEN or GITHUB_REPO in Vercel env vars.',
+    });
   }
 
   // 2. Parse & validate payload
-  let body;
-  try {
-    body = await request.json();
-  } catch {
-    return jsonResponse({ error: 'Invalid JSON request body.' }, 400);
+  let body = req.body;
+  if (typeof body === 'string') {
+    try {
+      body = JSON.parse(body);
+    } catch {
+      return sendJson(res, 400, { error: 'Invalid JSON request body.' });
+    }
+  }
+  if (!body || typeof body !== 'object') {
+    return sendJson(res, 400, { error: 'Missing JSON request body.' });
   }
 
-  const schemaCheck = validateConstituenciesSchema(body?.constituencies);
+  const schemaCheck = validateConstituenciesSchema(body.constituencies);
   if (!schemaCheck.valid) {
-    return jsonResponse({ error: `Schema validation failed: ${schemaCheck.error}` }, 400);
+    return sendJson(res, 400, { error: `Schema validation failed: ${schemaCheck.error}` });
   }
 
-  const branch = env.GITHUB_BRANCH || 'main';
-  const repo = env.GITHUB_REPO; // e.g. "vayuora-hue/vayuora"
   const rawMessage = typeof body.commitMessage === 'string' ? body.commitMessage.trim() : '';
   const commitMessage =
-    rawMessage || `chore(elections): update constituencies.json via admin importer (@${session.login})`;
+    rawMessage ||
+    `chore(elections): update constituencies.json via admin importer (@${session.login})`;
 
   const ghHeaders = {
-    Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+    Authorization: `Bearer ${githubToken}`,
     Accept: 'application/vnd.github+json',
     'Content-Type': 'application/json',
-    'User-Agent': 'Vayuora-Media-Admin-Edge',
+    'User-Agent': 'Vayuora-Media-Admin-Vercel',
   };
 
   try {
@@ -110,17 +115,16 @@ export async function onRequestPost({ request, env }) {
       existingSha = existingJson.sha;
     } else if (existingRes.status !== 404) {
       const errText = await existingRes.text();
-      return jsonResponse(
-        { error: `Failed to fetch existing file SHA from GitHub (${existingRes.status}): ${errText}` },
-        502
-      );
+      return sendJson(res, 502, {
+        error: `Failed to fetch existing file SHA from GitHub (${existingRes.status}): ${errText}`,
+      });
     }
 
     // 4. Commit pretty-printed JSON via GitHub Contents API
     const prettyJson = `${JSON.stringify(body.constituencies, null, 2)}\n`;
     const putBody = {
       message: `${commitMessage}\n\nUpdated-by: @${session.login} via Vayuora Admin`,
-      content: utf8ToBase64(prettyJson),
+      content: Buffer.from(prettyJson, 'utf8').toString('base64'),
       branch,
     };
     if (existingSha) putBody.sha = existingSha;
@@ -134,27 +138,22 @@ export async function onRequestPost({ request, env }) {
 
     const putJson = await putRes.json();
     if (!putRes.ok) {
-      return jsonResponse(
-        { error: putJson.message || `GitHub commit failed (${putRes.status}).` },
-        putRes.status
-      );
+      return sendJson(res, putRes.status, {
+        error: putJson.message || `GitHub commit failed (${putRes.status}).`,
+      });
     }
 
-    return jsonResponse(
-      {
-        ok: true,
-        commitSha: putJson.commit?.sha,
-        commitUrl: putJson.commit?.html_url,
-        fileUrl: putJson.content?.html_url,
-        updatedRecords: body.constituencies.length,
-        updatedBy: session.login,
-      },
-      200
-    );
+    return sendJson(res, 200, {
+      ok: true,
+      commitSha: putJson.commit?.sha,
+      commitUrl: putJson.commit?.html_url,
+      fileUrl: putJson.content?.html_url,
+      updatedRecords: body.constituencies.length,
+      updatedBy: session.login,
+    });
   } catch (err) {
-    return jsonResponse(
-      { error: `Commit request failed: ${err?.message || 'Unknown edge error'}` },
-      502
-    );
+    return sendJson(res, 502, {
+      error: `Commit request failed: ${err?.message || 'Unknown serverless error'}`,
+    });
   }
 }

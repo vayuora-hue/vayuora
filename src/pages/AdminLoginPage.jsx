@@ -91,7 +91,7 @@ export default function AdminLoginPage() {
             </div>
 
             <div className="pt-2 border-t border-gray-100 text-center text-[11.5px] text-gray-400">
-              Vayuora Media • Ranchi, Jharkhand • Edge Serverless Auth
+              Vayuora Media • Ranchi, Jharkhand • Vercel Serverless Auth
             </div>
           </div>
         </div>

@@ -330,7 +330,7 @@ export default function AdminMlaImportPage({ user }) {
       const contentType = res.headers.get('content-type') || '';
       if (!contentType.includes('application/json')) {
         throw new Error(
-          'Edge endpoint /api/admin/commit-constituencies is not running in this environment. Use "Download constituencies.json" or deploy to Cloudflare Pages.'
+          'Serverless endpoint /api/admin/commit-constituencies is not running in this environment. Use "Download constituencies.json" or deploy to Vercel.'
         );
       }
       const json = await res.json();
