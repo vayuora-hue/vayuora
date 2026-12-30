@@ -1,0 +1,229 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
+import { ARTICLES } from '../data/articles';
+import { usePageMeta } from '../utils/seo';
+import DistrictWidget from '../components/DistrictWidget';
+import WebStoriesCarousel from '../components/WebStoriesCarousel';
+import NewsCard from '../components/NewsCard';
+import AdSlot from '../components/AdSlot';
+
+function CategorySection({ title, categorySlug, articles }) {
+  if (!articles.length) return null;
+  return (
+    <section aria-label={title}>
+      <div className="flex items-center justify-between gap-2 mb-3.5">
+        <h2 className="text-[19px] sm:text-[21px] font-extrabold text-brand-primary flex items-center gap-2">
+          <span className="w-1.5 h-5 bg-brand-primary rounded-full inline-block" aria-hidden="true" />
+          {title}
+        </h2>
+        <Link
+          to={`/${categorySlug}`}
+          className="inline-flex items-center gap-1 text-[13px] font-bold text-gray-700 hover:text-brand-primary transition-colors"
+        >
+          सभी खबरें पढ़ें <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
+      </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {articles.map((art) => (
+          <NewsCard key={art.id} article={art} compact />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export default function HomePage() {
+  usePageMeta({
+    title: 'होम — झारखंड, यूपी व देश-दुनिया की ताज़ा हिंदी खबरें',
+    description:
+      'Vayuora Media (www.vayuora.com) — रांची, झारखंड से ताज़ा समाचार, ब्रेकिंग न्यूज़, राजनीति, खेल, मनोरंजन और उत्तर प्रदेश 403 विधानसभा चुनाव डेटा हब।',
+    canonicalPath: '/',
+  });
+
+  const leadArticle = ARTICLES.find((a) => a.isLead) || ARTICLES[0];
+  const latestNews = ARTICLES.filter((a) => a.isLatest);
+  const trendingNews = ARTICLES.filter((a) => a.isTrending).sort(
+    (a, b) => (a.trendingRank || 99) - (b.trendingRank || 99)
+  );
+  const specialArticles = ARTICLES.filter((a) => a.isSpecial).slice(0, 4);
+
+  const jharkhandNews = ARTICLES.filter((a) => a.category === 'local').slice(0, 4);
+  const politicsNews = ARTICLES.filter((a) => a.category === 'politics').slice(0, 4);
+  const sportsNews = ARTICLES.filter((a) => a.category === 'sports').slice(0, 4);
+  const entertainmentNews = ARTICLES.filter((a) => a.category === 'entertainment').slice(0, 4);
+
+  return (
+    <div className="max-w-[1320px] mx-auto px-3 sm:px-4 py-4 sm:py-6 space-y-6 sm:space-y-8">
+      {/* 1. Dainik Jagran-Style 3-Column Hero Grid */}
+      <section aria-label="प्रमुख व ताज़ा समाचार" className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
+        {/* Left Column: ताज़ा खबरें */}
+        <aside className="order-2 lg:order-1 lg:col-span-3 bg-white border border-brand-border rounded-xl shadow-card overflow-hidden">
+          <div className="flex items-center justify-between px-4 py-3 border-b border-gray-100">
+            <h2 className="text-[17px] font-extrabold text-brand-primary">ताज़ा खबरें</h2>
+            <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-white bg-amber-600 px-2 py-0.5 rounded">
+              <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" aria-hidden="true" />
+              लाइव
+            </span>
+          </div>
+          <ul className="divide-y divide-gray-100">
+            {latestNews.map((item) => (
+              <li key={item.id}>
+                <Link
+                  to={`/article/${item.slug}`}
+                  className="block px-4 py-3 hover:bg-brand-surface/70 transition-colors group"
+                >
+                  <p className="text-[12px] font-semibold text-gray-500 num-tabular mb-1">
+                    {item.latestTime} <span className="mx-1 text-gray-300">•</span>{' '}
+                    <span className="text-brand-primary/90">{item.categoryLabel}</span>
+                  </p>
+                  <h3 className="text-[14.5px] font-bold text-brand-charcoal leading-snug group-hover:text-brand-primary transition-colors">
+                    {item.title}
+                  </h3>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="px-4 py-2.5 bg-brand-surface/60 border-t border-gray-100">
+            <Link
+              to="/local"
+              className="text-[12.5px] font-bold text-brand-primary hover:underline inline-flex items-center gap-1"
+            >
+              और ताज़ा खबरें <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+        </aside>
+
+        {/* Center Column: Big Lead Story */}
+        <article className="order-1 lg:order-2 lg:col-span-6 bg-white border border-brand-border rounded-xl shadow-card overflow-hidden">
+          <Link to={`/article/${leadArticle.slug}`} className="block group">
+            <div className="aspect-[16/9] w-full overflow-hidden bg-gray-100">
+              <img
+                src={leadArticle.image}
+                alt={leadArticle.title}
+                className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
+              />
+            </div>
+            <div className="p-4 sm:p-5">
+              <div className="flex flex-wrap items-center gap-2 mb-2.5">
+                <span className="inline-block text-[11.5px] font-extrabold text-brand-primary bg-brand-primary-light border border-brand-primary/20 px-2.5 py-0.5 rounded-full">
+                  लीड स्टोरी
+                </span>
+                <span className="text-[12.5px] font-semibold text-gray-600">
+                  {leadArticle.categoryLabel} • {leadArticle.subLabel}
+                </span>
+              </div>
+              <h1 className="text-[24px] sm:text-[30px] lg:text-[32px] font-extrabold text-brand-charcoal leading-[1.22] group-hover:text-brand-primary transition-colors">
+                {leadArticle.title}
+              </h1>
+              <p className="text-[14.5px] sm:text-[15.5px] text-gray-600 mt-2.5 leading-relaxed line-clamp-2">
+                {leadArticle.summary}
+              </p>
+              <div className="mt-3 pt-3 border-t border-gray-100 flex flex-wrap items-center justify-between gap-2 text-[12.5px] text-gray-500">
+                <span className="font-semibold text-gray-700">{leadArticle.author}</span>
+                <span className="num-tabular">{leadArticle.publishedAt}</span>
+              </div>
+            </div>
+          </Link>
+        </article>
+
+        {/* Right Column: सबसे ज़्यादा पढ़ी गई / ट्रेंडिंग */}
+        <aside className="order-3 lg:col-span-3 bg-white border border-brand-border rounded-xl shadow-card overflow-hidden">
+          <div className="px-4 py-3 border-b border-gray-100 bg-brand-surface/40">
+            <h2 className="text-[16.5px] font-extrabold text-brand-charcoal">
+              ट्रेंडिंग / सबसे ज़्यादा पढ़ी गई
+            </h2>
+          </div>
+          <ol className="divide-y divide-gray-100">
+            {trendingNews.map((item, idx) => (
+              <li key={item.id}>
+                <Link
+                  to={`/article/${item.slug}`}
+                  className="flex items-start gap-2.5 px-4 py-3 hover:bg-brand-surface/70 transition-colors group"
+                >
+                  <span className="text-[16px] font-extrabold text-brand-primary num-tabular leading-tight shrink-0 w-5">
+                    {idx + 1}.
+                  </span>
+                  <h3 className="text-[14.5px] font-bold text-brand-charcoal leading-snug group-hover:text-brand-primary transition-colors">
+                    {item.title}
+                  </h3>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </aside>
+      </section>
+
+      {/* 2. Interactive District Filter & UP AC 403 Quick Jump Widget */}
+      <DistrictWidget />
+
+      {/* 3. Featured Row: झारखंड, यूपी व नेशनल विशेष (mirrors Stitch UI Screenshot 2) */}
+      <section aria-label="झारखंड, यूपी व नेशनल विशेष">
+        <div className="flex items-center justify-between gap-2 mb-3.5">
+          <h2 className="text-[19px] sm:text-[21px] font-extrabold text-brand-primary flex items-center gap-2">
+            <span className="w-1.5 h-5 bg-brand-primary rounded-full inline-block" aria-hidden="true" />
+            झारखंड, यूपी व नेशनल विशेष
+          </h2>
+          <Link
+            to="/national"
+            className="inline-flex items-center gap-1 text-[13px] font-bold text-gray-700 hover:text-brand-primary transition-colors"
+          >
+            सभी खबरें पढ़ें <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {specialArticles.map((art) => (
+            <NewsCard key={art.id} article={art} compact />
+          ))}
+        </div>
+      </section>
+
+      {/* 4. Video / Web Stories 9:16 Carousel */}
+      <WebStoriesCarousel />
+
+      {/* Inline Mid-page CLS-Safe Ad Slot */}
+      <AdSlot variant="banner" />
+
+      {/* 5. Category News Grids (झारखंड, राजनीति, खेल, मनोरंजन) */}
+      <div className="space-y-8">
+        <CategorySection title="झारखंड" categorySlug="local" articles={jharkhandNews} />
+        <CategorySection title="राजनीति" categorySlug="politics" articles={politicsNews} />
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div className="lg:col-span-6 space-y-3.5">
+            <div className="flex items-center justify-between">
+              <h2 className="text-[19px] sm:text-[21px] font-extrabold text-brand-primary flex items-center gap-2">
+                <span className="w-1.5 h-5 bg-brand-primary rounded-full inline-block" aria-hidden="true" />
+                खेल
+              </h2>
+              <Link to="/sports" className="text-[13px] font-bold text-gray-700 hover:text-brand-primary">
+                और पढ़ें →
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {sportsNews.map((art) => (
+                <NewsCard key={art.id} article={art} compact />
+              ))}
+            </div>
+          </div>
+
+          <div className="lg:col-span-6 space-y-3.5">
+            <div className="flex items-center justify-between">
+              <h2 className="text-[19px] sm:text-[21px] font-extrabold text-brand-primary flex items-center gap-2">
+                <span className="w-1.5 h-5 bg-brand-primary rounded-full inline-block" aria-hidden="true" />
+                मनोरंजन
+              </h2>
+              <Link to="/entertainment" className="text-[13px] font-bold text-gray-700 hover:text-brand-primary">
+                और पढ़ें →
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {entertainmentNews.map((art) => (
+                <NewsCard key={art.id} article={art} compact />
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
