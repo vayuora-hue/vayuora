@@ -1,16 +1,16 @@
 import canonicalJson from './constituencies.json';
 
 /**
- * Vayuora Media — UP 403 Vidhan Sabha Election Data Hub (Mock seed dataset)
- * Structure designed for easy swap with REST API / WordPress Custom Post Type endpoint.
- * Note: Figures represent illustrative/sample 2022 affidavit-style demonstration records
- * formatted for editorial review and fact-check verification workflow.
+ * Vayuora Media — UP 403 Vidhan Sabha Election Data Hub
+ * Single source of truth: src/data/constituencies.json (includes all 86 parsed
+ * .docx biographies from AC 56–95 & AC 108–153 plus existing demo records).
  */
 
 export const PARTIES = [
-  { code: 'ALL', label: 'सभी दल', color: '#0D5C34', bg: '#E8F3EC' },
+  { code: 'ALL', label: 'सभी दल', color: '#0D5C34', bg: '#E8F3EC', border: '#A7F3D0' },
   { code: 'BJP', label: 'BJP', fullName: 'भारतीय जनता पार्टी', color: '#C2410C', bg: '#FFF7ED', border: '#FDBA74' },
   { code: 'SP', label: 'SP', fullName: 'समाजवादी पार्टी', color: '#B91C1C', bg: '#FEF2F2', border: '#FCA5A5' },
+  { code: 'RLD', label: 'RLD', fullName: 'राष्ट्रीय लोक दल', color: '#15803D', bg: '#F0FDF4', border: '#86EFAC' },
   { code: 'BSP', label: 'BSP', fullName: 'बहुजन समाज पार्टी', color: '#1D4ED8', bg: '#EFF6FF', border: '#93C5FD' },
   { code: 'INC', label: 'INC', fullName: 'भारतीय राष्ट्रीय कांग्रेस', color: '#047857', bg: '#ECFDF5', border: '#6EE7B7' },
   { code: 'AD-S', label: 'AD-S', fullName: 'अपना दल (सोनेलाल)', color: '#7E22CE', bg: '#FAF5FF', border: '#D8B4FE' },
@@ -21,41 +21,34 @@ export const PARTY_META = PARTIES.reduce((acc, p) => {
   return acc;
 }, {});
 
-const RAW_CONSTITUENCIES = [
-  {
-    acCode: '175',
-    slug: 'ac-175-lucknow-cantt',
-    constituencyName: 'लखनऊ कैंट',
-    englishName: 'Lucknow Cantt',
-    district: 'लखनऊ',
+// Supplemental historical & chart metadata for flagship seeded demo seats
+const SUPPLEMENTAL_BY_AC = {
+  '175': {
     region: 'मध्य यूपी',
-    category: 'सामान्य',
-    mlaName: 'ब्रजेश पाठक',
-    englishMlaName: 'Brajesh Pathak',
-    party: 'BJP',
-    alliance: 'NDA',
-    verificationStatus: 'ECI सत्यापित',
-    verificationLevel: 'verified',
     electionYear: 2022,
-    margin: '+39,862',
-    marginNumeric: 39862,
     voteShare: 51.9,
     totalVotesPolled: 208376,
-    registeredVoters: '3,64,210',
     winnerVotes: 108147,
-    runnerUp: { name: 'सुरेंद्र सिंह गांधी', party: 'SP', votes: 68285, voteShare: 31.8 },
+    registeredVoters: '3,64,210',
+    turnout: '57.1%',
     assetsDeclared: '₹6.21 करोड़',
     liabilities: '₹95.4 लाख',
     criminalCases: 0,
-    education: 'स्नातक व एल.एल.बी. (लखनऊ विश्वविद्यालय)',
-    age: 62,
-    gender: 'पुरुष',
-    turnout: '57.1%',
-    boothCount: 382,
     highlights: [
       '2022 विधानसभा चुनाव में ब्रजेश पाठक (BJP) ने +39,862 मतों के बड़े अंतर से जीत दर्ज की।',
       'लखनऊ कैंट सीट पर कुल 51.9% वोट शेयर के साथ 1,08,147 मत प्राप्त हुए।',
       'ECI शपथपत्र के अनुसार कुल घोषित संपत्ति ₹6.21 करोड़ और आपराधिक मामले शून्य (0) हैं।',
+    ],
+    voteDistribution2022: [
+      { party: 'BJP', candidate: 'ब्रजेश पाठक', votes: 108147, share: 51.9, color: '#0D5C34' },
+      { party: 'SP', candidate: 'सुरेंद्र सिंह गांधी', votes: 68285, share: 31.8, color: '#EA580C' },
+      { party: 'INC', candidate: 'दिलप्रीत सिंह', votes: 15420, share: 7.4, color: '#64748B' },
+      { party: 'BSP', candidate: 'अनिल कुमार पांडेय', votes: 11240, share: 5.4, color: '#2563EB' },
+    ],
+    history: [
+      { year: 2022, winner: 'ब्रजेश पाठक', party: 'BJP', votes: '1,08,147', margin: '+39,862', share: '51.9%' },
+      { year: 2017, winner: 'रीता बहुगुणा जोशी', party: 'BJP', votes: '95,402', margin: '+33,796', share: '50.9%' },
+      { year: 2012, winner: 'रीता बहुगुणा जोशी', party: 'INC', votes: '63,052', margin: '+21,753', share: '39.0%' },
     ],
     glance: [
       { label: 'निर्वाचन क्षेत्र क्रमांक', value: 'AC 175 (लखनऊ कैंट)' },
@@ -65,416 +58,167 @@ const RAW_CONSTITUENCIES = [
       { label: 'सीट वर्ग', value: 'सामान्य (General)' },
       { label: 'सक्रिय पोलिंग बूथ', value: '382' },
     ],
-    voteDistribution2022: [
-      { party: 'BJP', candidate: 'ब्रजेश पाठक', votes: 108147, share: 51.9, color: '#0D5C34' },
-      { party: 'SP', candidate: 'सुरेंद्र सिंह गांधी', votes: 68285, share: 31.8, color: '#EA580C' },
-      { party: 'INC', candidate: 'दिलप्रीत सिंह', votes: 15420, share: 7.4, color: '#64748B' },
-      { party: 'BSP', candidate: 'अनिल कुमार पांडेय', votes: 11240, share: 5.4, color: '#2563EB' },
-      { party: 'अन्य / NOTA', candidate: 'अन्य प्रत्याशी', votes: 5284, share: 3.5, color: '#94A3B8' },
-    ],
-    history: [
-      { year: 2022, winner: 'ब्रजेश पाठक', party: 'BJP', votes: '1,08,147', margin: '+39,862', share: '51.9%' },
-      { year: 2017, winner: 'रीता बहुगुणा जोशी', party: 'BJP', votes: '95,402', margin: '+33,796', share: '50.9%' },
-      { year: 2012, winner: 'रीता बहुगुणा जोशी', party: 'INC', votes: '63,052', margin: '+21,753', share: '39.0%' },
-    ],
-    summary:
-      'राजधानी लखनऊ की प्रमुख शहरी सीट लखनऊ कैंट से भाजपा प्रत्याशी ने 2022 विधानसभा चुनाव में मजबूत बढ़त के साथ जीत दर्ज की। इस सीट पर शहरी बुनियादी ढांचा, जलापूर्ति और यातायात प्रमुख मुद्दे हैं।',
   },
-  {
-    acCode: '200',
-    slug: 'ac-200-etawah',
-    constituencyName: 'इटावा',
-    englishName: 'Etawah',
-    district: 'इटावा',
+  '200': {
     region: 'पश्चिम-मध्य यूपी',
-    category: 'सामान्य',
-    mlaName: 'सरिता भदौरिया',
-    englishMlaName: 'Sarita Bhadauria',
-    party: 'BJP',
-    alliance: 'NDA',
-    verificationStatus: 'ECI सत्यापित',
-    verificationLevel: 'verified',
     electionYear: 2022,
-    margin: '+3,984',
-    marginNumeric: 3984,
     voteShare: 41.2,
     totalVotesPolled: 238610,
     winnerVotes: 98150,
-    runnerUp: { name: 'सर्वेश कुमार शाक्य', party: 'SP', votes: 94166, voteShare: 39.5 },
     assetsDeclared: '₹6.42 करोड़',
     liabilities: '₹48.5 लाख',
     criminalCases: 1,
-    education: 'परास्नातक (एमए)',
-    age: 63,
-    gender: 'महिला',
-    turnout: '61.2%',
-    boothCount: 418,
-    glance: [
-      { label: 'विधानसभा संख्या', value: 'AC 200' },
-      { label: 'जिला', value: 'इटावा' },
-      { label: 'सीट वर्ग', value: 'सामान्य (General)' },
-      { label: 'कुल मतदान प्रतिशत', value: '61.2%' },
-      { label: 'शैक्षणिक योग्यता', value: 'परास्नातक (एमए)' },
-      { label: 'आयु (2022 शपथपत्र अनुसार)', value: '59 वर्ष' },
-      { label: 'घोषित देनदारियां', value: '₹48.5 लाख' },
-      { label: 'सक्रिय पोलिंग बूथ', value: '418' },
-    ],
-    voteDistribution2022: [
-      { party: 'BJP', candidate: 'सरिता भदौरिया', votes: 98150, share: 41.2, color: '#EA580C' },
-      { party: 'SP', candidate: 'सर्वेश कुमार शाक्य', votes: 94166, share: 39.5, color: '#DC2626' },
-      { party: 'BSP', candidate: 'कुलदीप गुप्ता', votes: 31240, share: 13.1, color: '#2563EB' },
-      { party: 'INC', candidate: 'राशिद खान', votes: 6820, share: 2.8, color: '#059669' },
-      { party: 'अन्य / NOTA', candidate: 'अन्य प्रत्याशी', votes: 8234, share: 3.4, color: '#64748B' },
-    ],
     history: [
       { year: 2022, winner: 'सरिता भदौरिया', party: 'BJP', votes: '98,150', margin: '+3,984', share: '41.2%' },
       { year: 2017, winner: 'सरिता भदौरिया', party: 'BJP', votes: '91,234', margin: '+17,342', share: '40.8%' },
       { year: 2012, winner: 'रघुराज सिंह शाक्य', party: 'SP', votes: '74,874', margin: '+6,264', share: '37.9%' },
     ],
-    summary:
-      'इटावा सदर सीट पर 2022 में बेहद कांटे का मुकाबला देखने को मिला, जहां जीत-हार का अंतर 4 हजार से कम मतों का रहा। कृषि उपज खरीद, सिंचाई और चंबल क्षेत्र संपर्क मार्ग प्रमुख विषय रहे।',
+    voteDistribution2022: [
+      { party: 'BJP', candidate: 'सरिता भदौरिया', votes: 98150, share: 41.2, color: '#0D5C34' },
+      { party: 'SP', candidate: 'सर्वेश कुमार शाक्य', votes: 94166, share: 39.5, color: '#EA580C' },
+      { party: 'BSP', candidate: 'कुलदीप गुप्ता', votes: 31240, share: 13.1, color: '#2563EB' },
+    ],
   },
-  {
-    acCode: '204',
-    slug: 'ac-204-auraiya-sc',
-    constituencyName: 'औरैया (SC)',
-    englishName: 'Auraiya SC',
-    district: 'औरैया',
+  '204': {
     region: 'कानपुर मंडल',
-    category: 'SC (अनुसूचित जाति)',
-    mlaName: 'गुड़िया कठेरिया',
-    englishMlaName: 'Gudiya Katheria',
-    party: 'BJP',
-    alliance: 'NDA',
-    verificationStatus: 'ECI सत्यापित',
-    verificationLevel: 'verified',
     electionYear: 2022,
-    margin: '+22,472',
-    marginNumeric: 22472,
     voteShare: 46.7,
     totalVotesPolled: 211020,
     winnerVotes: 98632,
-    runnerUp: { name: 'जितेंद्र कुमार दोहरे', party: 'SP', votes: 76160, voteShare: 36.1 },
     assetsDeclared: '₹2.18 करोड़',
     liabilities: '₹19.2 लाख',
     criminalCases: 0,
-    education: 'स्नातक (बीए)',
-    age: 46,
-    gender: 'महिला',
-    turnout: '60.8%',
-    boothCount: 369,
-    glance: [
-      { label: 'विधानसभा संख्या', value: 'AC 204' },
-      { label: 'जिला', value: 'औरैया' },
-      { label: 'सीट वर्ग', value: 'SC (अनुसूचित जाति सुरक्षित)' },
-      { label: 'कुल मतदान प्रतिशत', value: '60.8%' },
-      { label: 'शैक्षणिक योग्यता', value: 'स्नातक (बीए)' },
-      { label: 'आयु (2022 शपथपत्र अनुसार)', value: '42 वर्ष' },
-      { label: 'घोषित देनदारियां', value: '₹19.2 लाख' },
-      { label: 'सक्रिय पोलिंग बूथ', value: '369' },
-    ],
-    voteDistribution2022: [
-      { party: 'BJP', candidate: 'गुड़िया कठेरिया', votes: 98632, share: 46.7, color: '#EA580C' },
-      { party: 'SP', candidate: 'जितेंद्र कुमार दोहरे', votes: 76160, share: 36.1, color: '#DC2626' },
-      { party: 'BSP', candidate: 'रवि शास्त्री दोहरे', votes: 25890, share: 12.3, color: '#2563EB' },
-      { party: 'INC', candidate: 'सरिता दोहरे', votes: 4912, share: 2.3, color: '#059669' },
-      { party: 'अन्य / NOTA', candidate: 'अन्य प्रत्याशी', votes: 5426, share: 2.6, color: '#64748B' },
-    ],
     history: [
       { year: 2022, winner: 'गुड़िया कठेरिया', party: 'BJP', votes: '98,632', margin: '+22,472', share: '46.7%' },
       { year: 2017, winner: 'रमेश चंद्र दिवाकर', party: 'BJP', votes: '83,580', margin: '+31,862', share: '41.4%' },
       { year: 2012, winner: 'मदन सिंह गौतम', party: 'SP', votes: '54,193', margin: '+14,085', share: '31.9%' },
     ],
-    summary:
-      'अनुसूचित जाति के लिए आरक्षित औरैया (AC 204) सीट पर 2022 में 60.8% मतदान दर्ज हुआ। ग्रामीण सड़कों, नहरों की सफाई और स्वास्थ्य केंद्र उन्नयन यहां की प्राथमिक मांगें हैं।',
+    voteDistribution2022: [
+      { party: 'BJP', candidate: 'गुड़िया कठेरिया', votes: 98632, share: 46.7, color: '#0D5C34' },
+      { party: 'SP', candidate: 'जितेंद्र कुमार दोहरे', votes: 76160, share: 36.1, color: '#EA580C' },
+      { party: 'BSP', candidate: 'रवि शास्त्री दोहरे', votes: 25890, share: 12.3, color: '#2563EB' },
+    ],
   },
-  {
-    acCode: '205',
-    slug: 'ac-205-rasulabad-sc',
-    constituencyName: 'रसूलाबाद (SC)',
-    englishName: 'Rasulabad SC',
-    district: 'कानपुर देहात',
+  '205': {
     region: 'कानपुर मंडल',
-    category: 'SC (अनुसूचित जाति)',
-    mlaName: 'पूनम संखवार',
-    englishMlaName: 'Poonam Sankhwar',
-    party: 'BJP',
-    alliance: 'NDA',
-    verificationStatus: 'ECI सत्यापित',
-    verificationLevel: 'verified',
     electionYear: 2022,
-    margin: '+21,512',
-    marginNumeric: 21512,
     voteShare: 46.9,
     totalVotesPolled: 195720,
     winnerVotes: 91783,
-    runnerUp: { name: 'कमलेश चंद्र दिवाकर', party: 'SP', votes: 70271, voteShare: 35.9 },
     assetsDeclared: '₹1.94 करोड़',
     liabilities: '₹14.6 लाख',
     criminalCases: 0,
-    education: 'परास्नातक (एमए, बीएड)',
-    age: 48,
-    gender: 'महिला',
-    turnout: '62.4%',
-    boothCount: 354,
-    glance: [
-      { label: 'विधानसभा संख्या', value: 'AC 205' },
-      { label: 'जिला', value: 'कानपुर देहात' },
-      { label: 'सीट वर्ग', value: 'SC (अनुसूचित जाति सुरक्षित)' },
-      { label: 'कुल मतदान प्रतिशत', value: '62.4%' },
-      { label: 'शैक्षणिक योग्यता', value: 'परास्नातक (एमए, बीएड)' },
-      { label: 'आयु (2022 शपथपत्र अनुसार)', value: '44 वर्ष' },
-      { label: 'घोषित देनदारियां', value: '₹14.6 लाख' },
-      { label: 'सक्रिय पोलिंग बूथ', value: '354' },
-    ],
-    voteDistribution2022: [
-      { party: 'BJP', candidate: 'पूनम संखवार', votes: 91783, share: 46.9, color: '#EA580C' },
-      { party: 'SP', candidate: 'कमलेश चंद्र दिवाकर', votes: 70271, share: 35.9, color: '#DC2626' },
-      { party: 'BSP', candidate: 'सीमा संखवार', votes: 23815, share: 12.2, color: '#2563EB' },
-      { party: 'INC', candidate: 'मनोरमा देवी', votes: 4320, share: 2.2, color: '#059669' },
-      { party: 'अन्य / NOTA', candidate: 'अन्य प्रत्याशी', votes: 5531, share: 2.8, color: '#64748B' },
-    ],
     history: [
       { year: 2022, winner: 'पूनम संखवार', party: 'BJP', votes: '91,783', margin: '+21,512', share: '46.9%' },
       { year: 2017, winner: 'निर्मला संखवार', party: 'BJP', votes: '88,390', margin: '+33,394', share: '46.6%' },
       { year: 2012, winner: 'शिव कुमार बेरिया', party: 'SP', votes: '67,308', margin: '+16,831', share: '39.5%' },
     ],
-    summary:
-      'कानपुर देहात की रसूलाबाद (SC) सीट ने 2022 में 62.4% मतदान के साथ सक्रिय भागीदारी दर्ज की। नहर सिंचाई विस्तार, कौशल विकास केंद्र और पीएम आवास योजना मुख्य चर्चा में रहे।',
-  },
-  {
-    acCode: '110',
-    slug: 'ac-110-karhal',
-    constituencyName: 'करहल',
-    englishName: 'Karhal',
-    district: 'मैनपुरी',
-    region: 'ब्रज क्षेत्र',
-    category: 'सामान्य',
-    mlaName: 'तेज प्रताप यादव',
-    englishMlaName: 'Tej Pratap Yadav',
-    party: 'SP',
-    alliance: 'INDIA',
-    verificationStatus: 'ECI सत्यापित',
-    verificationLevel: 'verified',
-    electionYear: 2024,
-    margin: '+14,725',
-    marginNumeric: 14725,
-    voteShare: 51.3,
-    totalVotesPolled: 203310,
-    winnerVotes: 104304,
-    runnerUp: { name: 'अनुजेश प्रताप सिंह', party: 'BJP', votes: 89579, voteShare: 44.1 },
-    assetsDeclared: '₹11.62 करोड़',
-    liabilities: '₹32.4 लाख',
-    criminalCases: 0,
-    education: 'एमएससी (लीड्स विश्वविद्यालय)',
-    age: 38,
-    gender: 'पुरुष',
-    turnout: '54.2%',
-    boothCount: 405,
-    glance: [
-      { label: 'विधानसभा संख्या', value: 'AC 110' },
-      { label: 'जिला', value: 'मैनपुरी' },
-      { label: 'सीट वर्ग', value: 'सामान्य (General)' },
-      { label: 'कुल मतदान प्रतिशत', value: '54.2%' },
-      { label: 'शैक्षणिक योग्यता', value: 'एमएससी (यूके)' },
-      { label: 'आयु (शपथपत्र अनुसार)', value: '36 वर्ष' },
-      { label: 'घोषित देनदारियां', value: '₹32.4 लाख' },
-      { label: 'सक्रिय पोलिंग बूथ', value: '405' },
-    ],
     voteDistribution2022: [
-      { party: 'SP', candidate: 'तेज प्रताप यादव', votes: 104304, share: 51.3, color: '#DC2626' },
-      { party: 'BJP', candidate: 'अनुजेश प्रताप सिंह', votes: 89579, share: 44.1, color: '#EA580C' },
-      { party: 'BSP', candidate: 'अवनीश कुमार शाक्य', votes: 6180, share: 3.0, color: '#2563EB' },
-      { party: 'अन्य / NOTA', candidate: 'अन्य प्रत्याशी', votes: 3247, share: 1.6, color: '#64748B' },
+      { party: 'BJP', candidate: 'पूनम संखवार', votes: 91783, share: 46.9, color: '#0D5C34' },
+      { party: 'SP', candidate: 'कमलेश चंद्र दिवाकर', votes: 70271, share: 35.9, color: '#EA580C' },
+      { party: 'BSP', candidate: 'सीमा संखवार', votes: 23815, share: 12.2, color: '#2563EB' },
     ],
-    history: [
-      { year: 2024, winner: 'तेज प्रताप यादव (उपचुनाव)', party: 'SP', votes: '1,04,304', margin: '+14,725', share: '51.3%' },
-      { year: 2022, winner: 'अखिलेश यादव', party: 'SP', votes: '1,48,197', margin: '+67,504', share: '60.1%' },
-      { year: 2017, winner: 'सोबरन सिंह यादव', party: 'SP', votes: '1,04,221', margin: '+38,405', share: '49.8%' },
-    ],
-    summary:
-      'मैनपुरी की चर्चित करहल विधानसभा सीट पर उपचुनाव 2024 में समाजवादी पार्टी ने अपनी परंपरागत बढ़त बरकरार रखी। कृषि, शिक्षा और एक्सप्रेसवे से जुड़े स्थानीय उद्योग यहां मुख्य मुद्दे रहे।',
   },
-  {
-    acCode: '322',
-    slug: 'ac-322-gorakhpur-urban',
-    constituencyName: 'गोरखपुर शहर',
-    englishName: 'Gorakhpur Urban',
-    district: 'गोरखपुर',
+  '322': {
     region: 'पूर्वांचल',
-    category: 'सामान्य',
-    mlaName: 'योगी आदित्यनाथ',
-    englishMlaName: 'Yogi Adityanath',
-    party: 'BJP',
-    alliance: 'NDA',
-    verificationStatus: 'ECI सत्यापित',
-    verificationLevel: 'verified',
     electionYear: 2022,
-    margin: '+1,03,390',
-    marginNumeric: 103390,
     voteShare: 66.2,
     totalVotesPolled: 249890,
     winnerVotes: 165499,
-    runnerUp: { name: 'शुभावती शुक्ला', party: 'SP', votes: 62109, voteShare: 24.9 },
     assetsDeclared: '₹1.54 करोड़',
     liabilities: '₹0',
     criminalCases: 0,
-    education: 'बीएससी (गणित)',
-    age: 54,
-    gender: 'पुरुष',
-    turnout: '53.9%',
-    boothCount: 446,
-    glance: [
-      { label: 'विधानसभा संख्या', value: 'AC 322' },
-      { label: 'जिला', value: 'गोरखपुर' },
-      { label: 'सीट वर्ग', value: 'सामान्य (General)' },
-      { label: 'कुल मतदान प्रतिशत', value: '53.9%' },
-      { label: 'शैक्षणिक योग्यता', value: 'बीएससी (गणित)' },
-      { label: 'आयु (2022 शपथपत्र अनुसार)', value: '49 वर्ष' },
-      { label: 'घोषित देनदारियां', value: '₹0 (शून्य)' },
-      { label: 'सक्रिय पोलिंग बूथ', value: '446' },
-    ],
-    voteDistribution2022: [
-      { party: 'BJP', candidate: 'योगी आदित्यनाथ', votes: 165499, share: 66.2, color: '#EA580C' },
-      { party: 'SP', candidate: 'शुभावती शुक्ला', votes: 62109, share: 24.9, color: '#DC2626' },
-      { party: 'BSP', candidate: 'ख्वाजा शमसुद्दीन', votes: 8023, share: 3.2, color: '#2563EB' },
-      { party: 'INC', candidate: 'चेतना पांडेय', votes: 2880, share: 1.2, color: '#059669' },
-      { party: 'अन्य / NOTA', candidate: 'अन्य प्रत्याशी', votes: 11379, share: 4.5, color: '#64748B' },
-    ],
     history: [
       { year: 2022, winner: 'योगी आदित्यनाथ', party: 'BJP', votes: '1,65,499', margin: '+1,03,390', share: '66.2%' },
       { year: 2017, winner: 'राधा मोहन दास अग्रवाल', party: 'BJP', votes: '1,22,221', margin: '+60,730', share: '55.9%' },
       { year: 2012, winner: 'राधा मोहन दास अग्रवाल', party: 'BJP', votes: '81,148', margin: '+47,454', share: '49.2%' },
     ],
-    summary:
-      'पूर्वांचल की सबसे हाई-प्रोफाइल विधानसभा सीट गोरखपुर शहर में 2022 में 1 लाख से अधिक मतों से जीत दर्ज की गई। एम्स, खाद कारखाना, रिंग रोड और आईटी पार्क जैसे प्रोजेक्ट इस क्षेत्र की धुरी हैं।',
-  },
-  {
-    acCode: '396',
-    slug: 'ac-396-robertsganj',
-    constituencyName: 'रॉबर्ट्सगंज',
-    englishName: 'Robertsganj',
-    district: 'सोनभद्र',
-    region: 'विंध्याचल / पूर्वांचल',
-    category: 'सामान्य',
-    mlaName: 'भूपेश चौबे',
-    englishMlaName: 'Bhupesh Chaubey',
-    party: 'AD-S',
-    alliance: 'NDA',
-    verificationStatus: 'सत्यापन प्रगति पर',
-    verificationLevel: 'pending',
-    electionYear: 2022,
-    margin: '+5,621',
-    marginNumeric: 5621,
-    voteShare: 40.3,
-    totalVotesPolled: 209412,
-    winnerVotes: 84496,
-    runnerUp: { name: 'अविनाश कुशवाहा', party: 'SP', votes: 78875, voteShare: 37.7 },
-    assetsDeclared: '₹3.12 करोड़',
-    liabilities: '₹26.0 लाख',
-    criminalCases: 1,
-    education: 'स्नातक',
-    age: 51,
-    gender: 'पुरुष',
-    turnout: '61.5%',
-    boothCount: 372,
-    glance: [
-      { label: 'विधानसभा संख्या', value: 'AC 396' },
-      { label: 'जिला', value: 'सोनभद्र' },
-      { label: 'सीट वर्ग', value: 'सामान्य (General)' },
-      { label: 'कुल मतदान प्रतिशत', value: '61.5%' },
-      { label: 'शैक्षणिक योग्यता', value: 'स्नातक' },
-      { label: 'आयु (2022 शपथपत्र अनुसार)', value: '47 वर्ष' },
-      { label: 'घोषित देनदारियां', value: '₹26.0 लाख' },
-      { label: 'सक्रिय पोलिंग बूथ', value: '372' },
-    ],
     voteDistribution2022: [
-      { party: 'AD-S', candidate: 'भूपेश चौबे', votes: 84496, share: 40.3, color: '#9333EA' },
-      { party: 'SP', candidate: 'अविनाश कुशवाहा', votes: 78875, share: 37.7, color: '#DC2626' },
-      { party: 'BSP', candidate: 'अविनाश शुक्ला', votes: 31200, share: 14.9, color: '#2563EB' },
-      { party: 'INC', candidate: 'कमलेश ओझा', votes: 7105, share: 3.4, color: '#059669' },
-      { party: 'अन्य / NOTA', candidate: 'अन्य प्रत्याशी', votes: 7736, share: 3.7, color: '#64748B' },
+      { party: 'BJP', candidate: 'योगी आदित्यनाथ', votes: 165499, share: 66.2, color: '#0D5C34' },
+      { party: 'SP', candidate: 'शुभावती शुक्ला', votes: 62109, share: 24.9, color: '#EA580C' },
+      { party: 'BSP', candidate: 'ख्वाजा शमसुद्दीन', votes: 8023, share: 3.2, color: '#2563EB' },
     ],
-    history: [
-      { year: 2022, winner: 'भूपेश चौबे', party: 'AD-S', votes: '84,496', margin: '+5,621', share: '40.3%' },
-      { year: 2017, winner: 'भूपेश चौबे', party: 'BJP', votes: '89,932', margin: '+40,538', share: '44.5%' },
-      { year: 2012, winner: 'अविनाश कुशवाहा', party: 'SP', votes: '54,193', margin: '+12,482', share: '31.4%' },
-    ],
-    summary:
-      'झारखंड-छत्तीसगढ़ सीमा से सटे सोनभद्र की इस विधानसभा सीट पर पेयजल संकट, खनन रोजगार और वन अधिकार मुद्दे केंद्र में हैं। (नमूना प्रदर्शन हेतु AD-S प्रविष्टि शामिल)।',
   },
-  {
-    acCode: '389',
-    slug: 'ac-389-varanasi-south',
-    constituencyName: 'वाराणसी दक्षिण',
-    englishName: 'Varanasi South',
-    district: 'वाराणसी',
-    region: 'पूर्वांचल',
-    category: 'सामान्य',
-    mlaName: 'नीलकंठ तिवारी',
-    englishMlaName: 'Neelkanth Tiwari',
-    party: 'INC',
-    alliance: 'Sample',
-    verificationStatus: 'सत्यापन प्रगति पर',
-    verificationLevel: 'pending',
-    electionYear: 2022,
-    margin: '+10,722',
-    marginNumeric: 10722,
-    voteShare: 48.2,
-    totalVotesPolled: 206480,
-    winnerVotes: 99622,
-    runnerUp: { name: 'किशन दीक्षित', party: 'SP', votes: 88900, voteShare: 43.1 },
-    assetsDeclared: '₹4.76 करोड़',
-    liabilities: '₹18.0 लाख',
-    criminalCases: 0,
-    education: 'एलएलबी, एमए',
-    age: 55,
-    gender: 'पुरुष',
-    turnout: '59.8%',
-    boothCount: 311,
-    glance: [
-      { label: 'विधानसभा संख्या', value: 'AC 389' },
-      { label: 'जिला', value: 'वाराणसी' },
-      { label: 'सीट वर्ग', value: 'सामान्य (General)' },
-      { label: 'कुल मतदान प्रतिशत', value: '59.8%' },
-      { label: 'शैक्षणिक योग्यता', value: 'एलएलबी, एमए' },
-      { label: 'आयु (2022 शपथपत्र अनुसार)', value: '51 वर्ष' },
-      { label: 'घोषित देनदारियां', value: '₹18.0 लाख' },
-      { label: 'सक्रिय पोलिंग बूथ', value: '311' },
-    ],
-    voteDistribution2022: [
-      { party: 'BJP', candidate: 'नीलकंठ तिवारी', votes: 99622, share: 48.2, color: '#EA580C' },
-      { party: 'SP', candidate: 'किशन दीक्षित', votes: 88900, share: 43.1, color: '#DC2626' },
-      { party: 'BSP', candidate: 'दिनेश कसेरा', votes: 5412, share: 2.6, color: '#2563EB' },
-      { party: 'INC', candidate: 'मुदिता कपूर', votes: 7932, share: 3.8, color: '#059669' },
-      { party: 'अन्य / NOTA', candidate: 'अन्य प्रत्याशी', votes: 4614, share: 2.3, color: '#64748B' },
-    ],
-    history: [
-      { year: 2022, winner: 'नीलकंठ तिवारी', party: 'BJP', votes: '99,622', margin: '+10,722', share: '48.2%' },
-      { year: 2017, winner: 'नीलकंठ तिवारी', party: 'BJP', votes: '92,560', margin: '+17,226', share: '51.4%' },
-      { year: 2012, winner: 'श्यामदेव राय चौधरी', party: 'BJP', votes: '57,868', margin: '+13,824', share: '38.2%' },
-    ],
-    summary:
-      'काशी के पारंपरिक शहरी क्षेत्र वाराणसी दक्षिण में बुनकर उद्योग, घाट सौंदर्यीकरण और पर्यटन यातायात प्रमुख विषय हैं। (डेमो फ़िल्टर कवरेज हेतु रिकॉर्ड शामिल)।',
-  },
-];
+};
 
-// Merge canonical fields from src/data/constituencies.json so commits via /admin/mla-import
-// reflect automatically on the public UP 403 Data Hub & MLA profile pages after deploy.
-const CANONICAL_BY_AC = new Map(
-  canonicalJson.map((row) => [String(row.ac_code), row])
-);
+function shortAssetValue(raw = '') {
+  if (!raw) return 'सत्यापन लंबित';
+  const crMatch = raw.match(/₹[\d,.]+\s*(?:करोड़|लाख)/);
+  if (crMatch) return crMatch[0];
+  return raw.split('(')[0].split('|')[0].trim().slice(0, 28);
+}
 
-export const CONSTITUENCIES = RAW_CONSTITUENCIES.map((item) => {
-  const canon = CANONICAL_BY_AC.get(String(item.acCode));
-  if (!canon) return item;
+function shortCriminalCount(raw = '') {
+  if (!raw || /सत्यापन लंबित/i.test(raw)) return 'लंबित';
+  if (/शून्य|\b0\b|कोई.*नहीं|nil/i.test(raw)) return '0 लंबित';
+  const num = raw.match(/\b(\d+)\s*(?:लंबित|आपराधिक|मामले|मामला)/i);
+  if (num) return `${num[1]} लंबित`;
+  return raw.slice(0, 20);
+}
+
+export const CONSTITUENCIES = canonicalJson.map((rec) => {
+  const acCode = String(rec.ac_code || rec.ac_number);
+  const supp = SUPPLEMENTAL_BY_AC[acCode] || {};
+  const voteDist =
+    Array.isArray(rec.vote_distribution) && rec.vote_distribution.length > 0
+      ? rec.vote_distribution
+      : supp.voteDistribution2022 || [];
+
+  const winnerShare = voteDist[0]?.share ?? supp.voteShare ?? null;
+  const totalVotesFromDist = voteDist.reduce((acc, v) => acc + (Number(v.votes) || 0), 0);
+
+  const glance =
+    Array.isArray(rec.details) && rec.details.length > 0
+      ? rec.details
+      : supp.glance || [
+          { label: 'विधानसभा क्रमांक', value: `AC ${acCode}` },
+          { label: 'जिला', value: rec.district || 'उत्तर प्रदेश' },
+          { label: 'दल', value: rec.party || '—' },
+          { label: 'सीट वर्ग', value: rec.is_sc ? 'SC (अनुसूचित जाति आरक्षित)' : 'सामान्य (General)' },
+          { label: 'स्थिति', value: rec.term_status === 'vacant' ? 'रिक्त (Vacant)' : 'सिटिंग विधायक' },
+        ];
+
+  const isVerified = /सत्यापित/.test(rec.verification_status || '');
+
   return {
-    ...item,
-    party: canon.party || item.party,
-    termStatus: canon.term_status || '18वीं विधानसभा',
-    assetsRaw: canon.assets_raw || item.assetsDeclared,
-    criminalCasesRaw: canon.criminal_cases_raw || `${item.criminalCases} लंबित`,
-    factCheckNote: canon.fact_check_note || '',
+    acNumber: Number(rec.ac_number || acCode),
+    acCode,
+    slug: rec.slug || `ac-${acCode}`,
+    constituencyName: rec.constituency_name || `AC ${acCode}`,
+    englishName: rec.english_name || `AC ${acCode}`,
+    district: rec.district || 'उत्तर प्रदेश',
+    region: supp.region || 'उत्तर प्रदेश',
+    isSc: Boolean(rec.is_sc),
+    mlaName: rec.mla_name || 'उपलब्ध नहीं',
+    party: rec.party || 'BJP',
+    termStatus: rec.term_status || 'sitting', // sitting | vacant | bye_poll_pending
+    education: rec.education || '',
+    margin: rec.margin || '—',
+    voteShare: winnerShare,
+    totalVotesPolled: supp.totalVotesPolled || (totalVotesFromDist > 0 ? totalVotesFromDist : null),
+    winnerVotes: supp.winnerVotes || voteDist[0]?.votes || null,
+    assetsDeclared: supp.assetsDeclared || shortAssetValue(rec.assets_raw),
+    assetsRaw: rec.assets_raw || 'सत्यापन लंबित',
+    liabilities: supp.liabilities || shortAssetValue(rec.liabilities_raw),
+    liabilitiesRaw: rec.liabilities_raw || 'सत्यापन लंबित',
+    criminalCases: supp.criminalCases ?? (shortCriminalCount(rec.criminal_cases_raw).startsWith('0') ? 0 : null),
+    criminalCasesLabel: shortCriminalCount(rec.criminal_cases_raw),
+    criminalCasesRaw: rec.criminal_cases_raw || 'सत्यापन लंबित',
+    headline: rec.headline || `AC ${acCode} ${rec.constituency_name}: ${rec.mla_name} का चुनावी प्रोफ़ाइल`,
+    summary: rec.summary || '',
+    bodyIntro: rec.body_intro || '',
+    highlights: supp.highlights || [],
+    glance,
+    resultsBullets: Array.isArray(rec.results_bullets) ? rec.results_bullets : [],
+    assetBullets: Array.isArray(rec.asset_bullets) ? rec.asset_bullets : [],
+    voteDistribution2022: voteDist,
+    history: supp.history || [],
+    electionYear: supp.electionYear || (/2024/.test(rec.headline || '') ? 2024 : 2022),
+    verificationStatus: rec.verification_status || 'सत्यापन प्रगति पर',
+    verificationLevel: isVerified ? 'verified' : 'pending',
+    factCheckNote: rec.fact_check_note || 'आधिकारिक भारत निर्वाचन आयोग (ECI) डेटा पर आधारित।',
+    sourceFile: rec.source_file || '',
+    updatedAt: rec.updated_at || '2026-12-30',
   };
 });
 

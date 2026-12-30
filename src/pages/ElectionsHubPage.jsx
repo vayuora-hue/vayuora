@@ -8,6 +8,7 @@ import {
   BarChart3,
   MapPin,
   Filter,
+  AlertCircle,
 } from 'lucide-react';
 import { CONSTITUENCIES, PARTIES, PARTY_META } from '../data/constituencies';
 import { usePageMeta } from '../utils/seo';
@@ -18,17 +19,27 @@ export default function ElectionsHubPage() {
   const [query, setQuery] = useState(searchParams.get('q') || '');
   const [selectedParty, setSelectedParty] = useState('ALL');
   const [selectedDistrict, setSelectedDistrict] = useState('ALL');
+  const [scOnly, setScOnly] = useState(false);
+  const [statusFilter, setStatusFilter] = useState('ALL'); // ALL | sitting | vacant
 
   usePageMeta({
-    title: 'UP 403 विधानसभा चुनाव डेटा हब',
+    title: `UP 403 विधानसभा चुनाव डेटा हब (${CONSTITUENCIES.length} प्रोफ़ाइल लाइव)`,
     description:
-      'उत्तर प्रदेश 403 विधानसभा सीटों की खोजयोग्य निर्देशिका — विधायक प्रोफ़ाइल, 2022 वोट शेयर, घोषित संपत्ति, आपराधिक मामले व 2012–2022 इतिहास।',
+      'उत्तर प्रदेश विधानसभा सीटों की खोजयोग्य निर्देशिका — AC 56–95, AC 108–153 व प्रमुख सीटों के विधायक प्रोफ़ाइल, संपत्ति, आपराधिक मामले व वोट शेयर।',
     canonicalPath: '/elections',
   });
 
   const districts = useMemo(() => {
-    const uniq = Array.from(new Set(CONSTITUENCIES.map((c) => c.district)));
+    const uniq = Array.from(new Set(CONSTITUENCIES.map((c) => c.district))).sort((a, b) =>
+      a.localeCompare(b, 'hi')
+    );
     return ['ALL', ...uniq];
+  }, []);
+
+  const stats = useMemo(() => {
+    const scCount = CONSTITUENCIES.filter((c) => c.isSc).length;
+    const vacantCount = CONSTITUENCIES.filter((c) => c.termStatus === 'vacant').length;
+    return { total: CONSTITUENCIES.length, scCount, vacantCount };
   }, []);
 
   const filtered = useMemo(() => {
@@ -36,18 +47,23 @@ export default function ElectionsHubPage() {
     return CONSTITUENCIES.filter((c) => {
       const partyMatch = selectedParty === 'ALL' || c.party === selectedParty;
       const districtMatch = selectedDistrict === 'ALL' || c.district === selectedDistrict;
+      const scMatch = !scOnly || c.isSc;
+      const statusMatch = statusFilter === 'ALL' || c.termStatus === statusFilter;
       const textMatch =
         !q ||
         c.acCode.includes(q) ||
+        c.slug.toLowerCase().includes(q) ||
         c.constituencyName.toLowerCase().includes(q) ||
         c.englishName.toLowerCase().includes(q) ||
         c.district.toLowerCase().includes(q) ||
         c.mlaName.toLowerCase().includes(q) ||
-        c.englishMlaName.toLowerCase().includes(q) ||
         c.party.toLowerCase().includes(q);
-      return partyMatch && districtMatch && textMatch;
+      return partyMatch && districtMatch && scMatch && statusMatch && textMatch;
     });
-  }, [query, selectedParty, selectedDistrict]);
+  }, [query, selectedParty, selectedDistrict, scOnly, statusFilter]);
+
+  const hasActiveFilters =
+    Boolean(query) || selectedParty !== 'ALL' || selectedDistrict !== 'ALL' || scOnly || statusFilter !== 'ALL';
 
   return (
     <div className="max-w-[1320px] mx-auto px-3 sm:px-4 py-5 sm:py-7 space-y-6">
@@ -66,23 +82,27 @@ export default function ElectionsHubPage() {
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-1.5 text-xs font-bold bg-white/15 border border-white/25 px-3 py-1 rounded-full mb-3">
               <BarChart3 className="w-3.5 h-3.5" />
-              UP 403 Vidhan Sabha Data Hub
+              UP 403 Vidhan Sabha Static Database
             </span>
             <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold leading-tight">
               उत्तर प्रदेश विधानसभा चुनाव डेटा हब
             </h1>
             <p className="text-sm sm:text-base text-emerald-100 mt-2 leading-relaxed">
-              विधानसभा संख्या (AC), क्षेत्र का नाम, जिला या राजनीतिक दल (BJP, SP, BSP, INC, AD-S) के आधार पर विधायक प्रोफ़ाइल, 2022 वोट शेयर, संपत्ति और 2012–2022 का चुनाव इतिहास खोजें।
+              विधानसभा संख्या (AC 56–95, AC 108–153 व अन्य प्रमुख सीटें), क्षेत्र का नाम, जिला, राजनीतिक दल, SC सुरक्षित वर्ग और रिक्त (Vacant) स्थिति के आधार पर विधायक प्रोफ़ाइल खोजें।
             </p>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-3 shrink-0">
-            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-4 py-3 text-center">
-              <p className="text-xl sm:text-2xl font-extrabold num-tabular">403</p>
-              <p className="text-[11.5px] text-emerald-100">कुल विधानसभा सीटें</p>
+          <div className="grid grid-cols-3 gap-2.5 shrink-0">
+            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-3.5 py-3 text-center">
+              <p className="text-xl sm:text-2xl font-extrabold num-tabular">{stats.total}</p>
+              <p className="text-[11px] text-emerald-100">लाइव प्रोफ़ाइल</p>
             </div>
-            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-4 py-3 text-center">
-              <p className="text-xl sm:text-2xl font-extrabold num-tabular">{CONSTITUENCIES.length}</p>
-              <p className="text-[11.5px] text-emerald-100">सक्रिय नमूना प्रोफ़ाइल</p>
+            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-3.5 py-3 text-center">
+              <p className="text-xl sm:text-2xl font-extrabold num-tabular">{stats.scCount}</p>
+              <p className="text-[11px] text-emerald-100">SC आरक्षित</p>
+            </div>
+            <div className="bg-red-500/25 backdrop-blur-sm border border-red-300/40 rounded-xl px-3.5 py-3 text-center">
+              <p className="text-xl sm:text-2xl font-extrabold num-tabular">{stats.vacantCount}</p>
+              <p className="text-[11px] text-red-100">रिक्त (Vacant)</p>
             </div>
           </div>
         </div>
@@ -92,19 +112,19 @@ export default function ElectionsHubPage() {
       <section className="bg-white border border-brand-border rounded-xl shadow-card p-4 sm:p-5 space-y-4">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-3">
           {/* Search Input */}
-          <div className="md:col-span-8 relative">
+          <div className="md:col-span-6 relative">
             <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="AC नंबर (जैसे 175, 200, 204, 205), क्षेत्र, जिला या विधायक का नाम खोजें..."
+              placeholder="AC नंबर (जैसे 56, 93, 146, 175), क्षेत्र, जिला या विधायक खोजें..."
               className="w-full h-11 pl-10 pr-4 text-sm sm:text-[15px] bg-brand-surface border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-primary/30 focus:border-brand-primary"
             />
           </div>
 
           {/* District Dropdown */}
-          <div className="md:col-span-4 relative">
+          <div className="md:col-span-3 relative">
             <MapPin className="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
             <select
               value={selectedDistrict}
@@ -112,7 +132,7 @@ export default function ElectionsHubPage() {
               aria-label="जिला चुनें"
               className="w-full h-11 pl-9 pr-3 text-sm font-semibold bg-brand-surface border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-primary/30 focus:border-brand-primary cursor-pointer"
             >
-              <option value="ALL">सभी जिले (All Districts)</option>
+              <option value="ALL">सभी जिले ({districts.length - 1})</option>
               {districts
                 .filter((d) => d !== 'ALL')
                 .map((d) => (
@@ -122,12 +142,26 @@ export default function ElectionsHubPage() {
                 ))}
             </select>
           </div>
+
+          {/* Status Filter */}
+          <div className="md:col-span-3">
+            <select
+              value={statusFilter}
+              onChange={(e) => setStatusFilter(e.target.value)}
+              aria-label="सीट स्थिति फ़िल्टर"
+              className="w-full h-11 px-3 text-sm font-semibold bg-brand-surface border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-primary/30 focus:border-brand-primary cursor-pointer"
+            >
+              <option value="ALL">सभी सीट स्थितियां</option>
+              <option value="sitting">सिटिंग विधायक (Sitting)</option>
+              <option value="vacant">रिक्त सीट (Vacant)</option>
+            </select>
+          </div>
         </div>
 
-        {/* Party Filter Pills */}
+        {/* Party Filter Pills + SC Toggle */}
         <div className="flex flex-wrap items-center gap-2">
           <span className="inline-flex items-center gap-1 text-xs font-bold text-gray-500 mr-1">
-            <Filter className="w-3.5 h-3.5" /> दल फ़िल्टर:
+            <Filter className="w-3.5 h-3.5" /> दल:
           </span>
           {PARTIES.map((p) => {
             const active = selectedParty === p.code;
@@ -146,13 +180,42 @@ export default function ElectionsHubPage() {
               </button>
             );
           })}
-          {(query || selectedParty !== 'ALL' || selectedDistrict !== 'ALL') && (
+
+          <span className="w-px h-5 bg-gray-200 mx-1 hidden sm:inline-block" />
+
+          <button
+            type="button"
+            onClick={() => setScOnly((v) => !v)}
+            className={`px-3 py-1 rounded-full text-xs sm:text-[13px] font-bold border transition-all ${
+              scOnly
+                ? 'bg-indigo-700 text-white border-indigo-700 shadow-sm'
+                : 'bg-indigo-50 text-indigo-800 border-indigo-200 hover:border-indigo-400'
+            }`}
+          >
+            SC आरक्षित केवल
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setStatusFilter((s) => (s === 'vacant' ? 'ALL' : 'vacant'))}
+            className={`px-3 py-1 rounded-full text-xs sm:text-[13px] font-bold border transition-all ${
+              statusFilter === 'vacant'
+                ? 'bg-brand-breaking text-white border-brand-breaking shadow-sm'
+                : 'bg-red-50 text-brand-breaking border-red-200 hover:border-red-400'
+            }`}
+          >
+            रिक्त / Vacant
+          </button>
+
+          {hasActiveFilters && (
             <button
               type="button"
               onClick={() => {
                 setQuery('');
                 setSelectedParty('ALL');
                 setSelectedDistrict('ALL');
+                setScOnly(false);
+                setStatusFilter('ALL');
               }}
               className="ml-auto text-xs font-bold text-brand-breaking hover:underline"
             >
@@ -169,7 +232,7 @@ export default function ElectionsHubPage() {
             दिखाए जा रहे रिकॉर्ड: <span className="text-brand-primary">{filtered.length}</span>
           </h2>
           <span className="text-xs text-gray-500">
-            प्रोफ़ाइल देखने के लिए किसी भी सीट कार्ड पर क्लिक करें
+            पूरी प्रोफ़ाइल देखने के लिए किसी भी सीट पर क्लिक करें
           </span>
         </div>
 
@@ -182,20 +245,34 @@ export default function ElectionsHubPage() {
                 border: '#D1D5DB',
               };
               const isVerified = ac.verificationLevel === 'verified';
+              const isVacant = ac.termStatus === 'vacant';
 
               return (
                 <Link
                   key={ac.acCode}
-                  to={`/elections/${ac.acCode}`}
-                  className="group bg-white border border-brand-border hover:border-brand-primary/60 rounded-xl p-4 sm:p-5 shadow-card hover:shadow-card-hover transition-all flex flex-col justify-between"
+                  to={`/elections/${ac.slug}`}
+                  className={`group bg-white border rounded-xl p-4 sm:p-5 shadow-card hover:shadow-card-hover transition-all flex flex-col justify-between ${
+                    isVacant
+                      ? 'border-red-300 hover:border-brand-breaking'
+                      : 'border-brand-border hover:border-brand-primary/60'
+                  }`}
                 >
                   <div>
                     <div className="flex items-start justify-between gap-2">
-                      <div>
+                      <div className="flex flex-wrap items-center gap-1.5">
                         <span className="inline-block text-xs font-extrabold text-brand-primary bg-brand-primary-light px-2 py-0.5 rounded num-tabular">
                           AC {ac.acCode}
                         </span>
-                        <span className="text-xs text-gray-500 ml-2">{ac.district}</span>
+                        {ac.isSc && (
+                          <span className="inline-block text-[10.5px] font-extrabold text-indigo-800 bg-indigo-50 border border-indigo-200 px-1.5 py-0.5 rounded">
+                            SC
+                          </span>
+                        )}
+                        {isVacant && (
+                          <span className="inline-flex items-center gap-0.5 text-[10.5px] font-extrabold text-white bg-brand-breaking px-2 py-0.5 rounded">
+                            <AlertCircle className="w-3 h-3" /> रिक्त
+                          </span>
+                        )}
                       </div>
                       <span
                         className="text-xs font-extrabold px-2.5 py-0.5 rounded border shrink-0"
@@ -212,23 +289,25 @@ export default function ElectionsHubPage() {
                     <h3 className="text-lg sm:text-xl font-extrabold text-brand-charcoal mt-2.5 group-hover:text-brand-primary transition-colors">
                       {ac.constituencyName}
                     </h3>
-                    <p className="text-sm font-bold text-gray-700 mt-0.5">
-                      विधायक: <span className="text-brand-charcoal">{ac.mlaName}</span>
+                    <p className="text-xs font-semibold text-gray-500">{ac.district}</p>
+                    <p className="text-sm font-bold text-gray-800 mt-1">
+                      {isVacant ? 'पूर्व विधायक (दिवंगत): ' : 'विधायक: '}
+                      <span className="text-brand-charcoal">{ac.mlaName}</span>
                     </p>
 
                     <div className="grid grid-cols-2 gap-2 mt-4 p-2.5 rounded-lg bg-brand-surface text-xs">
                       <div>
                         <p className="text-gray-500">जीत का अंतर</p>
-                        <p className="font-extrabold text-gray-900 num-tabular">{ac.margin}</p>
+                        <p className="font-extrabold text-gray-900 num-tabular truncate">{ac.margin}</p>
                       </div>
                       <div>
-                        <p className="text-gray-500">वोट शेयर</p>
-                        <p className="font-extrabold text-gray-900 num-tabular">{ac.voteShare}%</p>
+                        <p className="text-gray-500">घोषित संपत्ति</p>
+                        <p className="font-extrabold text-gray-900 num-tabular truncate">{ac.assetsDeclared}</p>
                       </div>
                     </div>
                   </div>
 
-                  <div className="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between">
+                  <div className="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between gap-2">
                     <span
                       className={`inline-flex items-center gap-1 text-xs font-bold px-2.5 py-0.5 rounded-full ${
                         isVerified
@@ -257,7 +336,7 @@ export default function ElectionsHubPage() {
               इस फ़िल्टर के अनुसार कोई विधानसभा सीट नहीं मिली।
             </p>
             <p className="text-sm text-gray-500 mt-1">
-              कृपया AC 175, 200, 204, 205, 110 या 322 खोजकर देखें।
+              कृपया AC 56, 79, 93, 110, 146 या 175 खोजकर देखें।
             </p>
           </div>
         )}
@@ -269,7 +348,7 @@ export default function ElectionsHubPage() {
       <div className="bg-amber-50 border border-amber-300 border-l-4 border-l-amber-500 rounded-xl p-4 sm:p-5 text-sm text-amber-950">
         <p className="font-extrabold mb-1">संपादकीय तथ्य-जांच व डेटा अस्वीकरण (Disclaimer)</p>
         <p className="leading-relaxed text-amber-900">
-          इस डेटा हब में प्रदर्शित संपत्ति, आपराधिक मामले और शिक्षा संबंधी विवरण भारत निर्वाचन आयोग (ECI) के 2022 विधानसभा चुनाव के स्व-घोषित शपथपत्रों पर आधारित हैं। यह एक नमूना प्रदर्शन संस्करण है; किसी भी अंतिम कानूनी या आधिकारिक संदर्भ के लिए कृपया निर्वाचन आयोग के मूल पोर्टल से पुष्टि करें।
+          इस डेटा हब में प्रदर्शित संपत्ति, आपराधिक मामले और शिक्षा संबंधी विवरण भारत निर्वाचन आयोग (ECI) / MyNeta / ADR के स्व-घोषित शपथपत्रों पर आधारित हैं। किसी भी अंतिम कानूनी या आधिकारिक संदर्भ के लिए कृपया निर्वाचन आयोग के मूल पोर्टल से पुष्टि करें।
         </p>
       </div>
     </div>
