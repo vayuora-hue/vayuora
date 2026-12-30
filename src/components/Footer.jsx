@@ -42,6 +42,14 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  to="/markets"
+                  className="text-emerald-300 hover:text-white transition-colors font-medium"
+                >
+                  बाज़ार व वित्त
+                </Link>
+              </li>
             </ul>
           </div>
 

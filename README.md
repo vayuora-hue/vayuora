@@ -59,3 +59,17 @@ npm run preview  # Preview production build
 1. Replace exports in `src/data/articles.js` with fetch helpers pointing to `https://your-wp-domain.com/wp-json/wp/v2/posts?_embed`.
 2. Replace `src/data/constituencies.js` with your custom post type or JSON API endpoint for all 403 UP Vidhan Sabha records.
 3. Replace `<AdSlot />` inner markup in `src/components/AdSlot.jsx` with your live Google AdSense `<ins class="adsbygoogle" ... />` tags while keeping the fixed height classes to preserve zero CLS.
+
+## WordPress-Free Admin Login & MLA Importer
+
+- **`/admin/login`**: GitHub OAuth sign-in screen (no hardcoded passwords or tokens in client code).
+- **`/admin/mla-import`**: Protected route powered by `GET /api/auth/session`. Supports client-side `.docx` upload via **mammoth** (rejects `.zip` archives with extraction guidance), field mapping, Old vs New diff preview against `src/data/constituencies.json`, `Commit to GitHub` (`POST /api/admin/commit-constituencies`), and fallback `Download constituencies.json`.
+- **Edge Functions (`/functions/api/`)**: Cloudflare Pages Functions compatible (`_lib/auth.js`, `auth/login.js`, `auth/callback.js`, `auth/session.js`, `auth/logout.js`, `admin/commit-constituencies.js`).
+
+### Required Serverless Environment Secrets
+Copy `.env.example` and configure these in your Cloudflare Pages dashboard (do **not** prefix with `VITE_`):
+- `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET` (GitHub OAuth App callback: `https://<your-domain>/api/auth/callback`)
+- `ADMIN_GITHUB_ALLOWLIST` (comma-separated GitHub usernames, e.g. `vayuora-hue`)
+- `GITHUB_TOKEN` (fine-grained PAT with `Contents: Read and write` on `vayuora-hue/vayuora`)
+- `GITHUB_REPO` (`vayuora-hue/vayuora`), `GITHUB_BRANCH` (`main`)
+- `SESSION_SECRET` (random 32+ byte secret for HMAC-SHA256 signed `HttpOnly` cookies)

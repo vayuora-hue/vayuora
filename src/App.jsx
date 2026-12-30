@@ -6,7 +6,11 @@ import CategoryPage from './pages/CategoryPage';
 import ArticlePage from './pages/ArticlePage';
 import ElectionsHubPage from './pages/ElectionsHubPage';
 import MlaProfilePage from './pages/MlaProfilePage';
+import MarketsPage from './pages/MarketsPage';
 import LegalPage from './pages/LegalPage';
+import ProtectedRoute from './components/admin/ProtectedRoute';
+import AdminLoginPage from './pages/AdminLoginPage';
+import AdminMlaImportPage from './pages/AdminMlaImportPage';
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -28,6 +32,17 @@ export default function App() {
     <BrowserRouter>
       <ScrollToTop />
       <Routes>
+        {/* WordPress-free Admin Routes (standalone layout, no public ads) */}
+        <Route path="/admin/login" element={<AdminLoginPage />} />
+        <Route
+          path="/admin/mla-import"
+          element={
+            <ProtectedRoute>
+              {(user) => <AdminMlaImportPage user={user} />}
+            </ProtectedRoute>
+          }
+        />
+
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
 
@@ -37,6 +52,9 @@ export default function App() {
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
           <Route path="/elections/:acCode" element={<MlaProfilePage />} />
+
+          {/* Dedicated Markets & Commodities Hub */}
+          <Route path="/markets" element={<MarketsPage />} />
 
           {/* Mandatory Google News & AdSense Legal Pages */}
           <Route path="/about" element={<LegalPage type="about" />} />

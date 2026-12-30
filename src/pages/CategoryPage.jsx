@@ -6,6 +6,8 @@ import { ARTICLES } from '../data/articles';
 import { usePageMeta } from '../utils/seo';
 import NewsCard from '../components/NewsCard';
 import AdSlot from '../components/AdSlot';
+import CricketScoreWidget from '../components/widgets/CricketScoreWidget';
+import WidgetErrorBoundary from '../components/widgets/WidgetErrorBoundary';
 
 export default function CategoryPage() {
   const { category } = useParams();
@@ -63,6 +65,15 @@ export default function CategoryPage() {
         </h1>
         <p className="text-sm sm:text-[15px] text-gray-600 mt-1">{meta.description}</p>
       </div>
+
+      {/* Live Cricket Scoreboard Banner on /sports */}
+      {category === 'sports' && !searchQuery && (
+        <div className="mb-6">
+          <WidgetErrorBoundary>
+            <CricketScoreWidget wide />
+          </WidgetErrorBoundary>
+        </div>
+      )}
 
       {/* 2-Column Main Grid + Sidebar */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">

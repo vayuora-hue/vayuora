@@ -49,8 +49,16 @@
   }
 
   .ticker-wrapper:hover .ticker-track,
-  .ticker-wrapper:focus-within .ticker-track {
+  .ticker-wrapper:focus-within .ticker-track,
+  .ticker-wrapper:hover .market-ticker-track,
+  .ticker-wrapper:focus-within .market-ticker-track {
     animation-play-state: paused;
+  }
+
+  @media (min-width: 768px) {
+    .market-ticker-track {
+      animation: ticker 34s linear infinite;
+    }
   }
 
   /* Multi-line clamps */
@@ -85,7 +93,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .ticker-track {
+  .ticker-track,
+  .market-ticker-track {
     animation: none;
   }
 }

@@ -1,3 +1,5 @@
+import canonicalJson from './constituencies.json';
+
 /**
  * Vayuora Media — UP 403 Vidhan Sabha Election Data Hub (Mock seed dataset)
  * Structure designed for easy swap with REST API / WordPress Custom Post Type endpoint.
@@ -19,7 +21,7 @@ export const PARTY_META = PARTIES.reduce((acc, p) => {
   return acc;
 }, {});
 
-export const CONSTITUENCIES = [
+const RAW_CONSTITUENCIES = [
   {
     acCode: '175',
     slug: 'ac-175-lucknow-cantt',
@@ -456,6 +458,25 @@ export const CONSTITUENCIES = [
       'काशी के पारंपरिक शहरी क्षेत्र वाराणसी दक्षिण में बुनकर उद्योग, घाट सौंदर्यीकरण और पर्यटन यातायात प्रमुख विषय हैं। (डेमो फ़िल्टर कवरेज हेतु रिकॉर्ड शामिल)।',
   },
 ];
+
+// Merge canonical fields from src/data/constituencies.json so commits via /admin/mla-import
+// reflect automatically on the public UP 403 Data Hub & MLA profile pages after deploy.
+const CANONICAL_BY_AC = new Map(
+  canonicalJson.map((row) => [String(row.ac_code), row])
+);
+
+export const CONSTITUENCIES = RAW_CONSTITUENCIES.map((item) => {
+  const canon = CANONICAL_BY_AC.get(String(item.acCode));
+  if (!canon) return item;
+  return {
+    ...item,
+    party: canon.party || item.party,
+    termStatus: canon.term_status || '18वीं विधानसभा',
+    assetsRaw: canon.assets_raw || item.assetsDeclared,
+    criminalCasesRaw: canon.criminal_cases_raw || `${item.criminalCases} लंबित`,
+    factCheckNote: canon.fact_check_note || '',
+  };
+});
 
 // Featured quick-cards for homepage district widget
 export const HOMEPAGE_AC_HIGHLIGHTS = ['175', '110', '322'];

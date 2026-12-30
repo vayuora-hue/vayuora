@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   Calendar,
-  Sun,
   Newspaper,
   PlaySquare,
   Globe,
@@ -11,6 +10,8 @@ import {
   Search,
 } from 'lucide-react';
 import AdSlot from './AdSlot';
+import WeatherWidget from './widgets/WeatherWidget';
+import WidgetErrorBoundary from './widgets/WidgetErrorBoundary';
 import { getFormattedISTDate } from '../utils/seo';
 
 export default function Header({ onOpenSearch }) {
@@ -48,11 +49,15 @@ export default function Header({ onOpenSearch }) {
               <span className="num-tabular truncate">{formattedDate}</span>
             </span>
             <span className="hidden sm:inline-block w-px h-3.5 bg-gray-300" aria-hidden="true" />
-            <span className="inline-flex items-center gap-1.5 text-gray-600 whitespace-nowrap shrink-0">
-              <Sun className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-              <span className="num-tabular font-medium">रांची 19°C</span>
-              <span className="hidden md:inline text-gray-500">• साफ़ मौसम</span>
-            </span>
+            <WidgetErrorBoundary
+              fallback={
+                <span className="text-xs font-medium text-gray-600 whitespace-nowrap">
+                  रांची 19°C
+                </span>
+              }
+            >
+              <WeatherWidget />
+            </WidgetErrorBoundary>
           </div>
 
           {/* Right Utility Links & Social Icons */}

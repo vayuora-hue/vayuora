@@ -7,6 +7,10 @@ import DistrictWidget from '../components/DistrictWidget';
 import WebStoriesCarousel from '../components/WebStoriesCarousel';
 import NewsCard from '../components/NewsCard';
 import AdSlot from '../components/AdSlot';
+import CricketScoreWidget from '../components/widgets/CricketScoreWidget';
+import BullionWidget from '../components/widgets/BullionWidget';
+import FiiDiiSection from '../components/widgets/FiiDiiSection';
+import WidgetErrorBoundary from '../components/widgets/WidgetErrorBoundary';
 
 function CategorySection({ title, categorySlug, articles }) {
   if (!articles.length) return null;
@@ -157,6 +161,20 @@ export default function HomePage() {
       {/* 2. Interactive District Filter & UP AC 403 Quick Jump Widget */}
       <DistrictWidget />
 
+      {/* 2b. Live Pulse Utilities Band: Cricket Scoreboard + Bullion Rates */}
+      <section aria-label="लाइव क्रिकेट स्कोर व सर्राफा भाव" className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-stretch">
+        <div className="lg:col-span-7 flex flex-col">
+          <WidgetErrorBoundary>
+            <CricketScoreWidget wide />
+          </WidgetErrorBoundary>
+        </div>
+        <div className="lg:col-span-5 flex flex-col">
+          <WidgetErrorBoundary>
+            <BullionWidget />
+          </WidgetErrorBoundary>
+        </div>
+      </section>
+
       {/* 3. Featured Row: झारखंड, यूपी व नेशनल विशेष (mirrors Stitch UI Screenshot 2) */}
       <section aria-label="झारखंड, यूपी व नेशनल विशेष">
         <div className="flex items-center justify-between gap-2 mb-3.5">
@@ -224,6 +242,11 @@ export default function HomePage() {
           </div>
         </div>
       </div>
+
+      {/* 6. Dedicated FII / DII Flows & Market Analysis Section (Above Footer) */}
+      <WidgetErrorBoundary>
+        <FiiDiiSection />
+      </WidgetErrorBoundary>
     </div>
   );
 }
