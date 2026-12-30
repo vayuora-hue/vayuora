@@ -40,7 +40,7 @@ npm run preview  # Preview production build
 │   │   ├── Footer.jsx          # #111827 charcoal footer with dark logo & legal links
 │   │   └── Layout.jsx          # Shared shell
 │   ├── pages/
-│   │   ├── HomePage.jsx        # 3-column Dainik Jagran-style homepage
+│   │   ├── HomePage.jsx        # High-density 3-column homepage
 │   │   ├── CategoryPage.jsx    # /:category 2-col grid + trending & AdSense sidebar
 │   │   ├── ArticlePage.jsx     # /article/:slug with highlights, share, inline ads
 │   │   ├── ElectionsHubPage.jsx# /elections searchable UP 403 directory

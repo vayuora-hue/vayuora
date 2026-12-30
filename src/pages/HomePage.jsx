@@ -59,7 +59,7 @@ export default function HomePage() {
 
   return (
     <div className="max-w-[1320px] mx-auto px-3 sm:px-4 py-4 sm:py-6 space-y-6 sm:space-y-8">
-      {/* 1. Dainik Jagran-Style 3-Column Hero Grid */}
+      {/* 1. High-Density 3-Column Hero Grid */}
       <section aria-label="प्रमुख व ताज़ा समाचार" className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
         {/* Left Column: ताज़ा खबरें */}
         <aside className="order-2 lg:order-1 lg:col-span-3 bg-white border border-brand-border rounded-xl shadow-card overflow-hidden">
