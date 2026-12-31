@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "v1.0-national",
+  "stateMeta": {
+    "group": "B",
+    "stateCode": "JH",
+    "stateName": "Jharkhand",
+    "type": "State",
+    "assemblyTerm": "2024-2029",
+    "lastUpdated": "2027-01-01",
+    "totalSeats": 81,
+    "activeSeats": 81,
+    "vacantSeats": 0,
+    "majorityMark": 41,
+    "leadership": {
+      "chiefMinister": {
+        "name": "",
+        "party": ""
+      },
+      "speaker": {
+        "name": "",
+        "party": ""
+      },
+      "leaderOfOpposition": {
+        "name": "",
+        "party": ""
+      }
+    },
+    "partyTally": []
+  },
+  "members": []
+}

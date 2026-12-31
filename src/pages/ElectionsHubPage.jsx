@@ -11,6 +11,7 @@ import {
   AlertCircle,
 } from 'lucide-react';
 import { CONSTITUENCIES, PARTIES, PARTY_META } from '../data/constituencies';
+import nationalMaster from '../data/national/national-master.json';
 import { usePageMeta } from '../utils/seo';
 import AdSlot from '../components/AdSlot';
 
@@ -105,6 +106,47 @@ export default function ElectionsHubPage() {
               <p className="text-[11px] text-red-100">रिक्त (Vacant)</p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* National Vidhan Sabha v1.0-national Index (Groups A, B, C, D) */}
+      <section className="bg-white border border-brand-border rounded-xl shadow-card p-4 sm:p-5 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="text-base sm:text-lg font-extrabold text-brand-charcoal">
+              नेशनल विधानसभा डेटा हब (28 राज्य + 3 UT विधानसभाएं)
+            </h2>
+            <p className="text-xs text-gray-500">
+              स्कीमा: <code>{nationalMaster.schemaVersion}</code> • अभी उत्तर प्रदेश ({CONSTITUENCIES.length}/403) प्रोफ़ाइल लाइव
+            </p>
+          </div>
+          <span className="text-[11px] font-bold bg-brand-primary-light text-brand-primary px-2.5 py-0.5 rounded-full">
+            Group A • B • C • D
+          </span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          {Object.entries(nationalMaster.groups).map(([gKey, group]) => (
+            <div key={gKey} className="bg-brand-surface/70 border border-gray-200 rounded-lg p-3 space-y-1.5">
+              <p className="font-extrabold text-brand-primary">{group.label}</p>
+              <div className="flex flex-wrap gap-1">
+                {group.states.map((st) => (
+                  <span
+                    key={st.stateCode}
+                    className={`px-1.5 py-0.5 rounded text-[11px] font-semibold ${
+                      st.status === 'active'
+                        ? 'bg-brand-primary text-white'
+                        : st.status === 'scaffolded'
+                        ? 'bg-white border border-brand-primary/30 text-brand-primary'
+                        : 'bg-white border border-gray-200 text-gray-600'
+                    }`}
+                  >
+                    {st.stateNameHi}
+                    {st.loadedMembers ? ` (${st.loadedMembers})` : ''}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

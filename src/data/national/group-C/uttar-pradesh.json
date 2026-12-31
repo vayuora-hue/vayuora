@@ -1,0 +1,5173 @@
+{
+  "schemaVersion": "v1.0-national",
+  "stateMeta": {
+    "group": "C",
+    "stateCode": "UP",
+    "stateName": "Uttar Pradesh",
+    "type": "State",
+    "assemblyTerm": "2022-2027",
+    "lastUpdated": "2027-01-01",
+    "totalSeats": 403,
+    "activeSeats": 92,
+    "vacantSeats": 1,
+    "majorityMark": 202,
+    "leadership": {
+      "chiefMinister": {
+        "name": "Yogi Adityanath",
+        "party": "BJP"
+      },
+      "speaker": {
+        "name": "",
+        "party": ""
+      },
+      "leaderOfOpposition": {
+        "name": "",
+        "party": ""
+      }
+    },
+    "partyTally": [
+      {
+        "party": "BJP",
+        "alliance": "NDA",
+        "seats": 81
+      },
+      {
+        "party": "RLD",
+        "alliance": "NDA",
+        "seats": 1
+      },
+      {
+        "party": "SP",
+        "alliance": "INDIA",
+        "seats": 9
+      },
+      {
+        "party": "INC",
+        "alliance": "INDIA",
+        "seats": 1
+      },
+      {
+        "party": "AD-S",
+        "alliance": "NDA",
+        "seats": 1
+      }
+    ]
+  },
+  "members": [
+    {
+      "id": 56,
+      "constituencyCode": "UP-056",
+      "constituency": "गाजियाबाद",
+      "category": "GEN",
+      "district": "गाजियाबाद",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "Bye-Election",
+        "winnerName": "संजीव शर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 96946,
+        "voteSharePercent": 63.32,
+        "margin": 69351,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "स्नातक",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹2,78,88,595 (~₹2.79 करोड़) | चल: ₹1.26 करोड़ | अचल: ₹1.53 करोड़",
+        "liabilitiesINR": "Nil (शून्य)",
+        "criminalCases": 2024,
+        "officialBio": "गाजियाबाद जिले की क्रम संख्या 56 यानी गाजियाबाद विधानसभा सीट नवंबर 2024 के उपचुनाव में लगातार भाजपा के खाते में बनी रही। संजीव शर्मा ने सपा के सिंह राज जाटव को 69,351 वोटों के बड़े अंतर से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-56"
+      }
+    },
+    {
+      "id": 57,
+      "constituencyCode": "UP-057",
+      "constituency": "मोदीनगर",
+      "category": "GEN",
+      "district": "गाजियाबाद",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "डॉ. मंजू सिवाच",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 113349,
+        "voteSharePercent": 50.83,
+        "margin": 34619,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "MBBS (1987) एवं डिप्लोमा (1992)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹13,99,16,296 (~₹13.99 करोड़) | देनदारी: ₹85,42,804",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "गाजियाबाद जिले की मोदीनगर (AC 57) विधानसभा सीट से भाजपा की डॉ. मंजू सिवाच लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-57"
+      }
+    },
+    {
+      "id": 58,
+      "constituencyCode": "UP-058",
+      "constituency": "धौलाना",
+      "category": "GEN",
+      "district": "हापुड़",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "धर्मेश सिंह तोमर",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 125028,
+        "voteSharePercent": 44.8,
+        "margin": 12628,
+        "runnerUp": {
+          "name": "असलम अली",
+          "party": "SP",
+          "votesPolled": 112400
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹10,27,77,168 (~₹10.28 करोड़) | चल: ₹80.77 लाख | अचल: ₹9.47 करोड़",
+        "liabilitiesINR": "Nil (शून्य)",
+        "criminalCases": 1,
+        "officialBio": "हापुड़ जिले की धौलाना (AC 58) सीट पर 2022 में भाजपा के धर्मेश सिंह तोमर ने सपा के असलम अली को 12,628 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-58"
+      }
+    },
+    {
+      "id": 59,
+      "constituencyCode": "UP-059",
+      "constituency": "हापुड़ (SC)",
+      "category": "SC",
+      "district": "हापुड़",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "विजय पाल (आढ़ती)",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 97862,
+        "voteSharePercent": 39.84,
+        "margin": 7034,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "₹1,27,99,449",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 3,
+        "officialBio": "हापुड़ (SC, AC 59) से भाजपा के विजय पाल (आढ़ती) लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-59"
+      }
+    },
+    {
+      "id": 60,
+      "constituencyCode": "UP-060",
+      "constituency": "गढ़मुक्तेश्वर",
+      "category": "GEN",
+      "district": "हापुड़",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "हरेंद्र सिंह तेवतिया",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 26306,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एम.ए. (कानपुर वि.वि.)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "हापुड़ जिले की गढ़मुक्तेश्वर (AC 60) सीट से भाजपा के हरेंद्र सिंह तेवतिया विधायक हैं। वे पूर्व प्रधानमंत्री चौधरी चरण सिंह के नाती हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-60"
+      }
+    },
+    {
+      "id": 61,
+      "constituencyCode": "UP-061",
+      "constituency": "नोएडा",
+      "category": "GEN",
+      "district": "गौतमबुद्ध नगर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "पंकज सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 181513,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "बी.कॉम (DU), PGDM/MBA (एमिटी, 2001)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹4,79,91,479 (~₹4.80 करोड़) | देनदारी: ₹12,00,000",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "नोएडा (AC 61) से भाजपा के वरिष्ठ नेता पंकज सिंह लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-61"
+      }
+    },
+    {
+      "id": 62,
+      "constituencyCode": "UP-062",
+      "constituency": "दादरी",
+      "category": "GEN",
+      "district": "गौतमबुद्ध नगर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "तेजपाल सिंह नागर",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 138218,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एम.ए. (CCS वि.वि., 1996), बी.एड. (1978)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹5,94,42,594 (~₹5.94 करोड़) | देनदारी: ₹9,90,000",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "दादरी (AC 62) से भाजपा के तेजपाल सिंह नागर लगातार दूसरी बार विधायक हैं। 2022 में उन्होंने सपा के राजकुमार भाटी को 1,38,218 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-62"
+      }
+    },
+    {
+      "id": 63,
+      "constituencyCode": "UP-063",
+      "constituency": "जेवर",
+      "category": "GEN",
+      "district": "गौतमबुद्ध नगर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "धीरेंद्र सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 56315,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एम.ए. इतिहास (CCS वि.वि., 1988)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹10,32,71,114 (~₹10.33 करोड़) | चल: ₹3.00 करोड़ | अचल: ₹7.32 करोड़",
+        "liabilitiesINR": "₹1,02,99,585 (~₹1.03 करोड़)",
+        "criminalCases": 0,
+        "officialBio": "जेवर (AC 63) से भाजपा के धीरेंद्र सिंह लगातार दूसरी बार विधायक हैं। वे जेवर एयरपोर्ट और यूपी लिफ्ट एक्ट में अपनी भूमिका के लिए चर्चित रहे हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-63"
+      }
+    },
+    {
+      "id": 64,
+      "constituencyCode": "UP-064",
+      "constituency": "सिकंदराबाद",
+      "category": "GEN",
+      "district": "बुलंदशहर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "लक्ष्मी राज सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 125644,
+        "voteSharePercent": 46,
+        "margin": 29343,
+        "runnerUp": {
+          "name": "राहुल यादव",
+          "party": "SP",
+          "votesPolled": 96301
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एम.एससी. (2006) एवं एलएलबी (2013)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹5,91,92,901 (~₹5.92 करोड़) | देनदारी: ₹55,82,157",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 2,
+        "officialBio": "बुलंदशहर जिले की सिकंदराबाद (AC 64) सीट से भाजपा के लक्ष्मी राज सिंह विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-64"
+      }
+    },
+    {
+      "id": 65,
+      "constituencyCode": "UP-065",
+      "constituency": "बुलंदशहर",
+      "category": "GEN",
+      "district": "बुलंदशहर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "प्रदीप कुमार चौधरी",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 127076,
+        "voteSharePercent": 48.94,
+        "margin": 25830,
+        "runnerUp": {
+          "name": "मोहम्मद यूनुस",
+          "party": "RLD",
+          "votesPolled": 101246
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "12वीं पास",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹4,19,40,000 (~₹4.19 करोड़) | देनदारी: Nil",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 1,
+        "officialBio": "बुलंदशहर (AC 65) से भाजपा के प्रदीप कुमार चौधरी विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-65"
+      }
+    },
+    {
+      "id": 66,
+      "constituencyCode": "UP-066",
+      "constituency": "स्याना",
+      "category": "GEN",
+      "district": "बुलंदशहर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "देवेंद्र सिंह लोधी",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बुलंदशहर जिले की स्याना (AC 66) सीट से भाजपा के देवेंद्र सिंह लोधी लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-66"
+      }
+    },
+    {
+      "id": 67,
+      "constituencyCode": "UP-067",
+      "constituency": "अनूपशहर",
+      "category": "GEN",
+      "district": "बुलंदशहर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "संजय कुमार शर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बुलंदशहर जिले की अनूपशहर (AC 67) सीट से भाजपा के संजय कुमार शर्मा लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-67"
+      }
+    },
+    {
+      "id": 68,
+      "constituencyCode": "UP-068",
+      "constituency": "डिबाई",
+      "category": "GEN",
+      "district": "बुलंदशहर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "चंद्र पाल सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बुलंदशहर जिले की डिबाई (AC 68) सीट से भाजपा के चंद्र पाल सिंह विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-68"
+      }
+    },
+    {
+      "id": 69,
+      "constituencyCode": "UP-069",
+      "constituency": "शिकारपुर",
+      "category": "GEN",
+      "district": "बुलंदशहर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "अनिल शर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बुलंदशहर जिले की शिकारपुर (AC 69) सीट से भाजपा के अनिल शर्मा लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-69"
+      }
+    },
+    {
+      "id": 70,
+      "constituencyCode": "UP-070",
+      "constituency": "खुर्जा (SC)",
+      "category": "SC",
+      "district": "बुलंदशहर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "मीनाक्षी सिंह (Minakshi Singh)",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 137461,
+        "voteSharePercent": 53.21,
+        "margin": 67084,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "लॉ ग्रेजुएट (एमजेपी रुहेलखंड वि.वि., 2012)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹1,46,97,244 (~₹1.47 करोड़) | चल: ₹66.97 लाख | अचल: ₹80 लाख",
+        "liabilitiesINR": "₹36,50,000",
+        "criminalCases": 1,
+        "officialBio": "बुलंदशहर जिले की क्रम संख्या 70 यानी खुर्जा (सुरक्षित/SC) विधानसभा सीट से भाजपा की मीनाक्षी सिंह विधायक हैं। 2022 के चुनाव में उन्होंने सपा के बंशी सिंह को 67,084 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-70"
+      }
+    },
+    {
+      "id": 71,
+      "constituencyCode": "UP-071",
+      "constituency": "खैर (SC)",
+      "category": "SC",
+      "district": "अलीगढ़",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "Bye-Election",
+        "winnerName": "सुरेंद्र दिलेर (Surender Diler)",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "12वीं पास",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "₹53,64,082 (~₹53.64 लाख)",
+        "liabilitiesINR": "₹0 (शून्य)",
+        "criminalCases": 0,
+        "officialBio": "अलीगढ़ जिले की खैर (SC, AC 71) विधानसभा सीट पर 20 नवंबर 2024 को हुए उपचुनाव में भाजपा के सुरेंद्र दिलेर विजयी हुए।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-71"
+      }
+    },
+    {
+      "id": 72,
+      "constituencyCode": "UP-072",
+      "constituency": "बरौली",
+      "category": "GEN",
+      "district": "अलीगढ़",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "ठाकुर जयवीर सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 92000,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एम.एससी. (1985), बी.एड. (1986), एलएलबी (1990)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "चल संपत्ति: ₹5,43,57,510 (~₹5.44 करोड़)",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "अलीगढ़ जिले की बरौली (AC 72) सीट से भाजपा के वरिष्ठ नेता ठाकुर जयवीर सिंह विधायक हैं। वे पूर्व में प्रदेश सरकार में कैबिनेट मंत्री रह चुके हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-72"
+      }
+    },
+    {
+      "id": 73,
+      "constituencyCode": "UP-073",
+      "constituency": "अतरौली",
+      "category": "GEN",
+      "district": "अलीगढ़",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "संदीप कुमार सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 125691,
+        "voteSharePercent": 52.03,
+        "margin": 39324,
+        "runnerUp": {
+          "name": "वीरेश यादव",
+          "party": "SP",
+          "votesPolled": 86367
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एम.ए. (लीड्स बेकेट यूनिवर्सिटी, यूके, 2017)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹14,46,57,223 (~₹14.47 करोड़) | देनदारी: Nil",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "अलीगढ़ जिले की अतरौली (AC 73) सीट से भाजपा के संदीप कुमार सिंह लगातार दूसरी बार विधायक हैं और बेसिक शिक्षा राज्य मंत्री (स्वतंत्र प्रभार) हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-73"
+      }
+    },
+    {
+      "id": 74,
+      "constituencyCode": "UP-074",
+      "constituency": "छर्रा",
+      "category": "GEN",
+      "district": "अलीगढ़",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "रवेंद्र पाल सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 111293,
+        "voteSharePercent": 45.98,
+        "margin": 24327,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "10वीं पास (1980)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹8,05,34,784 (~₹8.05 करोड़) | देनदारी: Nil",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "अलीगढ़ जिले की छर्रा (AC 74) सीट से भाजपा के रवेंद्र पाल सिंह लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-74"
+      }
+    },
+    {
+      "id": 75,
+      "constituencyCode": "UP-075",
+      "constituency": "कोल",
+      "category": "GEN",
+      "district": "अलीगढ़",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "अनिल पाराशर",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "बी.एससी. एवं एलएलबी (1994)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹6,68,23,654 (~₹6.68 करोड़) | देनदारी: ₹1,51,32,412",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 1,
+        "officialBio": "अलीगढ़ जिले की कोल (AC 75) सीट से भाजपा के अनिल पाराशर विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-75"
+      }
+    },
+    {
+      "id": 76,
+      "constituencyCode": "UP-076",
+      "constituency": "अलीगढ़",
+      "category": "GEN",
+      "district": "अलीगढ़",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "मुक्ता संजीव राजा (Mukta Raja)",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 120389,
+        "voteSharePercent": 47.86,
+        "margin": 12786,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "12वीं पास (1983)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹1,59,74,190 (~₹1.60 करोड़) | चल: ₹1.16 करोड़ | अचल: ₹43.59 लाख",
+        "liabilitiesINR": "₹47,94,000",
+        "criminalCases": 0,
+        "officialBio": "अलीगढ़ जिले की क्रम संख्या 76 यानी अलीगढ़ विधानसभा सीट से भारतीय जनता पार्टी (BJP) की मुक्ता संजीव राजा विधायक हैं। 2022 के उत्तर प्रदेश विधानसभा चुनाव में उन्होंने सपा के जफर आलम को 12,786 वोटों के अंतर से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-76"
+      }
+    },
+    {
+      "id": 77,
+      "constituencyCode": "UP-077",
+      "constituency": "इगलास (SC)",
+      "category": "SC",
+      "district": "अलीगढ़",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "राजकुमार सहयोगी",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 127209,
+        "voteSharePercent": 52.35,
+        "margin": 59163,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "10वीं पास (1981)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹6,26,46,999 (~₹6.26 करोड़) | देनदारी: Nil",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "अलीगढ़ जिले की इगलास (SC, AC 77) सीट से भाजपा के राजकुमार सहयोगी लगातार दूसरी बार विधायक हैं। 2022 के चुनाव में उन्होंने रालोद के बीरपाल सिंह को 59,163 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-77"
+      }
+    },
+    {
+      "id": 78,
+      "constituencyCode": "UP-078",
+      "constituency": "हाथरस (SC)",
+      "category": "SC",
+      "district": "हाथरस",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "अंजुला सिंह माहौर",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 154655,
+        "voteSharePercent": 58.79,
+        "margin": 100856,
+        "runnerUp": {
+          "name": "संजीव कुमार",
+          "party": "BSP",
+          "votesPolled": 53799
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एलएलबी (डी.एस. कॉलेज अलीगढ़, 1991)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹4,51,09,357 (~₹4.51 करोड़) | देनदारी: Nil",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "हाथरस जिले की क्रम संख्या 78 यानी हाथरस (सुरक्षित/SC) सीट से भाजपा की अंजुला सिंह माहौर विधायक हैं। 2022 में उन्होंने बसपा के संजीव कुमार को 1,00,856 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-78"
+      }
+    },
+    {
+      "id": 79,
+      "constituencyCode": "UP-079",
+      "constituency": "सादाबाद",
+      "category": "GEN",
+      "district": "हाथरस",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "प्रदीप कुमार सिंह",
+        "party": "RLD",
+        "alliance": "NDA",
+        "votesPolled": 104874,
+        "voteSharePercent": 43.25,
+        "margin": 6437,
+        "runnerUp": {
+          "name": "रामवीर उपाध्याय",
+          "party": "BJP",
+          "votesPolled": 98437
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट (आगरा वि.वि., 1992)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹23,68,84,269 (~₹23.69 करोड़) | देनदारी: ₹4,90,90,791",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 332,
+        "officialBio": "हाथरस जिले की सादाबाद (AC 79) सीट पर 2022 में रालोद के प्रदीप कुमार सिंह ने दिग्गज रामवीर उपाध्याय (BJP) को 6,437 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-79"
+      }
+    },
+    {
+      "id": 80,
+      "constituencyCode": "UP-080",
+      "constituency": "सिकंदराराऊ",
+      "category": "GEN",
+      "district": "हाथरस",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "बीरेंद्र सिंह राणा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "हाथरस जिले की सिकंदराराऊ (AC 80) सीट से भाजपा के बीरेंद्र सिंह राणा लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-80"
+      }
+    },
+    {
+      "id": 81,
+      "constituencyCode": "UP-081",
+      "constituency": "छाता",
+      "category": "GEN",
+      "district": "मथुरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "चौधरी लक्ष्मी नारायण",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "मथुरा जिले की छाता (AC 81) सीट से भाजपा के वरिष्ठ नेता चौधरी लक्ष्मी नारायण विधायक एवं प्रदेश सरकार में कैबिनेट मंत्री (गन्ना विकास एवं चीनी मिलें) हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-81"
+      }
+    },
+    {
+      "id": 82,
+      "constituencyCode": "UP-082",
+      "constituency": "मांट",
+      "category": "GEN",
+      "district": "मथुरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "राजेश चौधरी",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 83958,
+        "voteSharePercent": 37.55,
+        "margin": 9580,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एलएलबी (आगरा वि.वि., 1994)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹7,36,33,252 (~₹7.36 करोड़) | देनदारी: ₹95,00,000",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 1,
+        "officialBio": "मथुरा जिले की मांट (AC 82) सीट पर 2022 में भाजपा के राजेश चौधरी ने श्याम सुंदर शर्मा को 9,580 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-82"
+      }
+    },
+    {
+      "id": 83,
+      "constituencyCode": "UP-083",
+      "constituency": "गोवर्धन",
+      "category": "GEN",
+      "district": "मथुरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "ठाकुर मेघश्याम सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "बी.ए. (1994) एवं एलएलबी (1997)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ~₹7.97 करोड़ (चल: ₹66.71 लाख, अचल: ₹7.30 करोड़)",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "मथुरा जिले की गोवर्धन (AC 83) सीट से भाजपा के ठाकुर मेघश्याम सिंह विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-83"
+      }
+    },
+    {
+      "id": 84,
+      "constituencyCode": "UP-084",
+      "constituency": "मथुरा",
+      "category": "GEN",
+      "district": "मथुरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "श्रीकांत शर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 158859,
+        "voteSharePercent": 60.26,
+        "margin": 109803,
+        "runnerUp": {
+          "name": "प्रदीप माथुर",
+          "party": "INC",
+          "votesPolled": 49056
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "स्नातक",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹1,22,67,101 (~₹1.23 करोड़) | देनदारी: ₹0",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "मथुरा (AC 84) विधानसभा सीट से भाजपा के वरिष्ठ नेता श्रीकांत शर्मा लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-84"
+      }
+    },
+    {
+      "id": 85,
+      "constituencyCode": "UP-085",
+      "constituency": "बलदेव (SC)",
+      "category": "SC",
+      "district": "मथुरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "पूरन प्रकाश (Puran Prakash)",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 108414,
+        "voteSharePercent": 44.14,
+        "margin": 25255,
+        "runnerUp": {
+          "name": "बबीता देवी",
+          "party": "RLD",
+          "votesPolled": 83159
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "ग्रेजुएट प्रोफेशनल",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹9,98,18,000 (~₹9.98 करोड़) | देनदारी: ₹19,04,000",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "मथुरा जिले की बलदेव (SC, AC 85) सीट से भाजपा के पूरन प्रकाश लगातार तीसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-85"
+      }
+    },
+    {
+      "id": 86,
+      "constituencyCode": "UP-086",
+      "constituency": "एत्मादपुर",
+      "category": "GEN",
+      "district": "आगरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "डॉ. धर्मपाल सिंह (Dr. Dharmpal Singh)",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 146603,
+        "voteSharePercent": 48.77,
+        "margin": 47924,
+        "runnerUp": {
+          "name": "प्रबल प्रताप सिंह",
+          "party": "BSP",
+          "votesPolled": 98679
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "डॉक्टरेट (Doctorate)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹7.18 करोड़ | शुद्ध संपत्ति: ₹7.18 करोड़",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 2022,
+        "officialBio": "आगरा जिले की क्रम संख्या 86 यानी एत्मादपुर विधानसभा सीट (आगरा लोकसभा क्षेत्र) से भारतीय जनता पार्टी (BJP) के डॉ. धर्मपाल सिंह विधायक हैं। 2022 के उत्तर प्रदेश विधानसभा चुनाव में उन्होंने बसपा के प्रबल प्रताप सिंह को 47,924 वोटों के अंतर से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-86"
+      }
+    },
+    {
+      "id": 87,
+      "constituencyCode": "UP-087",
+      "constituency": "आगरा कैंट (SC)",
+      "category": "SC",
+      "district": "आगरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "डॉ. गिर्राज सिंह धर्मेश (Dr. G S Dharmesh)",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 117796,
+        "voteSharePercent": 46.8,
+        "margin": 48697,
+        "runnerUp": {
+          "name": "कुंवर चंद",
+          "party": "SP",
+          "votesPolled": 69099
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "ग्रेजुएट प्रोफेशनल",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 2022,
+        "officialBio": "आगरा जिले की क्रम संख्या 87 यानी आगरा कैंट (सुरक्षित/SC) विधानसभा सीट से भारतीय जनता पार्टी (BJP) के वरिष्ठ नेता डॉ. गिर्राज सिंह धर्मेश लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-87"
+      }
+    },
+    {
+      "id": 88,
+      "constituencyCode": "UP-088",
+      "constituency": "आगरा दक्षिण",
+      "category": "GEN",
+      "district": "आगरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "योगेंद्र उपाध्याय",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 109262,
+        "voteSharePercent": 52.39,
+        "margin": 56640,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹4,56,22,250 (~₹4.56 करोड़) | चल: ₹94.22 लाख | अचल: ₹3.62 करोड़",
+        "liabilitiesINR": "Nil (शून्य)",
+        "criminalCases": 4,
+        "officialBio": "आगरा जिले की आगरा दक्षिण (AC 88) सीट से भाजपा के वरिष्ठ नेता योगेंद्र उपाध्याय लगातार तीसरी बार विधायक हैं और प्रदेश सरकार में उच्च शिक्षा कैबिनेट मंत्री हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-88"
+      }
+    },
+    {
+      "id": 89,
+      "constituencyCode": "UP-089",
+      "constituency": "आगरा उत्तर",
+      "category": "GEN",
+      "district": "आगरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "पुरुषोत्तम खंडेलवाल",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 153817,
+        "voteSharePercent": 63.89,
+        "margin": 112370,
+        "runnerUp": {
+          "name": "शब्बीर अब्बास",
+          "party": "BSP",
+          "votesPolled": 41447
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹1,17,89,777 (~₹1.18 करोड़) | देनदारी: Nil",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "आगरा उत्तर (AC 89) विधानसभा सीट से भाजपा के वरिष्ठ नेता पुरुषोत्तम खंडेलवाल लगातार दूसरी बार विधायक हैं। 2022 में उन्होंने बसपा के शब्बीर अब्बास को 1,12,370 वोटों के बड़े अंतर से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-89"
+      }
+    },
+    {
+      "id": 90,
+      "constituencyCode": "UP-090",
+      "constituency": "आगरा ग्रामीण (SC)",
+      "category": "SC",
+      "district": "आगरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "बेबी रानी मौर्य",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 137310,
+        "voteSharePercent": 52.63,
+        "margin": 76608,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹2,86,72,774 (~₹2.87 करोड़) | देनदारी: ₹0",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "आगरा ग्रामीण (सुरक्षित/SC, AC 90) सीट से भाजपा की वरिष्ठ नेता बेबी रानी मौर्य विधायक हैं। वे पूर्व में उत्तराखंड की राज्यपाल रह चुकी हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-90"
+      }
+    },
+    {
+      "id": 91,
+      "constituencyCode": "UP-091",
+      "constituency": "फतेहपुर सीकरी",
+      "category": "GEN",
+      "district": "आगरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "चौधरी बाबूलाल (Babulal)",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 112095,
+        "voteSharePercent": 46.14,
+        "margin": 47269,
+        "runnerUp": {
+          "name": "बृजेश कुमार चाहर",
+          "party": "RLD",
+          "votesPolled": 64826
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "10वीं पास",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹6,71,37,618 (~₹6.71 करोड़) | देनदारी: ₹9,00,000",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 2022,
+        "officialBio": "फतेहपुर सीकरी (AC 91) सीट से भाजपा के वरिष्ठ नेता चौधरी बाबूलाल विधायक हैं। वे पूर्व में फतेहपुर सीकरी से सांसद (2014–2019) भी रहे हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-91"
+      }
+    },
+    {
+      "id": 92,
+      "constituencyCode": "UP-092",
+      "constituency": "खैरागढ़",
+      "category": "GEN",
+      "district": "आगरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "भगवान सिंह कुशवाहा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 96574,
+        "voteSharePercent": 47.05,
+        "margin": 36497,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "ग्रेजुएट प्रोफेशनल",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति: ₹1,14,44,482 (~₹1.14 करोड़) | देनदारी: ₹0",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 1,
+        "officialBio": "आगरा जिले की खैरागढ़ (AC 92) सीट से भाजपा के भगवान सिंह कुशवाहा विधायक हैं। 2022 में उन्होंने कांग्रेस के रामनाथ सिंह सिकरवार को 36,497 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-92"
+      }
+    },
+    {
+      "id": 93,
+      "constituencyCode": "UP-093",
+      "constituency": "फतेहाबाद",
+      "category": "GEN",
+      "district": "आगरा",
+      "division": "Uttar Pradesh",
+      "status": "Vacant",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "छोटे लाल वर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 108811,
+        "voteSharePercent": 50.46,
+        "margin": 53235,
+        "runnerUp": {
+          "name": "रूपाली दीक्षित",
+          "party": "SP",
+          "votesPolled": 55576
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "Former MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "आगरा जिले की फतेहाबाद (AC 93) विधानसभा सीट वर्तमान में रिक्त (Vacant) है। इस सीट से भाजपा विधायक छोटे लाल वर्मा का 24 सितंबर 2026 को नोएडा में इलाज के दौरान निधन हो गया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-93"
+      }
+    },
+    {
+      "id": 94,
+      "constituencyCode": "UP-094",
+      "constituency": "बाह",
+      "category": "GEN",
+      "district": "आगरा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "रानी पक्षालिका सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "आगरा जिले की बाह (AC 94) विधानसभा सीट से भाजपा की रानी पक्षालिका सिंह लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-94"
+      }
+    },
+    {
+      "id": 95,
+      "constituencyCode": "UP-095",
+      "constituency": "टूंडला (SC)",
+      "category": "SC",
+      "district": "फिरोजाबाद",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "प्रेमपाल सिंह धनगर",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "फिरोजाबाद जिले की टूंडला (SC, AC 95) सीट से भाजपा के प्रेमपाल सिंह धनगर लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-95"
+      }
+    },
+    {
+      "id": 108,
+      "constituencyCode": "UP-108",
+      "constituency": "भोगांव",
+      "category": "GEN",
+      "district": "मैनपुरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "राम नरेश अग्निहोत्री (Ram Naresh Agnihotri)",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 4767,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "ग्रेजुएट प्रोफेशनल",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹9,15,60,564 (~₹9.16 करोड़) — देनदारी: ₹8,25,000 (~₹8.25 लाख)।",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "मैनपुरी जिले की क्रम संख्या 108 यानी भोगांव विधानसभा सीट (मैनपुरी लोकसभा क्षेत्र) से भारतीय जनता पार्टी (BJP) के राम नरेश अग्निहोत्री लगातार दूसरी बार विधायक हैं। 2022 के उत्तर प्रदेश विधानसभा चुनाव में उन्होंने समाजवादी पार्टी (SP) के आलोक कुमार शाक्य को 4,767 वोटों के बेहद करीबी अंतर से हराकर इस सीट पर भाजपा का कब्जा बरकरार रखा।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-108"
+      }
+    },
+    {
+      "id": 109,
+      "constituencyCode": "UP-109",
+      "constituency": "किशनी (SC)",
+      "category": "SC",
+      "district": "मैनपुरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "ईं. बृजेश कठेरिया (Eng. Brajesh Katheriya)",
+        "party": "SP",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 19151,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "स्नातक (Graduate)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹1,74,61,905 (~₹1.75 करोड़) — देनदारी: ₹30,24,906 (~₹30.25 लाख)।",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "मैनपुरी जिले की क्रम संख्या 109 यानी किशनी (सुरक्षित/SC) विधानसभा सीट से समाजवादी पार्टी (SP) के ईं. बृजेश कठेरिया लगातार तीसरी बार विधायक हैं। 2022 के विधानसभा चुनाव में उन्होंने भाजपा के डॉ. प्रिया रंजन आशु दिवाकर को 19,151 वोटों के अंतर से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-109"
+      }
+    },
+    {
+      "id": 110,
+      "constituencyCode": "UP-110",
+      "constituency": "करहल",
+      "category": "GEN",
+      "district": "मैनपुरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "Bye-Election",
+        "winnerName": "तेज प्रताप सिंह / तेज प्रताप यादव",
+        "party": "SP",
+        "alliance": "INDIA",
+        "votesPolled": 104304,
+        "voteSharePercent": 50.45,
+        "margin": 14725,
+        "runnerUp": {
+          "name": "अनुजेश प्रताप सिंह",
+          "party": "BJP",
+          "votesPolled": 89579
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "स्नातक (2024 शपथपत्र)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2024): ₹12,67,72,000 (~₹12.68 करोड़) — देनदारी: ₹2,29,05,000।",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "मैनपुरी जिले की क्रम संख्या 110 यानी करहल विधानसभा सीट से नवंबर 2024 के उपचुनाव में सपा के तेज प्रताप सिंह (तेज प्रताप यादव) ने भाजपा के अनुजेश प्रताप सिंह को 14,725 वोटों के अंतर से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-110"
+      }
+    },
+    {
+      "id": 111,
+      "constituencyCode": "UP-111",
+      "constituency": "गुन्नौर",
+      "category": "GEN",
+      "district": "संभल",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "रामखिलाड़ी सिंह / रामखिलाड़ी सिंह यादव",
+        "party": "SP",
+        "alliance": "INDIA",
+        "votesPolled": 123969,
+        "voteSharePercent": 51.38,
+        "margin": 29529,
+        "runnerUp": {
+          "name": "अजीत कुमार उर्फ राजू यादव",
+          "party": "BJP",
+          "votesPolled": 94440
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "बी.एससी. (एग्रीकल्चर) एवं बी.एड., रुहेलखंड विश्वविद्यालय",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹4,28,06,584 (~₹4.28 करोड़) — देनदारी: ₹11,23,144।",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "संभल जिले की क्रम संख्या 111 यानी गुन्नौर विधानसभा सीट से सपा के रामखिलाड़ी सिंह विधायक हैं। 2022 के चुनाव में उन्होंने भाजपा के अजीत कुमार उर्फ राजू यादव को 29,529 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-111"
+      }
+    },
+    {
+      "id": 112,
+      "constituencyCode": "UP-112",
+      "constituency": "बिसौली (SC)",
+      "category": "SC",
+      "district": "बदायूं",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "आशुतोष मौर्य उर्फ राजू",
+        "party": "SP",
+        "alliance": "INDIA",
+        "votesPolled": 110569,
+        "voteSharePercent": 44.23,
+        "margin": 1834,
+        "runnerUp": {
+          "name": "कुशाग्र सागर",
+          "party": "BJP",
+          "votesPolled": 108735
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "10वीं पास",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹30,47,93,053 (~₹30.48 करोड़) — देनदारी: Nil।",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बदायूं जिले की बिसौली (SC, AC 112) सीट से सपा के आशुतोष मौर्य उर्फ राजू ने 2022 में भाजपा के कुशाग्र सागर को 1,834 वोटों के बेहद कम अंतर से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-112"
+      }
+    },
+    {
+      "id": 113,
+      "constituencyCode": "UP-113",
+      "constituency": "सहसवान",
+      "category": "GEN",
+      "district": "बदायूं",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "बृजेश यादव",
+        "party": "SP",
+        "alliance": "INDIA",
+        "votesPolled": 83673,
+        "voteSharePercent": 33.4,
+        "margin": 13945,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "12वीं पास (1996)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹8,08,25,637 (~₹8.08 करोड़) — देनदारी: ₹12,74,446।",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बदायूं जिले की सहसवान (AC 113) सीट से सपा के बृजेश यादव ने 2022 में बसपा के मुसर्रत अली को 13,945 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-113"
+      }
+    },
+    {
+      "id": 114,
+      "constituencyCode": "UP-114",
+      "constituency": "बिल्सी",
+      "category": "GEN",
+      "district": "बदायूं",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "हरीश शाक्य / हरीश चंद्र",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 93500,
+        "voteSharePercent": 45.54,
+        "margin": 25115,
+        "runnerUp": {
+          "name": "चंद्र प्रकाश मौर्य",
+          "party": "SP",
+          "votesPolled": 68385
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बदायूं जिले की बिल्सी (AC 114) सीट से भाजपा के हरीश शाक्य (हरीश चंद्र) ने 2022 में सपा के चंद्र प्रकाश मौर्य को 25,115 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-114"
+      }
+    },
+    {
+      "id": 115,
+      "constituencyCode": "UP-115",
+      "constituency": "बदायूं",
+      "category": "GEN",
+      "district": "बदायूं",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "महेश चंद्र गुप्ता",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 11179,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "10वीं पास (1972)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹5,42,73,463 (~₹5.43 करोड़) — देनदारी: ₹28,87,978।",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बदायूं सदर (AC 115) से भाजपा के महेश चंद्र गुप्ता ने 2022 में सपा के रईस अहमद को 11,179 वोटों से हराया। वे पूर्व राज्य मंत्री रहे हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-115"
+      }
+    },
+    {
+      "id": 116,
+      "constituencyCode": "UP-116",
+      "constituency": "शेखूपुर",
+      "category": "GEN",
+      "district": "बदायूं",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "हिमांशु यादव",
+        "party": "SP",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 6100,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "12वीं पास",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹2,79,43,989 (~₹2.79 करोड़) — देनदारी: Nil।",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बदायूं जिले की शेखूपुर (AC 116) सीट से सपा के हिमांशु यादव ने 2022 में भाजपा के धर्मेंद्र कुमार सिंह शाक्य को 6,100 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-116"
+      }
+    },
+    {
+      "id": 117,
+      "constituencyCode": "UP-117",
+      "constituency": "दातागंज",
+      "category": "GEN",
+      "district": "बदायूं",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "राजीव कुमार सिंह उर्फ बब्बू भैया",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 107591,
+        "voteSharePercent": 45.34,
+        "margin": 9476,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बदायूं जिले की दातागंज (AC 117) सीट से भाजपा के राजीव कुमार सिंह उर्फ बब्बू भैया ने 2022 में सपा के अर्जुन सिंह को 9,476 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-117"
+      }
+    },
+    {
+      "id": 118,
+      "constituencyCode": "UP-118",
+      "constituency": "बहेड़ी",
+      "category": "GEN",
+      "district": "बरेली",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "अताउर रहमान",
+        "party": "SP",
+        "alliance": "INDIA",
+        "votesPolled": 124145,
+        "voteSharePercent": 46.67,
+        "margin": 3355,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "डिप्लोमा इंजीनियरिंग (AMU)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बरेली जिले की बहेड़ी (AC 118) सीट से सपा के अताउर रहमान ने 2022 में भाजपा के छत्रपाल सिंह को 3,355 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-118"
+      }
+    },
+    {
+      "id": 119,
+      "constituencyCode": "UP-119",
+      "constituency": "मीरगंज",
+      "category": "GEN",
+      "district": "बरेली",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "डॉ. डी. सी. वर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 116435,
+        "voteSharePercent": 50.98,
+        "margin": 32480,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "वेटरनरी साइंस मास्टर डिग्री (IVRI बरेली, 2001)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बरेली जिले की मीरगंज (AC 119) सीट से भाजपा के डॉ. डी. सी. वर्मा ने 2022 में सपा के सुल्तान बेग को 32,480 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-119"
+      }
+    },
+    {
+      "id": 120,
+      "constituencyCode": "UP-120",
+      "constituency": "भोजीपुरा",
+      "category": "GEN",
+      "district": "बरेली",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "शहजिल इस्लाम अंसारी",
+        "party": "SP",
+        "alliance": "INDIA",
+        "votesPolled": 119402,
+        "voteSharePercent": 45.88,
+        "margin": 9409,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "बीबीए (MJP रुहेलखंड विश्वविद्यालय, 2003)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बरेली जिले की भोजीपुरा (AC 120) सीट से सपा के शहजिल इस्लाम अंसारी ने 2022 में भाजपा के बहोरन लाल मौर्य को 9,409 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-120"
+      }
+    },
+    {
+      "id": 121,
+      "constituencyCode": "UP-121",
+      "constituency": "नवाबगंज",
+      "category": "GEN",
+      "district": "बरेली",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "डॉ. एम. पी. आर्य",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 111113,
+        "voteSharePercent": 48.2,
+        "margin": 9237,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "MBBS (GSVM मेडिकल कॉलेज कानपुर, 1985)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बरेली जिले की नवाबगंज (AC 121) सीट से भाजपा के डॉ. एम. पी. आर्य ने 2022 में सपा के भगवत सरन गंगवार को 9,237 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-121"
+      }
+    },
+    {
+      "id": 122,
+      "constituencyCode": "UP-122",
+      "constituency": "फरीदपुर (SC)",
+      "category": "SC",
+      "district": "बरेली",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "प्रो. श्याम बिहारी लाल (दिवंगत)",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 92070,
+        "voteSharePercent": 45.22,
+        "margin": 2921,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "Ph.D. (MJPR विश्वविद्यालय बरेली, 1998)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बरेली जिले की फरीदपुर (SC, AC 122) सीट से भाजपा के प्रो. श्याम बिहारी लाल 2017 और 2022 में विधायक रहे। ECI की रिपोर्ट के अनुसार 2 जनवरी 2026 को उनका निधन हो गया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-122"
+      }
+    },
+    {
+      "id": 123,
+      "constituencyCode": "UP-123",
+      "constituency": "बिथरी चैनपुर",
+      "category": "GEN",
+      "district": "बरेली",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "डॉ. राघवेंद्र शर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 115417,
+        "voteSharePercent": 46.53,
+        "margin": 15841,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "MS ऑर्थोपेडिक (गोरखपुर विश्वविद्यालय, 2001)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बरेली जिले की बिथरी चैनपुर (AC 123) सीट से भाजपा के डॉ. राघवेंद्र शर्मा ने 2022 में सपा के अगम कुमार मौर्य को 15,841 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-123"
+      }
+    },
+    {
+      "id": 124,
+      "constituencyCode": "UP-124",
+      "constituency": "बरेली",
+      "category": "GEN",
+      "district": "बरेली",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "डॉ. अरुण कुमार सक्सेना",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 129014,
+        "voteSharePercent": 53.8,
+        "margin": 32320,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "MBBS (KGMU लखनऊ, 1970)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बरेली (AC 124) सीट से भाजपा के डॉ. अरुण कुमार सक्सेना लगातार तीसरी बार विधायक और उत्तर प्रदेश सरकार में वन एवं पर्यावरण राज्य मंत्री हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-124"
+      }
+    },
+    {
+      "id": 125,
+      "constituencyCode": "UP-125",
+      "constituency": "बरेली कैंट",
+      "category": "GEN",
+      "district": "बरेली",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "संजीव अग्रवाल",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 98931,
+        "voteSharePercent": 50.6,
+        "margin": 10768,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "बरेली कैंट (AC 125) से भाजपा के संजीव अग्रवाल ने अपने पहले ही विधानसभा चुनाव (2022) में 10,768 वोटों से जीत दर्ज की।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-125"
+      }
+    },
+    {
+      "id": 126,
+      "constituencyCode": "UP-126",
+      "constituency": "आंवला",
+      "category": "GEN",
+      "district": "बरेली",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "धर्मपाल सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 88956,
+        "voteSharePercent": 46.45,
+        "margin": 18424,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "आंवला (AC 126) से भाजपा के धर्मपाल सिंह लगातार तीसरी बार विधायक और उत्तर प्रदेश में पशुधन एवं दुग्ध विकास कैबिनेट मंत्री हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-126"
+      }
+    },
+    {
+      "id": 127,
+      "constituencyCode": "UP-127",
+      "constituency": "पीलीभीत",
+      "category": "GEN",
+      "district": "पीलीभीत",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "संजय सिंह गंगवार",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 125506,
+        "voteSharePercent": 48.08,
+        "margin": 6970,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "बी.एससी. (कानपुर विश्वविद्यालय, 2000)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "पीलीभीत (AC 127) से भाजपा के संजय सिंह गंगवार लगातार दूसरी बार विधायक और उत्तर प्रदेश सरकार में गन्ना विकास राज्य मंत्री हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-127"
+      }
+    },
+    {
+      "id": 128,
+      "constituencyCode": "UP-128",
+      "constituency": "बरखेड़ा",
+      "category": "GEN",
+      "district": "पीलीभीत",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "जयद्रथ उर्फ प्रवक्तानंद",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "पीलीभीत जिले की बरखेड़ा (AC 128) सीट से भाजपा के जयद्रथ उर्फ प्रवक्तानंद (स्वामी प्रवक्तानंद) विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-128"
+      }
+    },
+    {
+      "id": 129,
+      "constituencyCode": "UP-129",
+      "constituency": "पूरनपुर (SC)",
+      "category": "SC",
+      "district": "पीलीभीत",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "बाबूराम पासवान",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "पीलीभीत जिले की पूरनपुर (SC, AC 129) सीट से भाजपा के बाबूराम पासवान लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-129"
+      }
+    },
+    {
+      "id": 130,
+      "constituencyCode": "UP-130",
+      "constituency": "बीसलपुर",
+      "category": "GEN",
+      "district": "पीलीभीत",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "विवेक कुमार वर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 121142,
+        "voteSharePercent": 50.55,
+        "margin": 50409,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "पीलीभीत जिले की बीसलपुर (AC 130) सीट से भाजपा के विवेक कुमार वर्मा ने 2022 में सपा की दिव्या गंगवार को 50,409 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-130"
+      }
+    },
+    {
+      "id": 131,
+      "constituencyCode": "UP-131",
+      "constituency": "कटरा",
+      "category": "GEN",
+      "district": "शाहजहांपुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "वीर विक्रम सिंह प्रिंस",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 77800,
+        "voteSharePercent": 39.9,
+        "margin": 357,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "शाहजहांपुर जिले की कटरा (AC 131) सीट से भाजपा के वीर विक्रम सिंह प्रिंस ने 2022 में सपा के राजेश यादव को महज 357 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-131"
+      }
+    },
+    {
+      "id": 132,
+      "constituencyCode": "UP-132",
+      "constituency": "जलालाबाद",
+      "category": "GEN",
+      "district": "शाहजहांपुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "हरि प्रकाश वर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 99609,
+        "voteSharePercent": 45.97,
+        "margin": 4572,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "लॉ ग्रेजुएट (2006)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "शाहजहांपुर जिले की जलालाबाद (AC 132) सीट से भाजपा के हरि प्रकाश वर्मा ने 2022 में सपा के नीरज नलिनीश को 4,572 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-132"
+      }
+    },
+    {
+      "id": 133,
+      "constituencyCode": "UP-133",
+      "constituency": "तिलहर",
+      "category": "GEN",
+      "district": "शाहजहांपुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "सलोना कुशवाहा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 102307,
+        "voteSharePercent": 47.93,
+        "margin": 13277,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "शाहजहांपुर जिले की तिलहर (AC 133) सीट से भाजपा की सलोना कुशवाहा ने 2022 में सपा के रोशन लाल वर्मा को 13,277 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-133"
+      }
+    },
+    {
+      "id": 134,
+      "constituencyCode": "UP-134",
+      "constituency": "पुवायां (SC)",
+      "category": "SC",
+      "district": "शाहजहांपुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "चेतराम",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 129785,
+        "voteSharePercent": 55.62,
+        "margin": 51578,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "ग्रेजुएट प्रोफेशनल",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "शाहजहांपुर जिले की पुवायां (SC, AC 134) सीट से भाजपा के चेतराम ने 2022 में सपा के उपेंद्र पाल सिंह को 51,578 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-134"
+      }
+    },
+    {
+      "id": 135,
+      "constituencyCode": "UP-135",
+      "constituency": "शाहजहांपुर",
+      "category": "GEN",
+      "district": "शाहजहांपुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "सुरेश कुमार खन्ना",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 109942,
+        "voteSharePercent": 48.98,
+        "margin": 9313,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "ग्रेजुएट प्रोफेशनल",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "शाहजहांपुर (AC 135) से भाजपा के वरिष्ठ नेता सुरेश कुमार खन्ना 1989 से लगातार 9वीं बार विधायक और कैबिनेट मंत्री हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-135"
+      }
+    },
+    {
+      "id": 136,
+      "constituencyCode": "UP-136",
+      "constituency": "ददरौल",
+      "category": "GEN",
+      "district": "शाहजहांपुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "Bye-Election",
+        "winnerName": "अरविंद कुमार सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "शाहजहांपुर की ददरौल (AC 136) सीट से भाजपा के अरविंद कुमार सिंह ने 13 मई 2024 को हुए उपचुनाव में जीत दर्ज की।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-136"
+      }
+    },
+    {
+      "id": 137,
+      "constituencyCode": "UP-137",
+      "constituency": "पलिया",
+      "category": "GEN",
+      "district": "लखीमपुर खीरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "हरविंदर कुमार साहनी उर्फ रोमी साहनी",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 118864,
+        "voteSharePercent": 50.2,
+        "margin": 38129,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "स्नातक",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "लखीमपुर खीरी की पलिया (AC 137) सीट से भाजपा के हरविंदर कुमार साहनी उर्फ रोमी साहनी लगातार तीसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-137"
+      }
+    },
+    {
+      "id": 138,
+      "constituencyCode": "UP-138",
+      "constituency": "निघासन",
+      "category": "GEN",
+      "district": "लखीमपुर खीरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "शशांक वर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 126488,
+        "voteSharePercent": 53.41,
+        "margin": 41009,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एमबीए (ICFAI हैदराबाद, 2016)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "लखीमपुर खीरी की निघासन (AC 138) सीट से भाजपा के शशांक वर्मा लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-138"
+      }
+    },
+    {
+      "id": 139,
+      "constituencyCode": "UP-139",
+      "constituency": "गोला गोकर्णनाथ",
+      "category": "GEN",
+      "district": "लखीमपुर खीरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "Bye-Election",
+        "winnerName": "अमन गिरि",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 34310,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "बीबीए, एलएलबी (ऑनर्स), ICFAI हैदराबाद",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹5,02,56,506 (~₹5.03 करोड़) — देनदारी: ₹4,29,663। ITR (2021-22): ₹4,72,000।",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "लखीमपुर खीरी की गोला गोकर्णनाथ (AC 139) सीट से भाजपा के अमन गिरि नवंबर 2022 उपचुनाव में जीतकर विधायक बने।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-139"
+      }
+    },
+    {
+      "id": 140,
+      "constituencyCode": "UP-140",
+      "constituency": "श्रीनगर (SC)",
+      "category": "SC",
+      "district": "लखीमपुर खीरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "मंजू त्यागी",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 108249,
+        "voteSharePercent": 47.21,
+        "margin": 17608,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एम.ए. (कानपुर विश्वविद्यालय, 2004)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "लखीमपुर खीरी की श्रीनगर (SC, AC 140) सीट से भाजपा की मंजू त्यागी लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-140"
+      }
+    },
+    {
+      "id": 141,
+      "constituencyCode": "UP-141",
+      "constituency": "धौरहरा",
+      "category": "GEN",
+      "district": "लखीमपुर खीरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "विनोद शंकर अवस्थी",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 113498,
+        "voteSharePercent": 49.49,
+        "margin": 24610,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "लखीमपुर खीरी की धौरहरा (AC 141) सीट से भाजपा के विनोद शंकर अवस्थी ने 2022 में सपा के वरुण सिंह को 24,610 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-141"
+      }
+    },
+    {
+      "id": 142,
+      "constituencyCode": "UP-142",
+      "constituency": "लखीमपुर",
+      "category": "GEN",
+      "district": "लखीमपुर खीरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "योगेश वर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 127663,
+        "voteSharePercent": 47.38,
+        "margin": 20578,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट (कानपुर विश्वविद्यालय, 2000)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "लखीमपुर (AC 142) सीट से भाजपा के योगेश वर्मा ने 2022 में सपा के उत्कर्ष वर्मा मधुर को 20,578 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-142"
+      }
+    },
+    {
+      "id": 143,
+      "constituencyCode": "UP-143",
+      "constituency": "कस्ता (SC)",
+      "category": "SC",
+      "district": "लखीमपुर खीरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "सौरभ सिंह / सौरभ सिंह सोनू",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 103315,
+        "voteSharePercent": 47.93,
+        "margin": 13817,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "लॉ में पोस्ट ग्रेजुएट (देहरादून, 2013-14)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "लखीमपुर खीरी की कस्ता (SC, AC 143) सीट से भाजपा के सौरभ सिंह सोनू ने 2022 में सपा के सुनील कुमार लाला को 13,817 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-143"
+      }
+    },
+    {
+      "id": 144,
+      "constituencyCode": "UP-144",
+      "constituency": "मोहम्मदी",
+      "category": "GEN",
+      "district": "लखीमपुर खीरी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "लोकेंद्र प्रताप सिंह",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "लखीमपुर खीरी की मोहम्मदी (AC 144) सीट से भाजपा के लोकेंद्र प्रताप सिंह लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-144"
+      }
+    },
+    {
+      "id": 145,
+      "constituencyCode": "UP-145",
+      "constituency": "महोली",
+      "category": "GEN",
+      "district": "सीतापुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "शशांक त्रिवेदी",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "सीतापुर जिले की महोली (AC 145) सीट से भाजपा के शशांक त्रिवेदी लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-145"
+      }
+    },
+    {
+      "id": 146,
+      "constituencyCode": "UP-146",
+      "constituency": "सीतापुर",
+      "category": "GEN",
+      "district": "सीतापुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "राकेश राठौर 'गुरु'",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 99349,
+        "voteSharePercent": 42.72,
+        "margin": 1253,
+        "runnerUp": {
+          "name": "राधेश्याम जायसवाल",
+          "party": "SP",
+          "votesPolled": 98096
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "सीतापुर जिले की क्रम संख्या 146 यानी सीतापुर (सदर) विधानसभा सीट से भाजपा के राकेश राठौर 'गुरु' विधायक हैं और 25 मार्च 2022 को नगर विकास / नगरीय रोजगार एवं गरीबी उन्मूलन राज्य मंत्री बने।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-146"
+      }
+    },
+    {
+      "id": 147,
+      "constituencyCode": "UP-147",
+      "constituency": "हरगांव (SC)",
+      "category": "SC",
+      "district": "सीतापुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "सुरेश राही",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "पोस्ट ग्रेजुएट (कानपुर विश्वविद्यालय, 1995)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "कुल संपत्ति (2022): ₹3,39,86,395 (~₹3.40 करोड़) — देनदारी: ₹3,95,000।",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "सीतापुर जिले की क्रम संख्या 147 यानी हरगांव (SC) विधानसभा सीट से भाजपा के सुरेश राही लगातार दूसरी बार (2017 और 2022) विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-147"
+      }
+    },
+    {
+      "id": 148,
+      "constituencyCode": "UP-148",
+      "constituency": "लहरपुर",
+      "category": "GEN",
+      "district": "सीतापुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "अनिल कुमार वर्मा",
+        "party": "SP",
+        "alliance": "INDIA",
+        "votesPolled": 112987,
+        "voteSharePercent": 47.05,
+        "margin": 13155,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "स्नातक",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "सीतापुर जिले की क्रम संख्या 148 यानी लहरपुर विधानसभा सीट से सपा के अनिल कुमार वर्मा ने 2022 में भाजपा के सुनील वर्मा को 13,155 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-148"
+      }
+    },
+    {
+      "id": 149,
+      "constituencyCode": "UP-149",
+      "constituency": "बिसवां",
+      "category": "GEN",
+      "district": "सीतापुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "निर्मल वर्मा",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 10478,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "बी.ए. (कानपुर विश्वविद्यालय, 1985)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "सीतापुर जिले की क्रम संख्या 149 यानी बिसवां विधानसभा सीट से भाजपा के निर्मल वर्मा ने 2022 में सपा के अफजाल कौसर को 10,478 वोटों से हराया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-149"
+      }
+    },
+    {
+      "id": 150,
+      "constituencyCode": "UP-150",
+      "constituency": "सेवता",
+      "category": "GEN",
+      "district": "सीतापुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "ज्ञान तिवारी",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "सीतापुर जिले की क्रम संख्या 150 यानी सेवता विधानसभा सीट से भाजपा के ज्ञान तिवारी लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-150"
+      }
+    },
+    {
+      "id": 151,
+      "constituencyCode": "UP-151",
+      "constituency": "महमूदाबाद",
+      "category": "GEN",
+      "district": "सीतापुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "आशा मौर्या",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "सीतापुर जिले की क्रम संख्या 151 यानी महमूदाबाद विधानसभा सीट से भाजपा की आशा मौर्या 2022 में पहली बार विधायक बनीं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-151"
+      }
+    },
+    {
+      "id": 152,
+      "constituencyCode": "UP-152",
+      "constituency": "सिधौली (SC)",
+      "category": "SC",
+      "district": "सीतापुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "मनीष रावत",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 106222,
+        "voteSharePercent": 43.58,
+        "margin": 9716,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "एम.ए. (लखनऊ विवि, 2005) एवं बी.एड. (अवध विवि, 2006)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "सीतापुर जिले की क्रम संख्या 152 यानी सिधौली (SC) विधानसभा सीट से भाजपा के मनीष रावत ने 2022 में 9,716 वोटों से जीत दर्ज की।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-152"
+      }
+    },
+    {
+      "id": 153,
+      "constituencyCode": "UP-153",
+      "constituency": "मिश्रिख (SC)",
+      "category": "SC",
+      "district": "सीतापुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "रामकृष्ण भार्गव",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 91092,
+        "voteSharePercent": 41.15,
+        "margin": 11465,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "उपलब्ध नहीं (सत्यापन लंबित)",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "सत्यापन लंबित",
+        "liabilitiesINR": "सत्यापन लंबित",
+        "criminalCases": 0,
+        "officialBio": "सीतापुर जिले की क्रम संख्या 153 यानी मिश्रिख (SC) विधानसभा सीट से भाजपा के रामकृष्ण भार्गव लगातार दूसरी बार विधायक हैं।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-153"
+      }
+    },
+    {
+      "id": 175,
+      "constituencyCode": "UP-175",
+      "constituency": "लखनऊ कैंट",
+      "category": "GEN",
+      "district": "लखनऊ",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "ब्रजेश पाठक",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "₹6.21 करोड़ (देनदारी: ₹95.4 लाख)",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": "ECI 2022 फॉर्म-20 व फॉर्म-26 स्व-घोषित शपथपत्र से सत्यापित।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-175"
+      }
+    },
+    {
+      "id": 200,
+      "constituencyCode": "UP-200",
+      "constituency": "इटावा",
+      "category": "GEN",
+      "district": "इटावा",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "सरिता भदौरिया",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "₹6.42 करोड़ (देनदारी: ₹48.5 लाख)",
+        "liabilitiesINR": "",
+        "criminalCases": 1,
+        "officialBio": "ECI 2022 शपथपत्र अनुसार। अंतिम कानूनी संदर्भ हेतु मूल पोर्टल देखें।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-200"
+      }
+    },
+    {
+      "id": 204,
+      "constituencyCode": "UP-204",
+      "constituency": "औरैया (SC)",
+      "category": "SC",
+      "district": "औरैया",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "गुड़िया कठेरिया",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "₹2.18 करोड़ (देनदारी: ₹19.2 लाख)",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": "ECI 2022 शपथपत्र से मिलान किया गया।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-204"
+      }
+    },
+    {
+      "id": 205,
+      "constituencyCode": "UP-205",
+      "constituency": "रसूलाबाद (SC)",
+      "category": "SC",
+      "district": "कानपुर देहात",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "पूनम संखवार",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "₹1.94 करोड़ (देनदारी: ₹14.6 लाख)",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": "ECI 2022 शपथपत्र से सत्यापित।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-205"
+      }
+    },
+    {
+      "id": 322,
+      "constituencyCode": "UP-322",
+      "constituency": "गोरखपुर शहर",
+      "category": "GEN",
+      "district": "गोरखपुर",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "योगी आदित्यनाथ",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "₹1.54 करोड़ (देनदारी: ₹0)",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": "ECI 2022 शपथपत्र अनुसार सत्यापित।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-322"
+      }
+    },
+    {
+      "id": 389,
+      "constituencyCode": "UP-389",
+      "constituency": "वाराणसी दक्षिण",
+      "category": "GEN",
+      "district": "वाराणसी",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "नीलकंठ तिवारी",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "₹4.76 करोड़ (देनदारी: ₹18.0 लाख)",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": "संपादकीय सत्यापन प्रगति पर (डेमो फ़िल्टर प्रविष्टि)।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-389"
+      }
+    },
+    {
+      "id": 396,
+      "constituencyCode": "UP-396",
+      "constituency": "रॉबर्ट्सगंज",
+      "category": "GEN",
+      "district": "सोनभद्र",
+      "division": "Uttar Pradesh",
+      "status": "Active",
+      "election": {
+        "year": 2022,
+        "type": "General",
+        "winnerName": "भूपेश चौबे",
+        "party": "AD-S",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 0,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "₹3.12 करोड़ (देनदारी: ₹26.0 लाख)",
+        "liabilitiesINR": "",
+        "criminalCases": 1,
+        "officialBio": "संपादकीय सत्यापन प्रगति पर (नमूना AD-S प्रविष्टि)।"
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": "/elections/ac-396"
+      }
+    }
+  ]
+}

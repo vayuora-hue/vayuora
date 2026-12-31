@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "v1.0-national",
+  "stateMeta": {
+    "group": "A",
+    "stateCode": "AP",
+    "stateName": "Andhra Pradesh",
+    "type": "State",
+    "assemblyTerm": "2024-2029",
+    "lastUpdated": "2027-01-01",
+    "totalSeats": 175,
+    "activeSeats": 175,
+    "vacantSeats": 0,
+    "majorityMark": 88,
+    "leadership": {
+      "chiefMinister": {
+        "name": "",
+        "party": ""
+      },
+      "speaker": {
+        "name": "",
+        "party": ""
+      },
+      "leaderOfOpposition": {
+        "name": "",
+        "party": ""
+      }
+    },
+    "partyTally": []
+  },
+  "members": []
+}

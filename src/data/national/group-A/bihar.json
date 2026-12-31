@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "v1.0-national",
+  "stateMeta": {
+    "group": "A",
+    "stateCode": "BR",
+    "stateName": "Bihar",
+    "type": "State",
+    "assemblyTerm": "2025-2030",
+    "lastUpdated": "2027-01-01",
+    "totalSeats": 243,
+    "activeSeats": 243,
+    "vacantSeats": 0,
+    "majorityMark": 122,
+    "leadership": {
+      "chiefMinister": {
+        "name": "",
+        "party": ""
+      },
+      "speaker": {
+        "name": "",
+        "party": ""
+      },
+      "leaderOfOpposition": {
+        "name": "",
+        "party": ""
+      }
+    },
+    "partyTally": []
+  },
+  "members": []
+}

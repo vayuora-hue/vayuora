@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "v1.0-national",
+  "stateMeta": {
+    "group": "D",
+    "stateCode": "DL",
+    "stateName": "Delhi",
+    "type": "UT",
+    "assemblyTerm": "2025-2030",
+    "lastUpdated": "2027-01-01",
+    "totalSeats": 70,
+    "activeSeats": 70,
+    "vacantSeats": 0,
+    "majorityMark": 36,
+    "leadership": {
+      "chiefMinister": {
+        "name": "",
+        "party": ""
+      },
+      "speaker": {
+        "name": "",
+        "party": ""
+      },
+      "leaderOfOpposition": {
+        "name": "",
+        "party": ""
+      }
+    },
+    "partyTally": []
+  },
+  "members": []
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "v1.0-national",
+  "stateMeta": {
+    "group": "D",
+    "stateCode": "PY",
+    "stateName": "Puducherry",
+    "type": "UT",
+    "assemblyTerm": "2021-2026",
+    "lastUpdated": "2027-01-01",
+    "totalSeats": 30,
+    "activeSeats": 30,
+    "vacantSeats": 0,
+    "majorityMark": 16,
+    "leadership": {
+      "chiefMinister": {
+        "name": "",
+        "party": ""
+      },
+      "speaker": {
+        "name": "",
+        "party": ""
+      },
+      "leaderOfOpposition": {
+        "name": "",
+        "party": ""
+      }
+    },
+    "partyTally": []
+  },
+  "members": []
+}

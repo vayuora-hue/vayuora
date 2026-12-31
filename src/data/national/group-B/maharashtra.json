@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "v1.0-national",
+  "stateMeta": {
+    "group": "B",
+    "stateCode": "MH",
+    "stateName": "Maharashtra",
+    "type": "State",
+    "assemblyTerm": "2024-2029",
+    "lastUpdated": "2027-01-01",
+    "totalSeats": 288,
+    "activeSeats": 288,
+    "vacantSeats": 0,
+    "majorityMark": 145,
+    "leadership": {
+      "chiefMinister": {
+        "name": "",
+        "party": ""
+      },
+      "speaker": {
+        "name": "",
+        "party": ""
+      },
+      "leaderOfOpposition": {
+        "name": "",
+        "party": ""
+      }
+    },
+    "partyTally": []
+  },
+  "members": []
+}

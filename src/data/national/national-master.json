@@ -1,0 +1,276 @@
+{
+  "schemaVersion": "v1.0-national",
+  "lastUpdated": "2027-01-01",
+  "author": "Vayuora Media",
+  "groups": {
+    "A": {
+      "label": "Group A (9 States)",
+      "states": [
+        {
+          "stateCode": "AP",
+          "stateName": "Andhra Pradesh",
+          "stateNameHi": "आंध्र प्रदेश",
+          "file": "group-A/andhra-pradesh.json",
+          "totalSeats": 175,
+          "status": "scaffolded"
+        },
+        {
+          "stateCode": "AR",
+          "stateName": "Arunachal Pradesh",
+          "stateNameHi": "अरुणाचल प्रदेश",
+          "file": "group-A/arunachal-pradesh.json",
+          "totalSeats": 60,
+          "status": "planned"
+        },
+        {
+          "stateCode": "AS",
+          "stateName": "Assam",
+          "stateNameHi": "असम",
+          "file": "group-A/assam.json",
+          "totalSeats": 126,
+          "status": "planned"
+        },
+        {
+          "stateCode": "BR",
+          "stateName": "Bihar",
+          "stateNameHi": "बिहार",
+          "file": "group-A/bihar.json",
+          "totalSeats": 243,
+          "status": "scaffolded"
+        },
+        {
+          "stateCode": "CG",
+          "stateName": "Chhattisgarh",
+          "stateNameHi": "छत्तीसगढ़",
+          "file": "group-A/chhattisgarh.json",
+          "totalSeats": 90,
+          "status": "planned"
+        },
+        {
+          "stateCode": "GA",
+          "stateName": "Goa",
+          "stateNameHi": "गोवा",
+          "file": "group-A/goa.json",
+          "totalSeats": 40,
+          "status": "planned"
+        },
+        {
+          "stateCode": "GJ",
+          "stateName": "Gujarat",
+          "stateNameHi": "गुजरात",
+          "file": "group-A/gujarat.json",
+          "totalSeats": 182,
+          "status": "planned"
+        },
+        {
+          "stateCode": "HR",
+          "stateName": "Haryana",
+          "stateNameHi": "हरियाणा",
+          "file": "group-A/haryana.json",
+          "totalSeats": 90,
+          "status": "planned"
+        },
+        {
+          "stateCode": "HP",
+          "stateName": "Himachal Pradesh",
+          "stateNameHi": "हिमाचल प्रदेश",
+          "file": "group-A/himachal-pradesh.json",
+          "totalSeats": 68,
+          "status": "planned"
+        }
+      ]
+    },
+    "B": {
+      "label": "Group B (8 States)",
+      "states": [
+        {
+          "stateCode": "JH",
+          "stateName": "Jharkhand",
+          "stateNameHi": "झारखंड",
+          "file": "group-B/jharkhand.json",
+          "totalSeats": 81,
+          "status": "scaffolded"
+        },
+        {
+          "stateCode": "KA",
+          "stateName": "Karnataka",
+          "stateNameHi": "कर्नाटक",
+          "file": "group-B/karnataka.json",
+          "totalSeats": 224,
+          "status": "planned"
+        },
+        {
+          "stateCode": "KL",
+          "stateName": "Kerala",
+          "stateNameHi": "केरल",
+          "file": "group-B/kerala.json",
+          "totalSeats": 140,
+          "status": "planned"
+        },
+        {
+          "stateCode": "MP",
+          "stateName": "Madhya Pradesh",
+          "stateNameHi": "मध्य प्रदेश",
+          "file": "group-B/madhya-pradesh.json",
+          "totalSeats": 230,
+          "status": "planned"
+        },
+        {
+          "stateCode": "MH",
+          "stateName": "Maharashtra",
+          "stateNameHi": "महाराष्ट्र",
+          "file": "group-B/maharashtra.json",
+          "totalSeats": 288,
+          "status": "scaffolded"
+        },
+        {
+          "stateCode": "MN",
+          "stateName": "Manipur",
+          "stateNameHi": "मणिपुर",
+          "file": "group-B/manipur.json",
+          "totalSeats": 60,
+          "status": "planned"
+        },
+        {
+          "stateCode": "ML",
+          "stateName": "Meghalaya",
+          "stateNameHi": "मेघालय",
+          "file": "group-B/meghalaya.json",
+          "totalSeats": 60,
+          "status": "planned"
+        },
+        {
+          "stateCode": "MZ",
+          "stateName": "Mizoram",
+          "stateNameHi": "मिज़ोरम",
+          "file": "group-B/mizoram.json",
+          "totalSeats": 40,
+          "status": "planned"
+        }
+      ]
+    },
+    "C": {
+      "label": "Group C (11 States)",
+      "states": [
+        {
+          "stateCode": "NL",
+          "stateName": "Nagaland",
+          "stateNameHi": "नागालैंड",
+          "file": "group-C/nagaland.json",
+          "totalSeats": 60,
+          "status": "planned"
+        },
+        {
+          "stateCode": "OD",
+          "stateName": "Odisha",
+          "stateNameHi": "ओडिशा",
+          "file": "group-C/odisha.json",
+          "totalSeats": 147,
+          "status": "planned"
+        },
+        {
+          "stateCode": "PB",
+          "stateName": "Punjab",
+          "stateNameHi": "पंजाब",
+          "file": "group-C/punjab.json",
+          "totalSeats": 117,
+          "status": "planned"
+        },
+        {
+          "stateCode": "RJ",
+          "stateName": "Rajasthan",
+          "stateNameHi": "राजस्थान",
+          "file": "group-C/rajasthan.json",
+          "totalSeats": 200,
+          "status": "planned"
+        },
+        {
+          "stateCode": "SK",
+          "stateName": "Sikkim",
+          "stateNameHi": "सिक्किम",
+          "file": "group-C/sikkim.json",
+          "totalSeats": 32,
+          "status": "planned"
+        },
+        {
+          "stateCode": "TN",
+          "stateName": "Tamil Nadu",
+          "stateNameHi": "तमिलनाडु",
+          "file": "group-C/tamil-nadu.json",
+          "totalSeats": 234,
+          "status": "planned"
+        },
+        {
+          "stateCode": "TS",
+          "stateName": "Telangana",
+          "stateNameHi": "तेलंगाना",
+          "file": "group-C/telangana.json",
+          "totalSeats": 119,
+          "status": "planned"
+        },
+        {
+          "stateCode": "TR",
+          "stateName": "Tripura",
+          "stateNameHi": "त्रिपुरा",
+          "file": "group-C/tripura.json",
+          "totalSeats": 60,
+          "status": "planned"
+        },
+        {
+          "stateCode": "UP",
+          "stateName": "Uttar Pradesh",
+          "stateNameHi": "उत्तर प्रदेश",
+          "file": "group-C/uttar-pradesh.json",
+          "totalSeats": 403,
+          "loadedMembers": 93,
+          "status": "active"
+        },
+        {
+          "stateCode": "UK",
+          "stateName": "Uttarakhand",
+          "stateNameHi": "उत्तराखंड",
+          "file": "group-C/uttarakhand.json",
+          "totalSeats": 70,
+          "status": "planned"
+        },
+        {
+          "stateCode": "WB",
+          "stateName": "West Bengal",
+          "stateNameHi": "पश्चिम बंगाल",
+          "file": "group-C/west-bengal.json",
+          "totalSeats": 294,
+          "status": "planned"
+        }
+      ]
+    },
+    "D": {
+      "label": "Group D (3 UT Assemblies)",
+      "states": [
+        {
+          "stateCode": "DL",
+          "stateName": "Delhi",
+          "stateNameHi": "दिल्ली",
+          "file": "group-D/delhi.json",
+          "totalSeats": 70,
+          "status": "scaffolded"
+        },
+        {
+          "stateCode": "JK",
+          "stateName": "Jammu & Kashmir",
+          "stateNameHi": "जम्मू-कश्मीर",
+          "file": "group-D/jammu-kashmir.json",
+          "totalSeats": 90,
+          "status": "scaffolded"
+        },
+        {
+          "stateCode": "PY",
+          "stateName": "Puducherry",
+          "stateNameHi": "पुडुचेरी",
+          "file": "group-D/puducherry.json",
+          "totalSeats": 30,
+          "status": "scaffolded"
+        }
+      ]
+    }
+  }
+}
