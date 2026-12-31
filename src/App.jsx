@@ -82,6 +82,10 @@ export default function App() {
             path="/states/telangana/telangana-2027-hyderabad-tech-ai-urban-infra-agriculture"
             element={<ArticlePage forcedSlug="telangana-2027-hyderabad-tech-ai-urban-infra-agriculture" />}
           />
+          <Route
+            path="/states/karnataka/karnataka-2027-drought-relief-bengaluru-ai-security-power-deal"
+            element={<ArticlePage forcedSlug="karnataka-2027-drought-relief-bengaluru-ai-security-power-deal" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
