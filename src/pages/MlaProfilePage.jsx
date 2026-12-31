@@ -158,7 +158,7 @@ export default function MlaProfilePage() {
             {/* Meta Byline & Share Pills Bar */}
             <div className="mt-4 pt-3 pb-3 border-b border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <p className="text-[12.5px] sm:text-[13px] text-gray-600 font-medium num-tabular">
-                रिपोर्ट: <strong className="text-gray-800">Vayuora डेटा डेस्क (रांची / लखनऊ)</strong>
+                रिपोर्ट: <strong className="text-gray-800">Vayuora Media</strong>
                 <span className="mx-1.5 text-gray-300">•</span>
                 अपडेट: {ac.updatedAt}
               </p>

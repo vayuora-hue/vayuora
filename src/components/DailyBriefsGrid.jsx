@@ -100,8 +100,8 @@ export function BriefModal({ brief, onClose }) {
           </p>
 
           <div className="pt-3 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
-            <span className="text-xs font-semibold text-gray-500">
-              Vayuora डेली ब्रीफ़ • ID: <code>{brief.id}</code>
+            <span className="text-xs font-semibold text-gray-600">
+              लेखक: <strong className="text-brand-charcoal">{brief.author || 'Vayuora Media'}</strong> • <code>{brief.id}</code>
             </span>
             <div className="flex items-center gap-2">
               <a
@@ -185,8 +185,8 @@ export default function DailyBriefsGrid({ stories = [], columns = 3, showHighlig
               </div>
 
               <div className="mt-3 pt-2.5 border-t border-gray-100 flex items-center justify-between gap-2">
-                <span className="text-[11px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">
-                  वायर समीक्षा लंबित
+                <span className="text-[11px] font-bold text-gray-600">
+                  {brief.author || 'Vayuora Media'}
                 </span>
                 <button
                   type="button"
