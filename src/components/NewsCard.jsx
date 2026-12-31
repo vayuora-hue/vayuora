@@ -4,7 +4,7 @@ import PhotoWatermark from './PhotoWatermark';
 
 export default function NewsCard({ article, compact = false }) {
   return (
-    <article className="group bg-white border border-brand-border rounded-xl overflow-hidden shadow-card hover:shadow-card-hover transition-all flex flex-col">
+    <article className="group glossy-card border border-gray-200/80 hover:border-brand-primary/35 rounded-xl overflow-hidden transition-all duration-300 flex flex-col hover:-translate-y-0.5">
       <Link to={`/article/${article.slug}`} className="relative block overflow-hidden aspect-[16/10] bg-gray-100">
         <img
           src={article.image}

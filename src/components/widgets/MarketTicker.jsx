@@ -16,31 +16,36 @@ export default function MarketTicker() {
     <div
       role="region"
       aria-label="भारतीय शेयर बाज़ार लाइव टिकर"
-      className="bg-brand-charcoal text-white border-b border-gray-800 ticker-wrapper"
+      className="relative bg-gradient-to-r from-[#09111F] via-[#111827] to-[#08261A] text-white border-b border-emerald-900/50 shadow-[0_2px_10px_rgba(0,0,0,0.2)] ticker-wrapper overflow-hidden"
     >
-      <div className="max-w-[1320px] mx-auto px-3 sm:px-4 h-9 flex items-center gap-2.5 sm:gap-3 overflow-hidden">
-        {/* Market Status Pill */}
+      {/* Subtle glossy emerald sheen */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-emerald-400/40 to-transparent"
+      />
+      <div className="max-w-[1320px] mx-auto px-2 sm:px-4 h-9 flex items-center gap-2.5 sm:gap-3 overflow-hidden">
+        {/* Glossy Market Status Pill */}
         <Link
           to="/markets"
-          className="inline-flex items-center gap-1.5 text-[11px] sm:text-[11.5px] font-bold px-2 py-0.5 rounded bg-white/10 hover:bg-white/15 border border-white/15 whitespace-nowrap shrink-0 transition-colors"
+          className="live-sheen inline-flex items-center gap-1.5 text-[11px] sm:text-[11.5px] font-bold px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 whitespace-nowrap shrink-0 transition-colors backdrop-blur-sm"
         >
           <span
             className={`w-2 h-2 rounded-full shrink-0 ${
               isOpen && isLive
-                ? 'bg-emerald-400 animate-pulse'
+                ? 'bg-emerald-400 animate-pulse shadow-[0_0_8px_rgba(52,211,153,0.9)]'
                 : isLive
-                  ? 'bg-amber-400'
+                  ? 'bg-amber-400 shadow-[0_0_6px_rgba(251,191,36,0.7)]'
                   : 'bg-gray-400'
             }`}
             aria-hidden="true"
           />
-          <span className="hidden xs:inline sm:inline">
+          <span className="hidden sm:inline">
             {isOpen && isLive ? 'Market Live' : isLive ? 'Live Close • 31 दिसं' : 'Market Closed'}
           </span>
-          <span className="sm:hidden">{isOpen && isLive ? 'LIVE' : 'अंतिम भाव'}</span>
+          <span className="sm:hidden">{isOpen && isLive ? 'LIVE' : 'बाज़ार'}</span>
         </Link>
 
-        {/* Scrollable on 390px mobile, smooth ticker loop on desktop */}
+        {/* Continuous TV-style moving market ticker on BOTH desktop and mobile */}
         {loading && !indices.length ? (
           <div className="flex items-center gap-4 flex-1 overflow-hidden">
             {[1, 2, 3, 4].map((n) => (
@@ -48,29 +53,28 @@ export default function MarketTicker() {
             ))}
           </div>
         ) : (
-          <div className="flex-1 overflow-x-auto no-scrollbar">
-            <div className="flex items-center gap-4 sm:gap-6 w-max market-ticker-track">
+          <div className="flex-1 overflow-hidden ticker-fade-mask">
+            <div className="market-ticker-track items-center gap-5 sm:gap-7">
               {[...indices, ...indices].map((item, idx) => {
                 const up = item.change >= 0;
-                // Hide duplicates on mobile scroll view so users don't swipe duplicates
-                const isDup = idx >= indices.length;
                 return (
                   <Link
                     key={`${item.id}-${idx}`}
                     to="/markets"
-                    className={`inline-flex items-center gap-1.5 text-[12px] sm:text-[12.5px] whitespace-nowrap shrink-0 hover:opacity-85 transition-opacity ${
-                      isDup ? 'hidden md:inline-flex' : 'inline-flex'
-                    }`}
+                    className="inline-flex items-center gap-2 text-[12px] sm:text-[12.5px] whitespace-nowrap shrink-0 hover:opacity-90 transition-opacity"
                   >
                     <span className="font-bold text-gray-200 tracking-wide">{item.symbol}</span>
                     <span className="font-extrabold text-white num-tabular">
-                      {item.value.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                      {item.value.toLocaleString('en-IN', {
+                        minimumFractionDigits: 2,
+                        maximumFractionDigits: 2,
+                      })}
                     </span>
                     <span
-                      className={`inline-flex items-center gap-0.5 font-bold num-tabular text-[11.5px] px-1.5 py-0.2 rounded ${
+                      className={`inline-flex items-center gap-0.5 font-bold num-tabular text-[11px] px-2 py-0.5 rounded-full border ${
                         up
-                          ? 'text-emerald-300 bg-brand-primary/40'
-                          : 'text-red-300 bg-brand-breaking/35'
+                          ? 'text-emerald-200 bg-emerald-600/30 border-emerald-400/35'
+                          : 'text-orange-200 bg-[#EA580C]/30 border-orange-400/35'
                       }`}
                     >
                       {up ? (
@@ -81,6 +85,9 @@ export default function MarketTicker() {
                       {up ? '+' : ''}
                       {item.change.toFixed(2)} ({up ? '+' : ''}
                       {item.pct.toFixed(2)}%)
+                    </span>
+                    <span className="text-white/20 text-[10px]" aria-hidden="true">
+                      |
                     </span>
                   </Link>
                 );

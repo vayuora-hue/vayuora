@@ -6,7 +6,7 @@ import { ORG_META } from '../data/orgMeta';
 
 export default function Footer() {
   return (
-    <footer className="bg-brand-charcoal text-gray-300 mt-10 border-t-4 border-brand-primary pb-16 md:pb-0">
+    <footer className="bg-gradient-to-b from-[#111827] via-[#0F172A] to-[#081F15] text-gray-300 mt-10 border-t-4 border-brand-primary pb-16 md:pb-0">
       <div className="max-w-[1320px] mx-auto px-4 py-10 sm:py-12">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 pb-8 border-b border-gray-800">
           {/* Column 1: Brand & Mission */}

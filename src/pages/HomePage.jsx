@@ -68,8 +68,12 @@ export default function HomePage() {
       {/* Master Digest Feature Strip: 100 Top Stories (1 Jan 2027) */}
       <Link
         to="/roundup/2027/100-top-news-stories-ranchi-jharkhand-india-world-jan-1-2027"
-        className="group flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-brand-charcoal text-white rounded-xl px-4 py-3 sm:px-5 sm:py-3.5 border-l-4 border-l-brand-breaking shadow-card hover:bg-gray-900 transition-colors"
+        className="group relative overflow-hidden flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-gradient-to-r from-[#0A1624] via-[#111827] to-[#0B2B1C] text-white rounded-xl px-4 py-3 sm:px-5 sm:py-3.5 border border-emerald-800/40 border-l-4 border-l-brand-breaking shadow-[0_6px_20px_-6px_rgba(13,92,52,0.35)] hover:shadow-[0_10px_28px_-6px_rgba(234,88,12,0.3)] transition-all"
       >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-orange-400/50 via-white/25 to-emerald-400/50"
+        />
         <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
           <span className="inline-flex items-center gap-1 text-[11px] font-extrabold bg-brand-breaking text-white px-2 py-0.5 rounded shrink-0">
             विशेष संकलन
@@ -86,8 +90,8 @@ export default function HomePage() {
       {/* 1. High-Density 3-Column Hero Grid */}
       <section aria-label="प्रमुख व ताज़ा समाचार" className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
         {/* Left Column: ताज़ा खबरें / लाइव अपडेट्स */}
-        <aside className="order-2 lg:order-1 lg:col-span-3 bg-white border border-brand-border rounded-xl shadow-card overflow-hidden">
-          <div className="flex items-center justify-between px-4 py-3 border-b border-gray-100">
+        <aside className="order-2 lg:order-1 lg:col-span-3 glossy-card border border-gray-200/80 rounded-xl overflow-hidden">
+          <div className="flex items-center justify-between px-4 py-3 border-b border-gray-100 bg-gradient-to-r from-brand-primary-light/60 to-white">
             <div>
               <h2 className="text-[16.5px] font-extrabold text-brand-primary leading-tight">
                 ताज़ा खबरें
@@ -132,7 +136,7 @@ export default function HomePage() {
         </aside>
 
         {/* Center Column: Big Lead Story */}
-        <article className="order-1 lg:order-2 lg:col-span-6 bg-white border border-brand-border rounded-xl shadow-card overflow-hidden">
+        <article className="order-1 lg:order-2 lg:col-span-6 glossy-card border border-gray-200/80 hover:border-brand-primary/30 rounded-xl overflow-hidden transition-all duration-300">
           <Link to={`/article/${leadArticle.slug}`} className="block group">
             <div className="relative aspect-[16/9] w-full overflow-hidden bg-gray-100">
               <img
@@ -166,8 +170,8 @@ export default function HomePage() {
         </article>
 
         {/* Right Column: सबसे ज़्यादा पढ़ी गई / ट्रेंडिंग */}
-        <aside className="order-3 lg:col-span-3 bg-white border border-brand-border rounded-xl shadow-card overflow-hidden">
-          <div className="px-4 py-3 border-b border-gray-100 bg-brand-surface/40">
+        <aside className="order-3 lg:col-span-3 glossy-card border border-gray-200/80 rounded-xl overflow-hidden">
+          <div className="px-4 py-3 border-b border-gray-100 bg-gradient-to-r from-orange-50/70 to-white">
             <h2 className="text-[16.5px] font-extrabold text-brand-charcoal">
               ट्रेंडिंग / सबसे ज़्यादा पढ़ी गई
             </h2>

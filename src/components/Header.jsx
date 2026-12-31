@@ -39,9 +39,14 @@ export default function Header({ onOpenSearch }) {
   };
 
   return (
-    <header className="bg-white border-b border-brand-border">
+    <header className="bg-white/95 backdrop-blur-md border-b border-emerald-900/10 shadow-[0_2px_10px_rgba(17,24,39,0.04)]">
+      {/* Thin Glossy Brand Spectrum Accent Bar */}
+      <div
+        aria-hidden="true"
+        className="h-[3px] w-full bg-gradient-to-r from-[#0D5C34] via-[#10B981] to-[#EA580C]"
+      />
       {/* Top Utility Bar */}
-      <div className="bg-[#F8FAFC] border-b border-gray-200">
+      <div className="bg-gradient-to-r from-[#F4F8F6] via-[#FFFFFF] to-[#FFF7F2] border-b border-gray-200/80">
         <div className="max-w-[1320px] mx-auto px-3 sm:px-4 h-9 flex items-center justify-between text-[12px] sm:text-[12.5px] text-gray-600 gap-2">
           {/* Date & Ranchi Weather */}
           <div className="flex items-center gap-2 sm:gap-4 min-w-0">
