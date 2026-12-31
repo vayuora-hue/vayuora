@@ -14,9 +14,13 @@ import { CONSTITUENCIES, PARTIES, PARTY_META } from '../data/constituencies';
 import nationalMaster from '../data/national/national-master.json';
 import { usePageMeta } from '../utils/seo';
 import AdSlot from '../components/AdSlot';
+import JharkhandMlaSection from '../components/JharkhandMlaSection';
 
 export default function ElectionsHubPage() {
   const [searchParams] = useSearchParams();
+  const [activeAssembly, setActiveAssembly] = useState(
+    searchParams.get('state') === 'JH' ? 'JH' : 'UP'
+  );
   const [query, setQuery] = useState(searchParams.get('q') || '');
   const [selectedParty, setSelectedParty] = useState('ALL');
   const [selectedDistrict, setSelectedDistrict] = useState('ALL');
@@ -117,39 +121,74 @@ export default function ElectionsHubPage() {
               नेशनल विधानसभा डेटा हब (28 राज्य + 3 UT विधानसभाएं)
             </h2>
             <p className="text-xs text-gray-500">
-              स्कीमा: <code>{nationalMaster.schemaVersion}</code> • अभी उत्तर प्रदेश ({CONSTITUENCIES.length}/403) प्रोफ़ाइल लाइव
+              स्कीमा: <code>{nationalMaster.schemaVersion}</code> • लाइव: <strong>झारखंड (81/81)</strong> एवं <strong>उत्तर प्रदेश ({CONSTITUENCIES.length}/403)</strong>
             </p>
           </div>
-          <span className="text-[11px] font-bold bg-brand-primary-light text-brand-primary px-2.5 py-0.5 rounded-full">
-            Group A • B • C • D
-          </span>
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => setActiveAssembly('UP')}
+              className={`px-3 py-1.5 rounded-lg text-xs font-extrabold border transition-colors ${
+                activeAssembly === 'UP'
+                  ? 'bg-brand-primary text-white border-brand-primary'
+                  : 'bg-brand-surface text-gray-700 border-gray-200 hover:border-brand-primary'
+              }`}
+            >
+              उत्तर प्रदेश ({CONSTITUENCIES.length}/403)
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveAssembly('JH')}
+              className={`px-3 py-1.5 rounded-lg text-xs font-extrabold border transition-colors ${
+                activeAssembly === 'JH'
+                  ? 'bg-brand-primary text-white border-brand-primary'
+                  : 'bg-brand-surface text-gray-700 border-gray-200 hover:border-brand-primary'
+              }`}
+            >
+              झारखंड (81/81)
+            </button>
+          </div>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
           {Object.entries(nationalMaster.groups).map(([gKey, group]) => (
             <div key={gKey} className="bg-brand-surface/70 border border-gray-200 rounded-lg p-3 space-y-1.5">
               <p className="font-extrabold text-brand-primary">{group.label}</p>
               <div className="flex flex-wrap gap-1">
-                {group.states.map((st) => (
-                  <span
-                    key={st.stateCode}
-                    className={`px-1.5 py-0.5 rounded text-[11px] font-semibold ${
-                      st.status === 'active'
-                        ? 'bg-brand-primary text-white'
-                        : st.status === 'scaffolded'
-                        ? 'bg-white border border-brand-primary/30 text-brand-primary'
-                        : 'bg-white border border-gray-200 text-gray-600'
-                    }`}
-                  >
-                    {st.stateNameHi}
-                    {st.loadedMembers ? ` (${st.loadedMembers})` : ''}
-                  </span>
-                ))}
+                {group.states.map((st) => {
+                  const clickable = st.stateCode === 'UP' || st.stateCode === 'JH';
+                  const isCurrent = activeAssembly === st.stateCode;
+                  return clickable ? (
+                    <button
+                      key={st.stateCode}
+                      type="button"
+                      onClick={() => setActiveAssembly(st.stateCode)}
+                      className={`px-2 py-0.5 rounded text-[11px] font-bold transition-colors ${
+                        isCurrent
+                          ? 'bg-brand-primary text-white'
+                          : 'bg-emerald-50 text-brand-primary border border-brand-primary/30 hover:bg-brand-primary hover:text-white'
+                      }`}
+                    >
+                      {st.stateNameHi} ({st.loadedMembers})
+                    </button>
+                  ) : (
+                    <span
+                      key={st.stateCode}
+                      className="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-white border border-gray-200 text-gray-600"
+                    >
+                      {st.stateNameHi}
+                    </span>
+                  );
+                })}
               </div>
             </div>
           ))}
         </div>
       </section>
 
+      {activeAssembly === 'JH' ? (
+        <JharkhandMlaSection />
+      ) : (
+        <>
       {/* Search & Filter Controls */}
       <section className="bg-white border border-brand-border rounded-xl shadow-card p-4 sm:p-5 space-y-4">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-3">
@@ -383,6 +422,8 @@ export default function ElectionsHubPage() {
           </div>
         )}
       </section>
+        </>
+      )}
 
       <AdSlot variant="banner" />
 

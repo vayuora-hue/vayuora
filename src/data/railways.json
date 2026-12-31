@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "v1.0-railways",
+  "lastUpdated": "2027-01-01T02:15:00+05:30",
+  "irctcSearchUrl": "https://www.irctc.co.in/nget/train-search",
+  "note": "Demo indicative status & seat availability. Swap fetchRailwaysData() in src/services/liveData.js with RailRadar / RailCore / RailKit / APIclub for live GPS & PNR feeds.",
+  "trains": [
+    {
+      "trainNumber": "12439",
+      "trainName": "Ranchi - New Delhi Rajdhani Express",
+      "trainNameHi": "रांची – नई दिल्ली राजधानी एक्सप्रेस",
+      "route": {
+        "fromCode": "RNC",
+        "fromName": "Ranchi",
+        "toCode": "NDLS",
+        "toName": "New Delhi",
+        "departureTime": "18:25",
+        "arrivalTime": "10:50",
+        "duration": "16h 25m",
+        "runningDays": ["Wed", "Sat"]
+      },
+      "liveStatus": {
+        "journeyDate": "2027-01-01",
+        "status": "RUNNING",
+        "statusText": "Running 15 minutes late",
+        "delayMinutes": 15,
+        "currentStationCode": "DDU",
+        "currentStationName": "Pt. DD Upadhyaya Jn",
+        "approachingStationName": "Prayagraj Jn",
+        "platformNumber": "4",
+        "lastUpdated": "2027-01-01T02:15:00+05:30"
+      },
+      "bookingInfo": {
+        "classes": ["3A", "2A", "1A"],
+        "availabilitySummary": { "3A": "AVL 24", "2A": "WL 8", "1A": "AVL 4" },
+        "baseFareINR": { "3A": 2550, "2A": 3480, "1A": 5120 },
+        "irctcBookingUrl": "https://www.irctc.co.in/nget/train-search"
+      }
+    },
+    {
+      "trainNumber": "20898",
+      "trainName": "Ranchi - Howrah Vande Bharat Express",
+      "trainNameHi": "रांची – हावड़ा वंदे भारत एक्सप्रेस",
+      "route": {
+        "fromCode": "RNC",
+        "fromName": "Ranchi",
+        "toCode": "HWH",
+        "toName": "Howrah",
+        "departureTime": "05:15",
+        "arrivalTime": "12:20",
+        "duration": "7h 05m",
+        "runningDays": ["Mon", "Wed", "Thu", "Fri", "Sat", "Sun"]
+      },
+      "liveStatus": {
+        "journeyDate": "2027-01-01",
+        "status": "ON_TIME",
+        "statusText": "On Time — Departing Ranchi Jn",
+        "delayMinutes": 0,
+        "currentStationCode": "RNC",
+        "currentStationName": "Ranchi Jn",
+        "approachingStationName": "Muri Jn",
+        "platformNumber": "1",
+        "lastUpdated": "2027-01-01T02:15:00+05:30"
+      },
+      "bookingInfo": {
+        "classes": ["CC", "EC"],
+        "availabilitySummary": { "CC": "AVL 68", "EC": "AVL 12" },
+        "baseFareINR": { "CC": 1355, "EC": 2430 },
+        "irctcBookingUrl": "https://www.irctc.co.in/nget/train-search"
+      }
+    },
+    {
+      "trainNumber": "12365",
+      "trainName": "Patna - Ranchi Jan Shatabdi Express",
+      "trainNameHi": "पटना – रांची जन शताब्दी एक्सप्रेस",
+      "route": {
+        "fromCode": "PNBE",
+        "fromName": "Patna Jn",
+        "toCode": "RNC",
+        "toName": "Ranchi",
+        "departureTime": "06:00",
+        "arrivalTime": "13:55",
+        "duration": "7h 55m",
+        "runningDays": ["Daily"]
+      },
+      "liveStatus": {
+        "journeyDate": "2027-01-01",
+        "status": "ON_TIME",
+        "statusText": "On Time — Scheduled departure",
+        "delayMinutes": 0,
+        "currentStationCode": "PNBE",
+        "currentStationName": "Patna Jn",
+        "approachingStationName": "Gaya Jn",
+        "platformNumber": "3",
+        "lastUpdated": "2027-01-01T02:15:00+05:30"
+      },
+      "bookingInfo": {
+        "classes": ["2S", "CC"],
+        "availabilitySummary": { "2S": "AVL 112", "CC": "AVL 19" },
+        "baseFareINR": { "2S": 185, "CC": 640 },
+        "irctcBookingUrl": "https://www.irctc.co.in/nget/train-search"
+      }
+    },
+    {
+      "trainNumber": "12801",
+      "trainName": "Purushottam Express",
+      "trainNameHi": "पुरुषोत्तम एक्सप्रेस (पुरी – नई दिल्ली)",
+      "route": {
+        "fromCode": "PURI",
+        "fromName": "Puri",
+        "toCode": "NDLS",
+        "toName": "New Delhi",
+        "departureTime": "21:45",
+        "arrivalTime": "04:00",
+        "duration": "30h 15m",
+        "runningDays": ["Daily"]
+      },
+      "liveStatus": {
+        "journeyDate": "2027-01-01",
+        "status": "RUNNING",
+        "statusText": "Running 28 minutes late",
+        "delayMinutes": 28,
+        "currentStationCode": "TATA",
+        "currentStationName": "Tatanagar Jn",
+        "approachingStationName": "Bokaro Steel City",
+        "platformNumber": "2",
+        "lastUpdated": "2027-01-01T02:15:00+05:30"
+      },
+      "bookingInfo": {
+        "classes": ["SL", "3A", "2A", "1A"],
+        "availabilitySummary": { "SL": "WL 14", "3A": "AVL 11", "2A": "WL 4", "1A": "AVL 2" },
+        "baseFareINR": { "SL": 725, "3A": 1910, "2A": 2740, "1A": 4620 },
+        "irctcBookingUrl": "https://www.irctc.co.in/nget/train-search"
+      }
+    },
+    {
+      "trainNumber": "12419",
+      "trainName": "Gomti Express",
+      "trainNameHi": "गोमती एक्सप्रेस (लखनऊ – नई दिल्ली)",
+      "route": {
+        "fromCode": "LKO",
+        "fromName": "Lucknow NR",
+        "toCode": "NDLS",
+        "toName": "New Delhi",
+        "departureTime": "05:45",
+        "arrivalTime": "15:00",
+        "duration": "9h 15m",
+        "runningDays": ["Daily"]
+      },
+      "liveStatus": {
+        "journeyDate": "2027-01-01",
+        "status": "ON_TIME",
+        "statusText": "On Time — Ready at Lucknow NR",
+        "delayMinutes": 0,
+        "currentStationCode": "LKO",
+        "currentStationName": "Lucknow NR",
+        "approachingStationName": "Kanpur Central",
+        "platformNumber": "5",
+        "lastUpdated": "2027-01-01T02:15:00+05:30"
+      },
+      "bookingInfo": {
+        "classes": ["2S", "CC", "EC"],
+        "availabilitySummary": { "2S": "AVL 84", "CC": "AVL 27", "EC": "WL 3" },
+        "baseFareINR": { "2S": 205, "CC": 690, "EC": 1410 },
+        "irctcBookingUrl": "https://www.irctc.co.in/nget/train-search"
+      }
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import MlaProfilePage from './pages/MlaProfilePage';
 import MarketsPage from './pages/MarketsPage';
 import StatesPage from './pages/StatesPage';
 import RashifalPage from './pages/RashifalPage';
+import RailwaysPage from './pages/RailwaysPage';
 import LegalPage from './pages/LegalPage';
 import ProtectedRoute from './components/admin/ProtectedRoute';
 import AdminLoginPage from './pages/AdminLoginPage';
@@ -64,6 +65,9 @@ export default function App() {
           {/* Dedicated Astrology / 2027 Yearly Horoscope Section */}
           <Route path="/rashifal" element={<RashifalPage />} />
           <Route path="/rashifal/2027" element={<RashifalPage />} />
+
+          {/* Dedicated Indian Railways Live Status & IRCTC Booking Module */}
+          <Route path="/railways" element={<RailwaysPage />} />
 
           {/* Mandatory Google News & AdSense Legal Pages */}
           <Route path="/about" element={<LegalPage type="about" />} />

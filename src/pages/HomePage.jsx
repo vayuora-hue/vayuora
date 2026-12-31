@@ -178,6 +178,38 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 2c. Quick Utility Shortcuts: Indian Railways IRCTC + Jharkhand 81 MLAs */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+        <Link
+          to="/railways"
+          className="group bg-brand-charcoal hover:bg-[#1a2436] text-white rounded-xl p-4 flex items-center justify-between gap-3 border-l-4 border-brand-primary shadow-card transition-colors"
+        >
+          <div>
+            <p className="text-[11px] font-bold text-emerald-300 uppercase tracking-wide">
+              रेलवे यूटिलिटी • IRCTC
+            </p>
+            <p className="text-base font-extrabold mt-0.5">
+              लाइव ट्रेन स्टेटस, सीट उपलब्धता व बुकिंग
+            </p>
+          </div>
+          <ArrowRight className="w-5 h-5 text-emerald-300 group-hover:translate-x-1 transition-transform shrink-0" />
+        </Link>
+        <Link
+          to="/elections?state=JH"
+          className="group bg-brand-primary hover:bg-brand-primary-dark text-white rounded-xl p-4 flex items-center justify-between gap-3 border-l-4 border-amber-300 shadow-card transition-colors"
+        >
+          <div>
+            <p className="text-[11px] font-bold text-amber-200 uppercase tracking-wide">
+              झारखंड विधानसभा 2026–2027
+            </p>
+            <p className="text-base font-extrabold mt-0.5">
+              सभी 81 विधायकों की पूरी सूची व पार्टी टैली
+            </p>
+          </div>
+          <ArrowRight className="w-5 h-5 text-amber-200 group-hover:translate-x-1 transition-transform shrink-0" />
+        </Link>
+      </div>
+
       {/* 3. Featured Row: झारखंड, यूपी व नेशनल विशेष (mirrors Stitch UI Screenshot 2) */}
       <section aria-label="झारखंड, यूपी व नेशनल विशेष">
         <div className="flex items-center justify-between gap-2 mb-3.5">

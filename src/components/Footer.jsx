@@ -53,6 +53,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  to="/railways"
+                  className="text-emerald-300 hover:text-white transition-colors font-medium"
+                >
+                  रेलवे व IRCTC
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/markets"
                   className="text-emerald-300 hover:text-white transition-colors font-medium"
                 >

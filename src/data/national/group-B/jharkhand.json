@@ -8,24 +8,4527 @@
     "assemblyTerm": "2024-2029",
     "lastUpdated": "2027-01-01",
     "totalSeats": 81,
-    "activeSeats": 81,
-    "vacantSeats": 0,
+    "activeSeats": 80,
+    "vacantSeats": 1,
     "majorityMark": 41,
     "leadership": {
       "chiefMinister": {
-        "name": "",
-        "party": ""
+        "name": "Hemant Soren",
+        "party": "JMM"
       },
       "speaker": {
-        "name": "",
-        "party": ""
+        "name": "Rabindra Nath Mahato",
+        "party": "JMM"
       },
       "leaderOfOpposition": {
-        "name": "",
-        "party": ""
+        "name": "Babulal Marandi",
+        "party": "BJP"
       }
     },
-    "partyTally": []
+    "note": "Ghatsila (ST) won by Somesh Chandra Soren (2025 By-poll). Chaibasa (ST) vacant after Deepak Birua (Dec 2026).",
+    "partyTally": [
+      {
+        "party": "JMM",
+        "alliance": "INDIA",
+        "seats": 33
+      },
+      {
+        "party": "BJP",
+        "alliance": "NDA",
+        "seats": 21
+      },
+      {
+        "party": "INC",
+        "alliance": "INDIA",
+        "seats": 16
+      },
+      {
+        "party": "RJD",
+        "alliance": "INDIA",
+        "seats": 4
+      },
+      {
+        "party": "CPI(ML)L",
+        "alliance": "INDIA",
+        "seats": 2
+      },
+      {
+        "party": "AJSU",
+        "alliance": "NDA",
+        "seats": 1
+      },
+      {
+        "party": "LJP(RV)",
+        "alliance": "NDA",
+        "seats": 1
+      },
+      {
+        "party": "JLKM",
+        "alliance": "Others",
+        "seats": 1
+      },
+      {
+        "party": "JD(U)",
+        "alliance": "NDA",
+        "seats": 1
+      }
+    ]
   },
-  "members": []
+  "members": [
+    {
+      "id": 1,
+      "constituencyCode": "JH-001",
+      "constituency": "Rajmahal",
+      "category": "GEN",
+      "district": "Sahibganj",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Mohammad Tajuddin",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 43432,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 2,
+      "constituencyCode": "JH-002",
+      "constituency": "Borio",
+      "category": "ST",
+      "district": "Sahibganj",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Dhananjay Soren",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 19273,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 3,
+      "constituencyCode": "JH-003",
+      "constituency": "Barhait",
+      "category": "ST",
+      "district": "Sahibganj",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Hemant Soren",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 39791,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "Chief Minister",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 4,
+      "constituencyCode": "JH-004",
+      "constituency": "Litipara",
+      "category": "ST",
+      "district": "Pakur",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Hemlal Murmu",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 26749,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 5,
+      "constituencyCode": "JH-005",
+      "constituency": "Pakur",
+      "category": "GEN",
+      "district": "Pakur",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Nisat Alam",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 86029,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 6,
+      "constituencyCode": "JH-006",
+      "constituency": "Maheshpur",
+      "category": "ST",
+      "district": "Pakur",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Stephen Marandi",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 61175,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 7,
+      "constituencyCode": "JH-007",
+      "constituency": "Sikaripara",
+      "category": "ST",
+      "district": "Dumka",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Alok Kumar Soren",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 41174,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 8,
+      "constituencyCode": "JH-008",
+      "constituency": "Nala",
+      "category": "GEN",
+      "district": "Jamtara",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Rabindra Nath Mahato",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 10483,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "Speaker",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 9,
+      "constituencyCode": "JH-009",
+      "constituency": "Jamtara",
+      "category": "GEN",
+      "district": "Jamtara",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Irfan Ansari",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 43676,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "Cabinet Minister",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 10,
+      "constituencyCode": "JH-010",
+      "constituency": "Dumka",
+      "category": "ST",
+      "district": "Dumka",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Basant Soren",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 14588,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 11,
+      "constituencyCode": "JH-011",
+      "constituency": "Jama",
+      "category": "ST",
+      "district": "Dumka",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Louis Marandi",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 5738,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 12,
+      "constituencyCode": "JH-012",
+      "constituency": "Jarmundi",
+      "category": "GEN",
+      "district": "Dumka",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Devendra Kunwar",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 17546,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 13,
+      "constituencyCode": "JH-013",
+      "constituency": "Madhupur",
+      "category": "GEN",
+      "district": "Deoghar",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Hafizul Hasan",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 20027,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "Cabinet Minister",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 14,
+      "constituencyCode": "JH-014",
+      "constituency": "Sarath",
+      "category": "GEN",
+      "district": "Deoghar",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Uday Shankar Singh",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 37429,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 15,
+      "constituencyCode": "JH-015",
+      "constituency": "Deoghar",
+      "category": "SC",
+      "district": "Deoghar",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Suresh Paswan",
+        "party": "RJD",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 39721,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 16,
+      "constituencyCode": "JH-016",
+      "constituency": "Poreyahat",
+      "category": "GEN",
+      "district": "Godda",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Pradeep Yadav",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 34130,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 17,
+      "constituencyCode": "JH-017",
+      "constituency": "Godda",
+      "category": "GEN",
+      "district": "Godda",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Sanjay Prasad Yadav",
+        "party": "RJD",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 21471,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "Cabinet Minister",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 18,
+      "constituencyCode": "JH-018",
+      "constituency": "Mahagama",
+      "category": "GEN",
+      "district": "Godda",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Dipika Pandey Singh",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 18645,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "Cabinet Minister",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 19,
+      "constituencyCode": "JH-019",
+      "constituency": "Kodarma",
+      "category": "GEN",
+      "district": "Koderma",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Dr. Neera Yadav",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 5815,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 20,
+      "constituencyCode": "JH-020",
+      "constituency": "Barkatha",
+      "category": "GEN",
+      "district": "Hazaribagh",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Amit Kumar Yadav",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 3660,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 21,
+      "constituencyCode": "JH-021",
+      "constituency": "Barhi",
+      "category": "GEN",
+      "district": "Hazaribagh",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Manoj Kumar Yadav",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 49291,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 22,
+      "constituencyCode": "JH-022",
+      "constituency": "Barkagaon",
+      "category": "GEN",
+      "district": "Hazaribagh",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Roshan Lal Choudhary",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 31393,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 23,
+      "constituencyCode": "JH-023",
+      "constituency": "Ramgarh",
+      "category": "GEN",
+      "district": "Ramgarh",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Mamta Devi",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 6790,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 24,
+      "constituencyCode": "JH-024",
+      "constituency": "Mandu",
+      "category": "GEN",
+      "district": "Hazaribagh",
+      "division": "Jharkhand",
+      "status": "Active (Close)",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Nirmal Mahto",
+        "party": "AJSU",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 231,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 25,
+      "constituencyCode": "JH-025",
+      "constituency": "Hazaribagh",
+      "category": "GEN",
+      "district": "Hazaribagh",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Pradip Prasad",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 43477,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 26,
+      "constituencyCode": "JH-026",
+      "constituency": "Simaria",
+      "category": "SC",
+      "district": "Chatra",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Kumar Ujjwal",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 4001,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 27,
+      "constituencyCode": "JH-027",
+      "constituency": "Chatra",
+      "category": "SC",
+      "district": "Chatra",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Janardan Paswan",
+        "party": "LJP(RV)",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 18401,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 28,
+      "constituencyCode": "JH-028",
+      "constituency": "Dhanwar",
+      "category": "GEN",
+      "district": "Giridih",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Babulal Marandi",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 35438,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "LOP",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 29,
+      "constituencyCode": "JH-029",
+      "constituency": "Bagodar",
+      "category": "GEN",
+      "district": "Giridih",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Nagendra Mahto",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 32617,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 30,
+      "constituencyCode": "JH-030",
+      "constituency": "Jamua",
+      "category": "SC",
+      "district": "Giridih",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Manju Kumari",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 32631,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 31,
+      "constituencyCode": "JH-031",
+      "constituency": "Gandey",
+      "category": "GEN",
+      "district": "Giridih",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Kalpana Murmu Soren",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 17142,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 32,
+      "constituencyCode": "JH-032",
+      "constituency": "Giridih",
+      "category": "GEN",
+      "district": "Giridih",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Sudivya Kumar",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 3838,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "Cabinet Minister",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 33,
+      "constituencyCode": "JH-033",
+      "constituency": "Dumri",
+      "category": "GEN",
+      "district": "Giridih",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Jairam Kumar Mahato",
+        "party": "JLKM",
+        "alliance": "Others",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 10945,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "JLKM Chief",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 34,
+      "constituencyCode": "JH-034",
+      "constituency": "Gomia",
+      "category": "GEN",
+      "district": "Bokaro",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Yogendra Prasad",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 36093,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "Cabinet Minister",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 35,
+      "constituencyCode": "JH-035",
+      "constituency": "Bermo",
+      "category": "GEN",
+      "district": "Bokaro",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Kumar Jaimangal (Anup Singh)",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 29375,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 36,
+      "constituencyCode": "JH-036",
+      "constituency": "Bokaro",
+      "category": "GEN",
+      "district": "Bokaro",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Shwettaa Singh",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 7207,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 37,
+      "constituencyCode": "JH-037",
+      "constituency": "Chandankiyari",
+      "category": "SC",
+      "district": "Bokaro",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Uma Kant Rajak",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 33733,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 38,
+      "constituencyCode": "JH-038",
+      "constituency": "Sindri",
+      "category": "GEN",
+      "district": "Dhanbad",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Chandradeo (Bablu) Mahato",
+        "party": "CPI(ML)L",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 3448,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 39,
+      "constituencyCode": "JH-039",
+      "constituency": "Nirsa",
+      "category": "GEN",
+      "district": "Dhanbad",
+      "division": "Jharkhand",
+      "status": "Active (Close)",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Arup Chatterjee",
+        "party": "CPI(ML)L",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 1808,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 40,
+      "constituencyCode": "JH-040",
+      "constituency": "Dhanbad",
+      "category": "GEN",
+      "district": "Dhanbad",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Raj Sinha",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 48741,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 41,
+      "constituencyCode": "JH-041",
+      "constituency": "Jharia",
+      "category": "GEN",
+      "district": "Dhanbad",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Ragini Singh",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 14511,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 42,
+      "constituencyCode": "JH-042",
+      "constituency": "Tundi",
+      "category": "GEN",
+      "district": "Dhanbad",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Mathura Prasad Mahato",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 25603,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 43,
+      "constituencyCode": "JH-043",
+      "constituency": "Baghmara",
+      "category": "GEN",
+      "district": "Dhanbad",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Shatrughan Mahto",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 18682,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 44,
+      "constituencyCode": "JH-044",
+      "constituency": "Baharagora",
+      "category": "GEN",
+      "district": "East Singhbhum",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Samir Kumar Mohanty",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 18125,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 45,
+      "constituencyCode": "JH-045",
+      "constituency": "Ghatsila",
+      "category": "ST",
+      "district": "East Singhbhum",
+      "division": "Jharkhand",
+      "status": "2025 By-poll",
+      "election": {
+        "year": 2025,
+        "type": "By-poll",
+        "winnerName": "Somesh Chandra Soren",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 38601,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 46,
+      "constituencyCode": "JH-046",
+      "constituency": "Potka",
+      "category": "ST",
+      "district": "East Singhbhum",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Sanjib Sardar",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 27902,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 47,
+      "constituencyCode": "JH-047",
+      "constituency": "Jugsalai",
+      "category": "SC",
+      "district": "East Singhbhum",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Mangal Kalindi",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 43445,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 48,
+      "constituencyCode": "JH-048",
+      "constituency": "Jamshedpur East",
+      "category": "GEN",
+      "district": "East Singhbhum",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Purnima Sahu",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 42871,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 49,
+      "constituencyCode": "JH-049",
+      "constituency": "Jamshedpur West",
+      "category": "GEN",
+      "district": "East Singhbhum",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Saryu Roy",
+        "party": "JD(U)",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 7863,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 50,
+      "constituencyCode": "JH-050",
+      "constituency": "Ichagarh",
+      "category": "GEN",
+      "district": "Seraikela",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Sabita Mahato",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 26523,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 51,
+      "constituencyCode": "JH-051",
+      "constituency": "Seraikela",
+      "category": "ST",
+      "district": "Seraikela",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Champai Soren",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 20447,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 52,
+      "constituencyCode": "JH-052",
+      "constituency": "Chaibasa",
+      "category": "ST",
+      "district": "West Singhbhum",
+      "division": "Jharkhand",
+      "status": "Vacant (Dec 2026)",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Vacant (Deepak Birua)",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 64871,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "Former MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": true,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 53,
+      "constituencyCode": "JH-053",
+      "constituency": "Majhgaon",
+      "category": "ST",
+      "district": "West Singhbhum",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Niral Purty",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 59603,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 54,
+      "constituencyCode": "JH-054",
+      "constituency": "Jaganathpur",
+      "category": "ST",
+      "district": "West Singhbhum",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Sona Ram Sinku",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 7383,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 55,
+      "constituencyCode": "JH-055",
+      "constituency": "Manoharpur",
+      "category": "ST",
+      "district": "West Singhbhum",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Jagat Majhi",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 31956,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 56,
+      "constituencyCode": "JH-056",
+      "constituency": "Chakradharpur",
+      "category": "ST",
+      "district": "West Singhbhum",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Sukhram Oraon",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 9310,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 57,
+      "constituencyCode": "JH-057",
+      "constituency": "Kharsawan",
+      "category": "ST",
+      "district": "Seraikela",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Dashrath Gagrai",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 32615,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 58,
+      "constituencyCode": "JH-058",
+      "constituency": "Tamar",
+      "category": "ST",
+      "district": "Ranchi",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Vikas Kumar Munda",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 24246,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 59,
+      "constituencyCode": "JH-059",
+      "constituency": "Torpa",
+      "category": "ST",
+      "district": "Khunti",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Sudeep Gudhiya",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 40647,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 60,
+      "constituencyCode": "JH-060",
+      "constituency": "Khunti",
+      "category": "ST",
+      "district": "Khunti",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Ram Surya Munda",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 42053,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 61,
+      "constituencyCode": "JH-061",
+      "constituency": "Silli",
+      "category": "GEN",
+      "district": "Ranchi",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Amit Kumar",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 23867,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 62,
+      "constituencyCode": "JH-062",
+      "constituency": "Khijri",
+      "category": "ST",
+      "district": "Ranchi",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Rajesh Kachhap",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 29065,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 63,
+      "constituencyCode": "JH-063",
+      "constituency": "Ranchi",
+      "category": "GEN",
+      "district": "Ranchi",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Chandreshwar Prasad Singh",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 21949,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 64,
+      "constituencyCode": "JH-064",
+      "constituency": "Hatia",
+      "category": "GEN",
+      "district": "Ranchi",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Navin Jaiswal",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 14623,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 65,
+      "constituencyCode": "JH-065",
+      "constituency": "Kanke",
+      "category": "SC",
+      "district": "Ranchi",
+      "division": "Jharkhand",
+      "status": "Active (Close)",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Suresh Kumar Baitha",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 968,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 66,
+      "constituencyCode": "JH-066",
+      "constituency": "Mandar",
+      "category": "ST",
+      "district": "Ranchi",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Shilpi Neha Tirkey",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 22803,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 67,
+      "constituencyCode": "JH-067",
+      "constituency": "Sisai",
+      "category": "ST",
+      "district": "Gumla",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Jiga Susaran Horo",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 38989,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 68,
+      "constituencyCode": "JH-068",
+      "constituency": "Gumla",
+      "category": "ST",
+      "district": "Gumla",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Bhushan Tirkey",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 26301,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 69,
+      "constituencyCode": "JH-069",
+      "constituency": "Bishunpur",
+      "category": "ST",
+      "district": "Gumla",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Chamra Linda",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 32756,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 70,
+      "constituencyCode": "JH-070",
+      "constituency": "Simdega",
+      "category": "ST",
+      "district": "Simdega",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Bhushan Bara",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 9228,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 71,
+      "constituencyCode": "JH-071",
+      "constituency": "Kolebira",
+      "category": "ST",
+      "district": "Simdega",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Naman Bixal Kongari",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 37031,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 72,
+      "constituencyCode": "JH-072",
+      "constituency": "Lohardaga",
+      "category": "ST",
+      "district": "Lohardaga",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Rameshwar Oraon",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 34670,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 73,
+      "constituencyCode": "JH-073",
+      "constituency": "Manika",
+      "category": "ST",
+      "district": "Latehar",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Ramchandra Singh",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 16854,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 74,
+      "constituencyCode": "JH-074",
+      "constituency": "Latehar",
+      "category": "SC",
+      "district": "Latehar",
+      "division": "Jharkhand",
+      "status": "Active (Close)",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Prakash Ram",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 434,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 75,
+      "constituencyCode": "JH-075",
+      "constituency": "Panki",
+      "category": "GEN",
+      "district": "Palamu",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Kushwaha Shashi Bhushan Mehta",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 9796,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 76,
+      "constituencyCode": "JH-076",
+      "constituency": "Daltonganj",
+      "category": "GEN",
+      "district": "Palamu",
+      "division": "Jharkhand",
+      "status": "Active (Close)",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Alok Kumar Chaurasiya",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 890,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 77,
+      "constituencyCode": "JH-077",
+      "constituency": "Bishrampur",
+      "category": "GEN",
+      "district": "Palamu",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Naresh Prasad Singh",
+        "party": "RJD",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 14587,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 78,
+      "constituencyCode": "JH-078",
+      "constituency": "Chhatarpur",
+      "category": "SC",
+      "district": "Palamu",
+      "division": "Jharkhand",
+      "status": "Active (Close)",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Radha Krishana Kishore",
+        "party": "INC",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 736,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": true,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 79,
+      "constituencyCode": "JH-079",
+      "constituency": "Hussainabad",
+      "category": "GEN",
+      "district": "Palamu",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Sanjay Kumar Singh Yadav",
+        "party": "RJD",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 34364,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 80,
+      "constituencyCode": "JH-080",
+      "constituency": "Garhwa",
+      "category": "GEN",
+      "district": "Garhwa",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Satyendra Nath Tiwari",
+        "party": "BJP",
+        "alliance": "NDA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 16753,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    },
+    {
+      "id": 81,
+      "constituencyCode": "JH-081",
+      "constituency": "Bhawanathpur",
+      "category": "GEN",
+      "district": "Garhwa",
+      "division": "Jharkhand",
+      "status": "Active",
+      "election": {
+        "year": 2024,
+        "type": "General",
+        "winnerName": "Anant Pratap Deo",
+        "party": "JMM",
+        "alliance": "INDIA",
+        "votesPolled": 0,
+        "voteSharePercent": 0,
+        "margin": 21462,
+        "runnerUp": {
+          "name": "",
+          "party": "",
+          "votesPolled": 0
+        }
+      },
+      "profile": {
+        "photoUrl": "",
+        "role": "MLA",
+        "gender": "",
+        "age": 0,
+        "education": "",
+        "profession": "",
+        "termCount": 1,
+        "totalAssetsINR": "",
+        "liabilitiesINR": "",
+        "criminalCases": 0,
+        "officialBio": ""
+      },
+      "contactAndMedia": {
+        "officeAddress": "",
+        "email": "",
+        "phone": "",
+        "social": {
+          "x": "",
+          "instagram": "",
+          "facebook": "",
+          "youtube": ""
+        }
+      },
+      "vayuoraMeta": {
+        "isCloseContest": false,
+        "isFeatured": false,
+        "keyLocalIssues": [],
+        "interviewVideoUrl": "",
+        "explainedArticleUrl": ""
+      }
+    }
+  ]
 }

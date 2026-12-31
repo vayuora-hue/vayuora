@@ -89,7 +89,8 @@
           "stateNameHi": "झारखंड",
           "file": "group-B/jharkhand.json",
           "totalSeats": 81,
-          "status": "scaffolded"
+          "status": "active",
+          "loadedMembers": 81
         },
         {
           "stateCode": "KA",
@@ -269,6 +270,43 @@
           "file": "group-D/puducherry.json",
           "totalSeats": 30,
           "status": "scaffolded"
+        }
+      ],
+      "nonAssemblyUTs": [
+        {
+          "stateCode": "AN",
+          "stateName": "Andaman & Nicobar Islands",
+          "stateNameHi": "अंडमान-निकोबार",
+          "totalSeats": 0,
+          "status": "No Assembly"
+        },
+        {
+          "stateCode": "CH",
+          "stateName": "Chandigarh",
+          "stateNameHi": "चंडीगढ़",
+          "totalSeats": 0,
+          "status": "No Assembly"
+        },
+        {
+          "stateCode": "DN",
+          "stateName": "Dadra & Nagar Haveli and Daman & Diu",
+          "stateNameHi": "दादरा-नागर हवेली व दमन-दीव",
+          "totalSeats": 0,
+          "status": "No Assembly"
+        },
+        {
+          "stateCode": "LA",
+          "stateName": "Ladakh",
+          "stateNameHi": "लद्दाख",
+          "totalSeats": 0,
+          "status": "No Assembly"
+        },
+        {
+          "stateCode": "LD",
+          "stateName": "Lakshadweep",
+          "stateNameHi": "लक्षद्वीप",
+          "totalSeats": 0,
+          "status": "No Assembly"
         }
       ]
     }
