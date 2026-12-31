@@ -12,6 +12,7 @@ import RashifalPage from './pages/RashifalPage';
 import PanchangPage from './pages/PanchangPage';
 import RailwayPage from './pages/RailwayPage';
 import RailwaysPage from './pages/RailwaysPage';
+import FlightsPage from './pages/FlightsPage';
 import LegalPage from './pages/LegalPage';
 import ProtectedRoute from './components/admin/ProtectedRoute';
 import AdminLoginPage from './pages/AdminLoginPage';
@@ -72,6 +73,9 @@ export default function App() {
           {/* Dedicated Indian Railways Live Seat Search (30s auto-refresh) */}
           <Route path="/railway" element={<RailwayPage />} />
           <Route path="/railways" element={<RailwaysPage />} />
+
+          {/* Dedicated Flights Search & Live Status (Domestic + International) */}
+          <Route path="/flights" element={<FlightsPage />} />
 
           {/* Mandatory Google News & AdSense Legal Pages */}
           <Route path="/about" element={<LegalPage type="about" />} />

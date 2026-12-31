@@ -95,6 +95,15 @@ export const NAV_CATEGORIES = [
     isSpecial: true,
     description: 'भारतीय रेलवे लाइव ट्रेन खोज, क्लास-वाइज सीट उपलब्धता (30s लाइव रिफ्रेश) व IRCTC बुकिंग लिंक।',
   },
+  {
+    id: 'flights',
+    slug: 'flights',
+    path: '/flights',
+    label: 'फ्लाइट (Flights)',
+    shortLabel: 'फ्लाइट (Flights)',
+    isSpecial: true,
+    description: 'घरेलू व अंतर्राष्ट्रीय उड़ानों की खोज, लाइव स्टेटस (30s ऑटो-रिफ्रेश), किराया व बुकिंग लिंक।',
+  },
 ];
 
 export const CATEGORY_MAP = NAV_CATEGORIES.reduce((acc, cat) => {
