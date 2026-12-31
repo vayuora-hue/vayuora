@@ -3,12 +3,14 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { ARTICLES } from '../data/articles';
 import dailyBriefs from '../data/dailyBriefs.json';
+import liveFeed from '../data/liveFeed.json';
 import { usePageMeta } from '../utils/seo';
 import DistrictWidget from '../components/DistrictWidget';
 import WebStoriesCarousel from '../components/WebStoriesCarousel';
 import NewsCard from '../components/NewsCard';
 import AdSlot from '../components/AdSlot';
 import DailyBriefsGrid from '../components/DailyBriefsGrid';
+import LiveFeedPanel, { formatISTTimestamp } from '../components/LiveFeedPanel';
 import CricketScoreWidget from '../components/widgets/CricketScoreWidget';
 import BullionWidget from '../components/widgets/BullionWidget';
 import FiiDiiSection from '../components/widgets/FiiDiiSection';
@@ -49,7 +51,12 @@ export default function HomePage() {
   });
 
   const leadArticle = ARTICLES.find((a) => a.isLead) || ARTICLES[0];
+  const liveLatest = [
+    ...(liveFeed.categories?.jharkhand || []).slice(0, 2),
+    ...(liveFeed.categories?.national || []).slice(0, 3),
+  ].slice(0, 4);
   const latestNews = ARTICLES.filter((a) => a.isLatest);
+  const liveUpdatedLabel = formatISTTimestamp(liveFeed.updatedAt);
   const trendingNews = ARTICLES.filter((a) => a.isTrending).sort(
     (a, b) => (a.trendingRank || 99) - (b.trendingRank || 99)
   );
@@ -64,32 +71,60 @@ export default function HomePage() {
     <div className="max-w-[1320px] mx-auto px-3 sm:px-4 py-4 sm:py-6 space-y-6 sm:space-y-8">
       {/* 1. High-Density 3-Column Hero Grid */}
       <section aria-label="प्रमुख व ताज़ा समाचार" className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
-        {/* Left Column: ताज़ा खबरें */}
+        {/* Left Column: ताज़ा खबरें / लाइव अपडेट्स */}
         <aside className="order-2 lg:order-1 lg:col-span-3 bg-white border border-brand-border rounded-xl shadow-card overflow-hidden">
           <div className="flex items-center justify-between px-4 py-3 border-b border-gray-100">
-            <h2 className="text-[17px] font-extrabold text-brand-primary">ताज़ा खबरें</h2>
-            <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-white bg-amber-600 px-2 py-0.5 rounded">
+            <div>
+              <h2 className="text-[16.5px] font-extrabold text-brand-primary leading-tight">
+                ताज़ा खबरें
+              </h2>
+              <p className="text-[10.5px] text-gray-500 num-tabular mt-0.5">
+                अंतिम अपडेट: {liveUpdatedLabel}
+              </p>
+            </div>
+            <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-white bg-brand-breaking px-2 py-0.5 rounded shrink-0">
               <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" aria-hidden="true" />
               लाइव
             </span>
           </div>
           <ul className="divide-y divide-gray-100">
-            {latestNews.map((item) => (
-              <li key={item.id}>
-                <Link
-                  to={`/article/${item.slug}`}
-                  className="block px-4 py-3 hover:bg-brand-surface/70 transition-colors group"
-                >
-                  <p className="text-[12px] font-semibold text-gray-500 num-tabular mb-1">
-                    {item.latestTime} <span className="mx-1 text-gray-300">•</span>{' '}
-                    <span className="text-brand-primary/90">{item.categoryLabel}</span>
-                  </p>
-                  <h3 className="text-[14.5px] font-bold text-brand-charcoal leading-snug group-hover:text-brand-primary transition-colors">
-                    {item.title}
-                  </h3>
-                </Link>
-              </li>
-            ))}
+            {liveLatest.length > 0
+              ? liveLatest.map((item, idx) => (
+                  <li key={`ll-${idx}`}>
+                    <a
+                      href={item.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block px-4 py-3 hover:bg-brand-surface/70 transition-colors group"
+                    >
+                      <p className="text-[11.5px] font-semibold text-gray-500 num-tabular mb-1 flex items-center justify-between gap-2">
+                        <span className="text-brand-primary font-bold truncate notranslate" translate="no">
+                          {item.source}
+                        </span>
+                        <span className="shrink-0">{formatISTTimestamp(item.pubDate).split(',')[0]}</span>
+                      </p>
+                      <h3 className="text-[14px] font-bold text-brand-charcoal leading-snug group-hover:text-brand-primary transition-colors line-clamp-2">
+                        {item.title}
+                      </h3>
+                    </a>
+                  </li>
+                ))
+              : latestNews.map((item) => (
+                  <li key={item.id}>
+                    <Link
+                      to={`/article/${item.slug}`}
+                      className="block px-4 py-3 hover:bg-brand-surface/70 transition-colors group"
+                    >
+                      <p className="text-[12px] font-semibold text-gray-500 num-tabular mb-1">
+                        {item.latestTime} <span className="mx-1 text-gray-300">•</span>{' '}
+                        <span className="text-brand-primary/90">{item.categoryLabel}</span>
+                      </p>
+                      <h3 className="text-[14.5px] font-bold text-brand-charcoal leading-snug group-hover:text-brand-primary transition-colors">
+                        {item.title}
+                      </h3>
+                    </Link>
+                  </li>
+                ))}
           </ul>
           <div className="px-4 py-2.5 bg-brand-surface/60 border-t border-gray-100">
             <Link
@@ -163,6 +198,9 @@ export default function HomePage() {
 
       {/* 2. Interactive District Filter & UP AC 403 Quick Jump Widget */}
       <DistrictWidget />
+
+      {/* 2a. Auto-Updated Live News Wire (165+ RSS Headlines — Category & State Tabs) */}
+      <LiveFeedPanel />
 
       {/* 2b. Live Pulse Utilities Band: Cricket Scoreboard + Bullion Rates */}
       <section aria-label="लाइव क्रिकेट स्कोर व सर्राफा भाव" className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-stretch">

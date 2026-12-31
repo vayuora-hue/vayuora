@@ -1,0 +1,43 @@
+name: Auto Update Live News Feed
+
+on:
+  schedule:
+    # Runs every 15 minutes (24/7 even when offline)
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch latest Google News RSS headlines
+        run: node scripts/fetch-live-news.mjs
+
+      - name: Commit & push if liveFeed.json changed
+        run: |
+          if git diff --quiet src/data/liveFeed.json; then
+            echo "No changes in src/data/liveFeed.json — skipping commit."
+          else
+            git config user.name "Vayuora Auto-News Bot"
+            git config user.email "vayuora@gmail.com"
+            git add src/data/liveFeed.json
+            git commit -m "chore: auto-update live news feed"
+            git push origin main
+          fi
