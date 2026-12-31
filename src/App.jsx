@@ -86,6 +86,10 @@ export default function App() {
             path="/states/karnataka/karnataka-2027-drought-relief-bengaluru-ai-security-power-deal"
             element={<ArticlePage forcedSlug="karnataka-2027-drought-relief-bengaluru-ai-security-power-deal" />}
           />
+          <Route
+            path="/cities/dehradun/rashtrapati-udyan-opens-new-year-traffic-plan-2027"
+            element={<ArticlePage forcedSlug="rashtrapati-udyan-opens-new-year-traffic-plan-2027" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
