@@ -118,6 +118,10 @@ export default function App() {
             path="/international/nepal/hetauda-padampokhari-2027-development-connectivity-report"
             element={<ArticlePage forcedSlug="hetauda-padampokhari-2027-development-connectivity-report" />}
           />
+          <Route
+            path="/international/nepal/kathmandu-2027-pashupatinath-heritage-tourism-traffic-report"
+            element={<ArticlePage forcedSlug="kathmandu-2027-pashupatinath-heritage-tourism-traffic-report" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
