@@ -1,6 +1,6 @@
 {
-  "group": "A",
-  "step": 3,
+  "group": "A+B",
+  "step": 2,
   "scope": "2026-2027",
   "updated_at": "2027-01-01",
   "state_labels": {
@@ -9,7 +9,9 @@
     "assam": "असम",
     "bihar": "बिहार",
     "chhattisgarh": "छत्तीसगढ़",
-    "goa": "गोवा"
+    "goa": "गोवा",
+    "himachal-pradesh": "हिमाचल प्रदेश",
+    "jharkhand": "झारखंड"
   },
   "states": {
     "andhra-pradesh": [
@@ -268,6 +270,64 @@
         "author": "Vayuora Media",
         "highlights_hi": [
           "आधिकारिक प्रेस नोट या एजेंसी पुष्टि जोड़ें"
+        ],
+        "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
+      }
+    ],
+    "himachal-pradesh": [
+      {
+        "id": "HP-01",
+        "headline_hi": "हिमाचल प्रदेश 2026–27 ब्यूरो अपडेट #1 (संपादन लंबित)",
+        "status": "needs_wire_verification",
+        "published_at": "2026-2027",
+        "district": "Shimla",
+        "source_credit": "Pending Verification",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "मौसम, पर्यटन या कैबिनेट की सत्यापित रिपोर्ट जोड़ें"
+        ],
+        "summary_hi": "इस स्लॉट में हिमाचल प्रदेश की 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
+      }
+    ],
+    "jharkhand": [
+      {
+        "id": "JH-01",
+        "headline_hi": "रांची बिट्टू मिश्रा हत्याकांड: संदीप थापा के घर पर दूसरी बार बुलडोजर कार्रवाई",
+        "status": "verified_brief",
+        "published_at": "2026-12",
+        "district": "Ranchi",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "अब तक 8 आरोपियों की गिरफ्तारी की पुष्टि",
+          "कानून-व्यवस्था को लेकर प्रशासनिक सख्ती"
+        ],
+        "summary_hi": "रांची में चर्चित हत्याकांड के मामले में आरोपी के ठिकाने पर दोबारा बुलडोजर कार्रवाई की गई।"
+      },
+      {
+        "id": "JH-02",
+        "headline_hi": "झारखंड में जनगणना 2027 का पहला चरण पूरा, दूसरे चरण का शेड्यूल तय",
+        "status": "verified_brief",
+        "published_at": "2026-12",
+        "district": "Statewide",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "25 जनवरी से 28 फरवरी 2027 तक मकान व जनसंख्या गणना प्रस्तावित",
+          "जिला स्तर पर प्रशिक्षण व लॉजिस्टिक्स तैयारी"
+        ],
+        "summary_hi": "जनगणना 2027 के पहले चरण के समापन के बाद झारखंड में अगले चरण की समय-सारणी सामने आई।"
+      },
+      {
+        "id": "JH-03",
+        "headline_hi": "झारखंड 2026–27 ब्यूरो अपडेट #3 (संपादन लंबित)",
+        "status": "needs_wire_verification",
+        "published_at": "2026-2027",
+        "district": "Statewide",
+        "source_credit": "Pending Verification",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "रांची, जमशेदपुर, धनबाद या बोकारो की सत्यापित रिपोर्ट जोड़ें"
         ],
         "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
       }
