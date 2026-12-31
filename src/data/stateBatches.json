@@ -1,0 +1,85 @@
+{
+  "group": "A",
+  "step": 1,
+  "scope": "2026-2027",
+  "updated_at": "2027-01-01",
+  "state_labels": {
+    "andhra-pradesh": "आंध्र प्रदेश",
+    "arunachal-pradesh": "अरुणाचल प्रदेश"
+  },
+  "states": {
+    "andhra-pradesh": [
+      {
+        "id": "AP-01",
+        "headline_hi": "तिरुपति बालाजी मंदिर में नए साल 2027 से पहले श्रद्धालुओं की भारी भीड़",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "Tirupati",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "दर्शन व्यवस्था में अतिरिक्त कतार प्रबंधन",
+          "सुरक्षा और चिकित्सा दल तैनात"
+        ],
+        "summary_hi": "नववर्ष से पहले तिरुमला में दर्शन के लिए बड़ी संख्या में श्रद्धालु पहुंचे।"
+      },
+      {
+        "id": "AP-02",
+        "headline_hi": "आंध्र प्रदेश 2026–27 ब्यूरो अपडेट #2 (संपादन लंबित)",
+        "status": "needs_wire_verification",
+        "published_at": "2026-2027",
+        "district": "Statewide",
+        "source_credit": "Pending Verification",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "राज्य कैबिनेट या बुनियादी ढांचे की पुष्टि जोड़ें"
+        ],
+        "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
+      }
+    ],
+    "arunachal-pradesh": [
+      {
+        "id": "AR-01",
+        "headline_hi": "वेस्ट कामेंग के गाचम के पास एसयूवी और डंपर की टक्कर में 7 की मौत",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "West Kameng",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "4 लोग घायल, अस्पताल में भर्ती",
+          "पुलिस ने घटना की जांच शुरू की"
+        ],
+        "summary_hi": "गाचम के नजदीक हुए सड़क हादसे में 7 लोगों की जान गई।"
+      },
+      {
+        "id": "AR-02",
+        "headline_hi": "नए साल पर 'टीम अरुणाचल' का आह्वान, नशा-मुक्त राज्य पर जोर",
+        "status": "verified_brief",
+        "published_at": "2027-01-01",
+        "district": "Itanagar",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "युवाओं और समाज से सहयोग की अपील",
+          "विकास और सुरक्षा प्राथमिकताओं पर चर्चा"
+        ],
+        "summary_hi": "राज्यपाल ने नववर्ष संदेश में समृद्ध और नशा-मुक्त अरुणाचल का लक्ष्य रखा।"
+      },
+      {
+        "id": "AR-03",
+        "headline_hi": "क्रा दादी के ताली में ₹237 करोड़ से अधिक की बिजली व पुल परियोजनाएं",
+        "status": "verified_brief",
+        "published_at": "2026-12",
+        "district": "Kra Daadi",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "सीमावर्ती व पहाड़ी संपर्क में सुधार",
+          "ऊर्जा आपूर्ति को मजबूती"
+        ],
+        "summary_hi": "मुख्यमंत्री पेमा खांडू ने ताली क्षेत्र में आधारभूत ढांचे की परियोजनाएं शुरू कीं।"
+      }
+    ]
+  }
+}

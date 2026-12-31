@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight, Search, MapPin, Newspaper } from 'lucide-react';
 import dailyBriefs from '../data/dailyBriefs.json';
+import stateBatches from '../data/stateBatches.json';
 import { usePageMeta } from '../utils/seo';
 import DailyBriefsGrid from '../components/DailyBriefsGrid';
 import AdSlot from '../components/AdSlot';
@@ -19,6 +20,20 @@ export default function StatesPage() {
   });
 
   const allRegional = useMemo(() => [...dailyBriefs.states, ...dailyBriefs.uts], []);
+
+  // Only render verified_brief dispatches publicly (keeps needs_wire_verification slots hidden until filled)
+  const verifiedDispatches = useMemo(() => {
+    const out = [];
+    Object.entries(stateBatches.states || {}).forEach(([stateSlug, items]) => {
+      const label = stateBatches.state_labels?.[stateSlug] || stateSlug;
+      items.forEach((item) => {
+        if (item.status === 'verified_brief') {
+          out.push({ ...item, stateSlug, stateLabel: label });
+        }
+      });
+    });
+    return out;
+  }, []);
 
   const regionTags = useMemo(() => {
     const pool =
@@ -78,6 +93,57 @@ export default function StatesPage() {
           </div>
         </div>
       </section>
+
+      {/* Verified State Bureau Dispatches (2026-2027 batches) */}
+      {verifiedDispatches.length > 0 && (
+        <section aria-label="राज्यवार ब्यूरो डिस्पैच" className="space-y-3.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-lg sm:text-xl font-extrabold text-brand-primary flex items-center gap-2">
+              <span className="w-1.5 h-5 bg-brand-breaking rounded-full inline-block" aria-hidden="true" />
+              राज्यवार ब्यूरो डिस्पैच ({stateBatches.scope})
+            </h2>
+            <span className="text-xs font-bold bg-brand-primary-light text-brand-primary px-2.5 py-0.5 rounded-full num-tabular">
+              {verifiedDispatches.length} सत्यापित अपडेट
+            </span>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            {verifiedDispatches.map((item) => (
+              <article
+                key={item.id}
+                className="bg-white border border-brand-border hover:border-brand-primary/60 rounded-xl shadow-card hover:shadow-card-hover transition-all p-4 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex flex-wrap items-center justify-between gap-1.5 mb-2">
+                    <span className="text-[11px] font-extrabold text-brand-primary bg-brand-primary-light px-2 py-0.5 rounded">
+                      {item.stateLabel} • {item.district}
+                    </span>
+                    <span className="text-[11px] font-semibold text-gray-500 num-tabular">
+                      {item.published_at}
+                    </span>
+                  </div>
+                  <h3 className="text-[15px] font-extrabold text-brand-charcoal leading-snug">
+                    {item.headline_hi}
+                  </h3>
+                  {item.highlights_hi?.length > 0 && (
+                    <ul className="mt-2 bg-brand-surface/80 border-l-2 border-l-brand-primary rounded-r-md px-2.5 py-1.5 space-y-0.5 text-[12px] text-gray-700">
+                      {item.highlights_hi.map((h, i) => (
+                        <li key={i}>• {h}</li>
+                      ))}
+                    </ul>
+                  )}
+                  <p className="text-[12.5px] text-gray-600 mt-2 leading-relaxed">
+                    {item.summary_hi}
+                  </p>
+                </div>
+                <div className="mt-3 pt-2 border-t border-gray-100 flex items-center justify-between text-[11px] text-gray-500">
+                  <span className="font-bold text-gray-700">{item.author || 'Vayuora Media'}</span>
+                  <span className="font-semibold text-brand-primary">सत्यापित</span>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Filters */}
       <section className="bg-white border border-brand-border rounded-xl shadow-card p-4 space-y-3">
