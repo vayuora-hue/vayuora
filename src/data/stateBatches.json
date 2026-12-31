@@ -1,6 +1,6 @@
 {
-  "group": "A+B",
-  "step": 3,
+  "group": "A+B+C",
+  "step": 1,
   "scope": "2026-2027",
   "updated_at": "2027-01-01",
   "state_labels": {
@@ -13,7 +13,9 @@
     "himachal-pradesh": "हिमाचल प्रदेश",
     "jharkhand": "झारखंड",
     "karnataka": "कर्नाटक",
-    "kerala": "केरल"
+    "kerala": "केरल",
+    "madhya-pradesh": "मध्य प्रदेश",
+    "maharashtra": "महाराष्ट्र"
   },
   "states": {
     "andhra-pradesh": [
@@ -451,6 +453,134 @@
       {
         "id": "KL-04",
         "headline_hi": "केरल 2026–27 ब्यूरो अपडेट #4 (संपादन लंबित)",
+        "status": "needs_wire_verification",
+        "published_at": "2026-2027",
+        "district": "Statewide",
+        "source_credit": "Pending Verification",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "आधिकारिक प्रेस नोट या एजेंसी पुष्टि जोड़ें"
+        ],
+        "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
+      }
+    ],
+    "madhya-pradesh": [
+      {
+        "id": "MP-01",
+        "headline_hi": "मध्य प्रदेश ने 2027 को 'महिला सशक्तिकरण वर्ष' घोषित किया, 1.23 करोड़ से अधिक लाड़ली बहनों को जनवरी की किस्त",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "Jabalpur",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "2 जनवरी को जबलपुर में भव्य शुभारंभ, उपराष्ट्रपति सीपी राधाकृष्णन होंगे मुख्य अतिथि",
+          "नए साल के पहले सप्ताह में सिंगल-क्लिक से राशि ट्रांसफर"
+        ],
+        "summary_hi": "मुख्यमंत्री मोहन यादव ने वर्ष 2027 को महिला सशक्तिकरण वर्ष के रूप में मनाने की तैयारियों की समीक्षा की और 1.23 करोड़ से अधिक लाभार्थियों को जनवरी की किस्त जारी करने की घोषणा की।"
+      },
+      {
+        "id": "MP-02",
+        "headline_hi": "मध्य प्रदेश में 1 जनवरी 2027 से समान नागरिक संहिता (UCC) लागू होने की घोषणा",
+        "status": "verified_brief",
+        "published_at": "2026-12-27",
+        "district": "Bhopal",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "राष्ट्रपति द्रौपदी मुर्मु से 'मध्य प्रदेश समान नागरिक संहिता विधेयक, 2026' को मंजूरी",
+          "महिलाओं के लिए समान अधिकार, सुरक्षा और न्याय पर जोर"
+        ],
+        "summary_hi": "मुख्यमंत्री डॉ. मोहन यादव ने भोपाल में घोषणा की कि 1 जनवरी 2027 से राज्य में समान नागरिक संहिता प्रभावी होगी।"
+      },
+      {
+        "id": "MP-03",
+        "headline_hi": "MP में सरकारी दफ्तरों के नए समय (9:30 से 6:00) का विरोध, कर्मचारियों की सामूहिक अवकाश की चेतावनी",
+        "status": "verified_brief",
+        "published_at": "2026-12-30",
+        "district": "Bhopal",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "मंत्रालय वल्लभ भवन समेत जिला मुख्यालयों पर दोपहर 1 से 3 बजे तक प्रदर्शन",
+          "1 जनवरी से सुबह 9:30 से शाम 6 बजे तक ऑफिस टाइमिंग"
+        ],
+        "summary_hi": "राज्य में सरकारी कार्यालयों के बदले हुए समय के विरोध में कर्मचारी संगठनों ने प्रदर्शन किया और मांगें न माने जाने पर सामूहिक अवकाश की चेतावनी दी।"
+      },
+      {
+        "id": "MP-04",
+        "headline_hi": "नशे के खिलाफ 1 जनवरी 2027 से महाअभियान, युवाओं की भागीदारी पर रहेगा खास जोर",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "Bhopal",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "महिला वर्ष (2027) और युवा वर्ष (2028) के संकल्पों से जुड़ा सामाजिक अभियान",
+          "जागरूकता बढ़ाने के लिए युवा शपथ कार्यक्रम"
+        ],
+        "summary_hi": "मुख्यमंत्री मोहन यादव ने नशामुक्त मध्य प्रदेश बनाने के लिए युवाओं और समाज को आगे आने की अपील की।"
+      },
+      {
+        "id": "MP-05",
+        "headline_hi": "मध्य प्रदेश 2026–27 ब्यूरो अपडेट #5 (संपादन लंबित)",
+        "status": "needs_wire_verification",
+        "published_at": "2026-2027",
+        "district": "Statewide",
+        "source_credit": "Pending Verification",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "आधिकारिक प्रेस नोट या एजेंसी पुष्टि जोड़ें"
+        ],
+        "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
+      }
+    ],
+    "maharashtra": [
+      {
+        "id": "MH-01",
+        "headline_hi": "महाराष्ट्र में डिजिटल जनगणना 2027 का दूसरा चरण: 10 जनवरी से स्वगणना, 2.82 लाख कर्मचारी तैनात",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "Mumbai",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "10 से 24 जनवरी तक sc.census.gov.in पर ऑनलाइन स्वगणना",
+          "25 जनवरी से 28 फरवरी तक घर-घर जनसंख्या सर्वे"
+        ],
+        "summary_hi": "भारत की पहली पूर्णतः डिजिटल जनगणना के तहत महाराष्ट्र में 40 सवालों की प्रश्नावली के साथ दूसरा चरण शुरू होने जा रहा है।"
+      },
+      {
+        "id": "MH-02",
+        "headline_hi": "मुंबई में नए साल 2027 के जश्न के लिए कड़े इंतजाम, 18,000 पुलिसकर्मियों का पहरा",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "Mumbai",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "जुहू बीच और प्रमुख सार्वजनिक स्थलों पर विशेष सुरक्षा",
+          "ट्रैफिक व भीड़ नियंत्रण के लिए अतिरिक्त बल तैनात"
+        ],
+        "summary_hi": "नववर्ष के स्वागत के दौरान कानून-व्यवस्था बनाए रखने के लिए मुंबई पुलिस ने व्यापक सुरक्षा बंदोबस्त किए।"
+      },
+      {
+        "id": "MH-03",
+        "headline_hi": "जनवरी 2027 से AC, TV और फ्रिज सहित इलेक्ट्रॉनिक वस्तुएं 5 से 8% तक महंगी होने के आसार",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "Statewide",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "कच्चे माल और मेमोरी चिप्स की कीमत बढ़ने से लागत पर दबाव",
+          "Voltas, Daikin, Bosch और Haier जैसे ब्रांड्स द्वारा कीमत समीक्षा"
+        ],
+        "summary_hi": "बढ़ती उत्पादन लागत के चलते नए साल में एयर कंडीशनर, फ्रिज, टीवी और स्मार्टफोन की कीमतों में इजाफा हो सकता है।"
+      },
+      {
+        "id": "MH-04",
+        "headline_hi": "महाराष्ट्र 2026–27 ब्यूरो अपडेट #4 (संपादन लंबित)",
         "status": "needs_wire_verification",
         "published_at": "2026-2027",
         "district": "Statewide",
