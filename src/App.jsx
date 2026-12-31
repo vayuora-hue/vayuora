@@ -110,6 +110,10 @@ export default function App() {
             path="/cities/siwan/siwan-bihar-2027-ias-promotion-universities-recruitment-rules"
             element={<ArticlePage forcedSlug="siwan-bihar-2027-ias-promotion-universities-recruitment-rules" />}
           />
+          <Route
+            path="/international/nepal/nepal-2027-india-border-security-tourism-energy-relations"
+            element={<ArticlePage forcedSlug="nepal-2027-india-border-security-tourism-energy-relations" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
