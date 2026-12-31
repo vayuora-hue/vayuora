@@ -126,6 +126,10 @@ export default function App() {
             path="/international/japan/japan-2027-ai-robotics-demographics-india-partnership"
             element={<ArticlePage forcedSlug="japan-2027-ai-robotics-demographics-india-partnership" />}
           />
+          <Route
+            path="/business-tech/new-jersey-deloitte-moodys-infosys-2027-report"
+            element={<ArticlePage forcedSlug="new-jersey-deloitte-moodys-infosys-2027-report" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
