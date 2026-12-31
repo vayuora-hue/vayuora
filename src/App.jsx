@@ -106,6 +106,10 @@ export default function App() {
             path="/cities/kiriburu/kiriburu-jharkhand-2027-mahaulgulan-delimitation-census-phase-2"
             element={<ArticlePage forcedSlug="kiriburu-jharkhand-2027-mahaulgulan-delimitation-census-phase-2" />}
           />
+          <Route
+            path="/cities/siwan/siwan-bihar-2027-ias-promotion-universities-recruitment-rules"
+            element={<ArticlePage forcedSlug="siwan-bihar-2027-ias-promotion-universities-recruitment-rules" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
