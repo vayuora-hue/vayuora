@@ -1,13 +1,15 @@
 {
   "group": "A",
-  "step": 2,
+  "step": 3,
   "scope": "2026-2027",
   "updated_at": "2027-01-01",
   "state_labels": {
     "andhra-pradesh": "आंध्र प्रदेश",
     "arunachal-pradesh": "अरुणाचल प्रदेश",
     "assam": "असम",
-    "bihar": "बिहार"
+    "bihar": "बिहार",
+    "chhattisgarh": "छत्तीसगढ़",
+    "goa": "गोवा"
   },
   "states": {
     "andhra-pradesh": [
@@ -196,6 +198,78 @@
           "कानूनी प्रक्रिया पर निगाहें"
         ],
         "summary_hi": "गिरफ्तारी के बाद बिहार की राजनीति में बयानबाजी तेज हो गई।"
+      }
+    ],
+    "chhattisgarh": [
+      {
+        "id": "CG-01",
+        "headline_hi": "छत्तीसगढ़ सरकार ने 1 जनवरी 2027 से 6 IAS अधिकारियों को पदोन्नति और नया वेतनमान दिया",
+        "status": "verified_brief",
+        "published_at": "2027-01-01",
+        "district": "Raipur",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "नए साल से प्रशासनिक पदोन्नति प्रभावी",
+          "वेतनमान व विभागीय जिम्मेदारियों में बदलाव"
+        ],
+        "summary_hi": "राज्य सरकार के आदेश के तहत 1 जनवरी 2027 से छह IAS अधिकारियों को प्रमोशन मिला।"
+      },
+      {
+        "id": "CG-02",
+        "headline_hi": "छत्तीसगढ़ 2026–27 ब्यूरो अपडेट #2 (संपादन लंबित)",
+        "status": "needs_wire_verification",
+        "published_at": "2026-2027",
+        "district": "Statewide",
+        "source_credit": "Pending Verification",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "आधिकारिक प्रेस नोट या एजेंसी पुष्टि जोड़ें"
+        ],
+        "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
+      }
+    ],
+    "goa": [
+      {
+        "id": "GA-01",
+        "headline_hi": "नववर्ष की पूर्व संध्या पर घरेलू सैलानियों की आवक से गोवा के पर्यटन कारोबार को मजबूती",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "Statewide",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "होटल, बीच शैक और स्थानीय बाजारों में बढ़ी रौनक",
+          "नए साल के सीजन के लिए सुरक्षा व ट्रैफिक इंतजाम"
+        ],
+        "summary_hi": "नए साल के मौके पर भारी संख्या में घरेलू पर्यटक गोवा पहुंचे, जिससे पर्यटन और शैक कारोबार को सहारा मिला।"
+      },
+      {
+        "id": "GA-02",
+        "headline_hi": "गोवा में जनगणना 2027 के दूसरे चरण की प्रक्रिया जारी",
+        "status": "verified_brief",
+        "published_at": "2026-12",
+        "district": "Statewide",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "पंजाब के साथ गोवा में भी जनसंख्या गणना का दूसरा चरण आगे बढ़ा",
+          "प्रशासनिक स्तर पर फील्ड मॉनिटरिंग"
+        ],
+        "summary_hi": "जनगणना 2027 के तहत गोवा में दूसरे चरण के फील्ड ऑपरेशन पर काम जारी है।"
+      },
+      {
+        "id": "GA-03",
+        "headline_hi": "गोवा 2026–27 ब्यूरो अपडेट #3 (संपादन लंबित)",
+        "status": "needs_wire_verification",
+        "published_at": "2026-2027",
+        "district": "Statewide",
+        "source_credit": "Pending Verification",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "आधिकारिक प्रेस नोट या एजेंसी पुष्टि जोड़ें"
+        ],
+        "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
       }
     ]
   }
