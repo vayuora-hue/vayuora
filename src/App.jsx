@@ -98,6 +98,10 @@ export default function App() {
             path="/cities/hubballi/hubballi-2027-bagban-jamaat-ban-policing-drought-relief"
             element={<ArticlePage forcedSlug="hubballi-2027-bagban-jamaat-ban-policing-drought-relief" />}
           />
+          <Route
+            path="/cities/hyderabad/old-city-metro-construction-2027-real-estate-boost"
+            element={<ArticlePage forcedSlug="old-city-metro-construction-2027-real-estate-boost" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
