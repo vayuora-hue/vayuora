@@ -78,6 +78,10 @@ export default function App() {
             path="/states/punjab/punjab-2027-census-phase-2-agriculture-industry-roadmap"
             element={<ArticlePage forcedSlug="punjab-2027-census-phase-2-agriculture-industry-roadmap" />}
           />
+          <Route
+            path="/states/telangana/telangana-2027-hyderabad-tech-ai-urban-infra-agriculture"
+            element={<ArticlePage forcedSlug="telangana-2027-hyderabad-tech-ai-urban-infra-agriculture" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
