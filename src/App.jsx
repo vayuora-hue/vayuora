@@ -66,6 +66,10 @@ export default function App() {
             path="/states/uttar-pradesh/up-election-2027-border-security-youth-agenda-cold-wave"
             element={<ArticlePage forcedSlug="up-election-2027-border-security-youth-agenda-cold-wave" />}
           />
+          <Route
+            path="/states/uttarakhand/uttarakhand-2027-development-winter-tourism-migration-safety"
+            element={<ArticlePage forcedSlug="uttarakhand-2027-development-winter-tourism-migration-safety" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
