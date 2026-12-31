@@ -3,14 +3,13 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { ARTICLES } from '../data/articles';
 import dailyBriefs from '../data/dailyBriefs.json';
-import liveFeed from '../data/liveFeed.json';
 import { usePageMeta } from '../utils/seo';
 import DistrictWidget from '../components/DistrictWidget';
 import WebStoriesCarousel from '../components/WebStoriesCarousel';
 import NewsCard from '../components/NewsCard';
 import AdSlot from '../components/AdSlot';
 import DailyBriefsGrid from '../components/DailyBriefsGrid';
-import LiveFeedPanel, { formatISTTimestamp } from '../components/LiveFeedPanel';
+import LiveFeedPanel from '../components/LiveFeedPanel';
 import CricketScoreWidget from '../components/widgets/CricketScoreWidget';
 import BullionWidget from '../components/widgets/BullionWidget';
 import FiiDiiSection from '../components/widgets/FiiDiiSection';
@@ -51,12 +50,8 @@ export default function HomePage() {
   });
 
   const leadArticle = ARTICLES.find((a) => a.isLead) || ARTICLES[0];
-  const liveLatest = [
-    ...(liveFeed.categories?.jharkhand || []).slice(0, 2),
-    ...(liveFeed.categories?.national || []).slice(0, 3),
-  ].slice(0, 4);
   const latestNews = ARTICLES.filter((a) => a.isLatest);
-  const liveUpdatedLabel = formatISTTimestamp(liveFeed.updatedAt);
+  const liveUpdatedLabel = '1 जनवरी 2027';
   const trendingNews = ARTICLES.filter((a) => a.isTrending).sort(
     (a, b) => (a.trendingRank || 99) - (b.trendingRank || 99)
   );
@@ -88,43 +83,24 @@ export default function HomePage() {
             </span>
           </div>
           <ul className="divide-y divide-gray-100">
-            {liveLatest.length > 0
-              ? liveLatest.map((item, idx) => (
-                  <li key={`ll-${idx}`}>
-                    <a
-                      href={item.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="block px-4 py-3 hover:bg-brand-surface/70 transition-colors group"
-                    >
-                      <p className="text-[11.5px] font-semibold text-gray-500 num-tabular mb-1 flex items-center justify-between gap-2">
-                        <span className="text-brand-primary font-bold truncate notranslate" translate="no">
-                          {item.source}
-                        </span>
-                        <span className="shrink-0">{formatISTTimestamp(item.pubDate).split(',')[0]}</span>
-                      </p>
-                      <h3 className="text-[14px] font-bold text-brand-charcoal leading-snug group-hover:text-brand-primary transition-colors line-clamp-2">
-                        {item.title}
-                      </h3>
-                    </a>
-                  </li>
-                ))
-              : latestNews.map((item) => (
-                  <li key={item.id}>
-                    <Link
-                      to={`/article/${item.slug}`}
-                      className="block px-4 py-3 hover:bg-brand-surface/70 transition-colors group"
-                    >
-                      <p className="text-[12px] font-semibold text-gray-500 num-tabular mb-1">
-                        {item.latestTime} <span className="mx-1 text-gray-300">•</span>{' '}
-                        <span className="text-brand-primary/90">{item.categoryLabel}</span>
-                      </p>
-                      <h3 className="text-[14.5px] font-bold text-brand-charcoal leading-snug group-hover:text-brand-primary transition-colors">
-                        {item.title}
-                      </h3>
-                    </Link>
-                  </li>
-                ))}
+            {latestNews.map((item) => (
+              <li key={item.id}>
+                <Link
+                  to={`/article/${item.slug}`}
+                  className="block px-4 py-3 hover:bg-brand-surface/70 transition-colors group"
+                >
+                  <p className="text-[11.5px] font-semibold text-gray-500 num-tabular mb-1 flex items-center justify-between gap-2">
+                    <span className="text-brand-primary font-bold notranslate" translate="no">
+                      Vayuora Media
+                    </span>
+                    <span>{item.latestTime} IST</span>
+                  </p>
+                  <h3 className="text-[14px] font-bold text-brand-charcoal leading-snug group-hover:text-brand-primary transition-colors line-clamp-2">
+                    {item.title}
+                  </h3>
+                </Link>
+              </li>
+            ))}
           </ul>
           <div className="px-4 py-2.5 bg-brand-surface/60 border-t border-gray-100">
             <Link
