@@ -14,8 +14,9 @@ import BullionWidget from '../components/widgets/BullionWidget';
 import FiiDiiSection from '../components/widgets/FiiDiiSection';
 import WidgetErrorBoundary from '../components/widgets/WidgetErrorBoundary';
 
-function CategorySection({ title, categorySlug, articles }) {
+function CategorySection({ title, to, categorySlug, articles }) {
   if (!articles.length) return null;
+  const target = to || `/${categorySlug}`;
   return (
     <section aria-label={title}>
       <div className="flex items-center justify-between gap-2 mb-3.5">
@@ -24,7 +25,7 @@ function CategorySection({ title, categorySlug, articles }) {
           {title}
         </h2>
         <Link
-          to={`/${categorySlug}`}
+          to={target}
           className="inline-flex items-center gap-1 text-[13px] font-bold text-gray-700 hover:text-brand-primary transition-colors"
         >
           सभी खबरें पढ़ें <ArrowRight className="w-3.5 h-3.5" />
@@ -92,7 +93,7 @@ export default function HomePage() {
           </ul>
           <div className="px-4 py-2.5 bg-brand-surface/60 border-t border-gray-100">
             <Link
-              to="/local"
+              to="/national?state=झारखंड"
               className="text-[12.5px] font-bold text-brand-primary hover:underline inline-flex items-center gap-1"
             >
               और ताज़ा खबरें <ArrowRight className="w-3.5 h-3.5" />
@@ -204,9 +205,13 @@ export default function HomePage() {
       {/* Inline Mid-page CLS-Safe Ad Slot */}
       <AdSlot variant="banner" />
 
-      {/* 5. Category News Grids (झारखंड, राजनीति, खेल, मनोरंजन) */}
+      {/* 5. Category News Grids (झारखंड under National, राजनीति, खेल, मनोरंजन) */}
       <div className="space-y-8">
-        <CategorySection title="झारखंड" categorySlug="local" articles={jharkhandNews} />
+        <CategorySection
+          title="नेशनल • झारखंड विशेष"
+          to="/national?state=झारखंड"
+          articles={jharkhandNews}
+        />
         <CategorySection title="राजनीति" categorySlug="politics" articles={politicsNews} />
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <div className="lg:col-span-6 space-y-3.5">

@@ -4,7 +4,7 @@ import { Home, MapPin, PlaySquare, BarChart3 } from 'lucide-react';
 
 const ITEMS = [
   { to: '/', label: 'होम', icon: Home, end: true },
-  { to: '/local', label: 'जिले', icon: MapPin },
+  { to: '/national', label: 'राज्य', icon: MapPin },
   { to: '/#web-stories', label: 'वीडियो', icon: PlaySquare, isHash: true },
   { to: '/elections', label: 'चुनाव डेटा', icon: BarChart3 },
 ];
