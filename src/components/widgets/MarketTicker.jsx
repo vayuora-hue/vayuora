@@ -5,11 +5,12 @@ import { usePolling } from '../../hooks/usePolling';
 import { fetchMarketIndices } from '../../services/liveData';
 
 export default function MarketTicker() {
-  // Poll every 60s, pauses automatically when tab is hidden
-  const { data, loading } = usePolling(fetchMarketIndices, 60000, []);
+  // Poll every 30s against live /api/markets, pauses automatically when tab is hidden
+  const { data, loading } = usePolling(fetchMarketIndices, 30000, []);
 
   const indices = data?.indices || [];
   const isOpen = data?.isOpen ?? false;
+  const isLive = data?.isLive ?? false;
 
   return (
     <div
@@ -25,14 +26,18 @@ export default function MarketTicker() {
         >
           <span
             className={`w-2 h-2 rounded-full shrink-0 ${
-              isOpen ? 'bg-emerald-400 animate-pulse' : 'bg-gray-400'
+              isOpen && isLive
+                ? 'bg-emerald-400 animate-pulse'
+                : isLive
+                  ? 'bg-amber-400'
+                  : 'bg-gray-400'
             }`}
             aria-hidden="true"
           />
           <span className="hidden xs:inline sm:inline">
-            {isOpen ? 'Market Live' : 'Market Closed'}
+            {isOpen && isLive ? 'Market Live' : isLive ? 'Live Close • 31 दिसं' : 'Market Closed'}
           </span>
-          <span className="sm:hidden">{isOpen ? 'LIVE' : 'बाज़ार बंद'}</span>
+          <span className="sm:hidden">{isOpen && isLive ? 'LIVE' : 'अंतिम भाव'}</span>
         </Link>
 
         {/* Scrollable on 390px mobile, smooth ticker loop on desktop */}

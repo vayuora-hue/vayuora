@@ -6,27 +6,45 @@
 export const BREAKING_TICKER = [
   {
     id: 'brk-1',
-    time: '10:15 IST',
-    text: 'झारखंड व यूपी विधानसभा शीतकालीन सत्र: ₹25,400 करोड़ के बुनियादी ढांचा पैकेज को मंजूरी, रांची-जमशेदपुर-लखनऊ कॉरिडोर पर बड़ा फैसला',
-    slug: 'digital-road-irrigation-audit-bill-403-constituencies',
+    time: '04:30 IST',
+    text: '100 प्रमुख समाचार (1 जनवरी 2027): संसद सत्र, RBI के नए नियम, ₹8,000 करोड़ क्रिप्टो सिंडिकेट व झारखंड एनएच प्रोजेक्ट्स',
+    to: '/roundup/2027/100-top-news-stories-ranchi-jharkhand-india-world-jan-1-2027',
   },
   {
     id: 'brk-2',
-    time: '09:50 IST',
-    text: 'रांची स्मार्ट सिटी रिंग रोड फेज-3 के लिए टेंडर जारी, 18 माह में पूरा होगा निर्माण कार्य',
-    slug: 'ranchi-smart-city-ring-road-phase-3-tender',
+    time: '04:20 IST',
+    text: 'शेयर बाज़ार अपडेट: NIFTY 50 पहुंचा 25,309.90 (+0.92%) व SENSEX 82,115.24 (+0.70%) पर; सोना ₹1,26,900/10g',
+    to: '/markets',
   },
   {
     id: 'brk-3',
-    time: '09:20 IST',
-    text: 'रेलवे ने पूर्वी भारत के लिए 12 नई वंदे भारत स्लीपर ट्रेनों की समय-सारिणी जारी की, रांची-दिल्ली रूट शामिल',
-    slug: 'vande-bharat-sleeper-trains-eastern-india-schedule',
+    time: '04:10 IST',
+    text: 'झारखंड 2027: रांची बिट्टू मिश्रा हत्याकांड में बुलडोजर कार्रवाई और जनगणना 2027 के दूसरे चरण (25 जनवरी–28 फरवरी) की तैयारी',
+    to: '/states/jharkhand/ranchi-law-order-and-census-2027-phase-2',
   },
   {
     id: 'brk-4',
-    time: '08:55 IST',
-    text: 'रणजी ट्रॉफी: झारखंड ने पहले दिन 312/4 का मजबूत स्कोर खड़ा किया, रांची स्टेडियम में दर्शकों का उत्साह',
-    slug: 'ranji-trophy-jharkhand-312-4-day-one',
+    time: '04:00 IST',
+    text: 'बिहार 2027: 1 जनवरी से 55 IAS अधिकारियों को प्रमोशन, दो नए विश्वविद्यालय व 35% महिला आरक्षण भर्ती नियम में बड़ा बदलाव',
+    to: '/states/bihar/55-ias-promotion-new-universities-recruitment-policy-2027',
+  },
+  {
+    id: 'brk-5',
+    time: '03:50 IST',
+    text: "टेक व कॉर्पोरेट 2027: Deloitte का $450B SaaS M&A अनुमान, Moody's का GIFT City ऑफिस व Infosys का 6 घंटे ऑफिस नियम",
+    to: '/business-tech/new-jersey-deloitte-moodys-infosys-2027-report',
+  },
+  {
+    id: 'brk-6',
+    time: '03:40 IST',
+    text: 'देहरादून / ऋषिकेश: 132 एकड़ का राष्ट्रपति उद्यान आम जनता के लिए खुला; ₹10 करोड़ मरम्मत के बाद रामझूला फिर खुलने को तैयार',
+    to: '/cities/dehradun/rashtrapati-udyan-opens-new-year-traffic-plan-2027',
+  },
+  {
+    id: 'brk-7',
+    time: '03:30 IST',
+    text: 'खेल अपडेट: थ्रोबॉल में भारत का डबल गोल्ड; 15 वर्षीय वैभव सूर्यवंशी ICC T20 रैंकिंग के टॉप-14 में पहुंचे',
+    to: '/sports',
   },
 ];
 

@@ -33,8 +33,8 @@ export default function CricketScoreWidget({ wide = false }) {
               LIVE
             </span>
           ) : (
-            <span className="inline-block bg-gray-600 text-white text-[10.5px] font-bold px-2 py-0.5 rounded shrink-0">
-              परिणाम
+            <span className="inline-block bg-brand-primary text-white text-[10.5px] font-bold px-2 py-0.5 rounded shrink-0">
+              {match?.badgeLabel || 'बुलेटिन'}
             </span>
           )}
           <span className="text-[12px] font-semibold text-gray-200 truncate">
@@ -137,6 +137,9 @@ export default function CricketScoreWidget({ wide = false }) {
         <p className="text-[11.5px] font-medium text-amber-300 truncate flex-1 min-w-0">
           {!wide && match?.crr ? `CRR: ${match.crr} • ` : ''}
           {match?.status}
+          {!data?.isLiveFeed && (
+            <span className="ml-2 text-[10px] text-gray-400 font-normal">• Vayuora Sports</span>
+          )}
         </p>
 
         {matches.length > 1 && (

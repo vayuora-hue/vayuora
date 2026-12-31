@@ -122,30 +122,47 @@ export async function fetchWeatherForCity(cityOrCoords) {
 }
 
 /**
- * Market Indices Service
- * Swap inner body with real NSE/BSE / AlphaVantage / TwelveData API endpoint.
+ * Market Indices Service — hits /api/markets (Yahoo Finance NSE/BSE live quotes, zero paid API key).
+ * Falls back gracefully to verified 31 Dec 2026 closing snapshot when offline / local dev.
  */
 export async function fetchMarketIndices() {
   const isOpen = isIndianMarketOpenIST();
-  const data = MARKET_INDICES_FALLBACK.map((idx) => {
-    // Apply subtle realistic tick jitter only while market hours are open
-    if (!isOpen) return idx;
-    const delta = (Math.random() - 0.5) * (idx.value * 0.0008);
-    const nextVal = Number((idx.value + delta).toFixed(2));
-    const nextChange = Number((idx.change + delta).toFixed(2));
-    const nextPct = Number(((nextChange / (nextVal - nextChange)) * 100).toFixed(2));
-    return { ...idx, value: nextVal, change: nextChange, pct: nextPct };
-  });
-
-  return {
-    isOpen,
-    indices: data,
-    updatedAt: new Date().toLocaleTimeString('en-IN', {
+  const fallbackTime =
+    new Date().toLocaleTimeString('en-IN', {
       hour: '2-digit',
       minute: '2-digit',
       hour12: false,
       timeZone: 'Asia/Kolkata',
-    }) + ' IST',
+    }) + ' IST';
+
+  try {
+    const controller = new AbortController();
+    const tid = setTimeout(() => controller.abort(), 6000);
+    const res = await fetch('/api/markets', { signal: controller.signal });
+    clearTimeout(tid);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const json = await res.json();
+    if (Array.isArray(json.indices) && json.indices.length > 0) {
+      return {
+        isOpen: Boolean(json.isOpen ?? isOpen),
+        isLive: Boolean(json.isLive),
+        source: json.source || 'Live Feed',
+        indices: json.indices,
+        extras: json.extras || {},
+        updatedAt: json.updatedAt || fallbackTime,
+      };
+    }
+  } catch {
+    // Graceful fallback when running locally without Vercel serverless functions
+  }
+
+  return {
+    isOpen,
+    isLive: false,
+    source: 'अंतिम बंद भाव (31 दिसं 2026)',
+    indices: MARKET_INDICES_FALLBACK,
+    extras: {},
+    updatedAt: fallbackTime,
   };
 }
 
@@ -168,18 +185,42 @@ export async function fetchBullionRates(cityId = 'ranchi') {
 }
 
 /**
- * Live Cricket Scores Service
- * Swap inner body with CricAPI / RapidAPI Live Cricket feed.
+ * Live Sports & Cricket Scores Service — hits /api/sports (CricAPI when CRICKET_API_KEY is set).
+ * Falls back cleanly to Vayuora Media's verified 1 Jan 2027 Sports Bulletin (never fabricates scores).
  */
 export async function fetchLiveCricketScores() {
-  return {
-    matches: CRICKET_MATCHES_FALLBACK,
-    updatedAt: new Date().toLocaleTimeString('en-IN', {
+  const fallbackTime =
+    new Date().toLocaleTimeString('en-IN', {
       hour: '2-digit',
       minute: '2-digit',
       hour12: false,
       timeZone: 'Asia/Kolkata',
-    }) + ' IST',
+    }) + ' IST';
+
+  try {
+    const controller = new AbortController();
+    const tid = setTimeout(() => controller.abort(), 6000);
+    const res = await fetch('/api/sports', { signal: controller.signal });
+    clearTimeout(tid);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const json = await res.json();
+    if (Array.isArray(json.matches) && json.matches.length > 0) {
+      return {
+        isLiveFeed: Boolean(json.isLiveFeed),
+        source: json.source || 'Vayuora Sports Desk',
+        matches: json.matches,
+        updatedAt: json.updatedAt || fallbackTime,
+      };
+    }
+  } catch {
+    // Graceful fallback when offline / local Vite dev server
+  }
+
+  return {
+    isLiveFeed: false,
+    source: 'Vayuora Sports Bulletin (1 जनवरी 2027)',
+    matches: CRICKET_MATCHES_FALLBACK,
+    updatedAt: fallbackTime,
   };
 }
 

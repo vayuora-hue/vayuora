@@ -27,7 +27,7 @@ export default function Ticker() {
       id: b.id,
       text: b.text,
       time: b.time,
-      to: `/article/${b.slug}`,
+      to: b.to || `/article/${b.slug}`,
     })),
     ...batchBreaking,
   ];
