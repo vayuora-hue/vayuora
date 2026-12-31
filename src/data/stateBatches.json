@@ -1,11 +1,13 @@
 {
   "group": "A",
-  "step": 1,
+  "step": 2,
   "scope": "2026-2027",
   "updated_at": "2027-01-01",
   "state_labels": {
     "andhra-pradesh": "आंध्र प्रदेश",
-    "arunachal-pradesh": "अरुणाचल प्रदेश"
+    "arunachal-pradesh": "अरुणाचल प्रदेश",
+    "assam": "असम",
+    "bihar": "बिहार"
   },
   "states": {
     "andhra-pradesh": [
@@ -79,6 +81,121 @@
           "ऊर्जा आपूर्ति को मजबूती"
         ],
         "summary_hi": "मुख्यमंत्री पेमा खांडू ने ताली क्षेत्र में आधारभूत ढांचे की परियोजनाएं शुरू कीं।"
+      }
+    ],
+    "assam": [
+      {
+        "id": "AS-01",
+        "headline_hi": "कोकराझार 1 जनवरी 2027 से असम का दूसरा 'हॉर्न-फ्री' शहर बनने की तैयारी में",
+        "status": "verified_brief",
+        "published_at": "2027-01-01",
+        "district": "Kokrajhar",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "ध्वनि प्रदूषण नियंत्रण पर प्रशासनिक फोकस",
+          "शहरी यातायात नियमों का पालन"
+        ],
+        "summary_hi": "नए साल की शुरुआत के साथ कोकराझार को हॉर्न-फ्री जोन के रूप में आगे बढ़ाया जा रहा है।"
+      },
+      {
+        "id": "AS-02",
+        "headline_hi": "गुणोत्सव 2027 के दो चरण 35 जिलों में 6 जनवरी से शुरू होंगे",
+        "status": "verified_brief",
+        "published_at": "2027-01-01",
+        "district": "Statewide",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "स्कूली शिक्षा के मूल्यांकन का अभियान",
+          "35 जिलों में चरणबद्ध तैयारी"
+        ],
+        "summary_hi": "असम के सरकारी स्कूलों की गुणवत्ता जांच के लिए गुणोत्सव 2027 का शेड्यूल तय हुआ।"
+      },
+      {
+        "id": "AS-03",
+        "headline_hi": "असम कैबिनेट ने गोलपाड़ा मेडिकल कॉलेज, SiC वेफर फैसिलिटी व कृषक योजना को मंजूरी दी",
+        "status": "verified_brief",
+        "published_at": "2026-12",
+        "district": "Goalpara",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "₹1,618 करोड़ की सिलिकॉन कार्बाइड वेफर परियोजना",
+          "मुख्यमंत्री उत्कर्ष कृषक योजना को हरी झंडी"
+        ],
+        "summary_hi": "स्वास्थ्य, सेमीकंडक्टर और कृषि क्षेत्र में बड़े फैसलों को कैबिनेट ने स्वीकृति दी।"
+      },
+      {
+        "id": "AS-04",
+        "headline_hi": "असम 2026–27 ब्यूरो अपडेट #4 (संपादन लंबित)",
+        "status": "needs_wire_verification",
+        "published_at": "2026-2027",
+        "district": "Statewide",
+        "source_credit": "Pending Verification",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "आधिकारिक प्रेस नोट या एजेंसी पुष्टि जोड़ें"
+        ],
+        "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
+      }
+    ],
+    "bihar": [
+      {
+        "id": "BR-01",
+        "headline_hi": "बिहार सरकार ने 1 जनवरी 2027 से 55 IAS अधिकारियों के प्रमोशन को मंजूरी दी",
+        "status": "verified_brief",
+        "published_at": "2027-01-01",
+        "district": "Patna",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "पांच बैच के अधिकारियों का ग्रेड अपग्रेडेशन",
+          "प्रशासनिक ढांचे में नए दायित्व"
+        ],
+        "summary_hi": "नववर्ष से प्रभावी आदेश में बिहार कैडर के 55 IAS अधिकारियों को पदोन्नति मिली।"
+      },
+      {
+        "id": "BR-02",
+        "headline_hi": "बिहार कैबिनेट ने दो नए विश्वविद्यालयों को मंजूरी, लिच्छवी विवि को ₹15 करोड़",
+        "status": "verified_brief",
+        "published_at": "2027-01-01",
+        "district": "Statewide",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "उच्च शिक्षा विस्तार पर जोर",
+          "बजटीय आवंटन की प्रक्रिया शुरू"
+        ],
+        "summary_hi": "राज्य मंत्रिमंडल ने नए विश्वविद्यालयों की स्थापना और वित्तीय सहायता को स्वीकृति दी।"
+      },
+      {
+        "id": "BR-03",
+        "headline_hi": "35% महिला आरक्षण के खाली पदों पर पुरुष उम्मीदवारों को आवेदन की अनुमति",
+        "status": "verified_brief",
+        "published_at": "2027-01-01",
+        "district": "Statewide",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "भर्ती प्रक्रिया में बैकलॉग कम करने का कदम",
+          "विभागीय नियमों के तहत पात्रता"
+        ],
+        "summary_hi": "महिला आरक्षण कोटे के रिक्त पदों को भरने के लिए संशोधित नीति लागू की गई।"
+      },
+      {
+        "id": "BR-04",
+        "headline_hi": "एससी-एसटी एक्ट मामले में RJD नेता प्रिया राज की गिरफ्तारी पर सियासी बयानबाजी",
+        "status": "verified_brief",
+        "published_at": "2026-12",
+        "district": "Patna",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "विपक्ष और सत्ता पक्ष के बीच आरोप-प्रत्यारोप",
+          "कानूनी प्रक्रिया पर निगाहें"
+        ],
+        "summary_hi": "गिरफ्तारी के बाद बिहार की राजनीति में बयानबाजी तेज हो गई।"
       }
     ]
   }
