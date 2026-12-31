@@ -52,8 +52,12 @@ export default function App() {
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
 
-          {/* Article Detail */}
+          {/* Article Detail (+ SEO URL for flagship Jharkhand 2027 cover story) */}
           <Route path="/article/:slug" element={<ArticlePage />} />
+          <Route
+            path="/states/jharkhand/ranchi-law-order-and-census-2027-phase-2"
+            element={<ArticlePage forcedSlug="ranchi-law-order-and-census-2027-phase-2" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />

@@ -16,8 +16,9 @@ import { usePageMeta } from '../utils/seo';
 import AdSlot from '../components/AdSlot';
 import NewsCard from '../components/NewsCard';
 
-export default function ArticlePage() {
-  const { slug } = useParams();
+export default function ArticlePage({ forcedSlug }) {
+  const { slug: routeSlug } = useParams();
+  const slug = forcedSlug || routeSlug;
   const [copied, setCopied] = useState(false);
 
   const article = ARTICLES.find((a) => a.slug === slug) || ARTICLES[0];
@@ -25,7 +26,7 @@ export default function ArticlePage() {
   const trending = ARTICLES.filter((a) => a.isTrending);
 
   usePageMeta({
-    title: article.title,
+    title: article.metaTitle || article.title,
     description: article.summary,
     canonicalPath: `/article/${article.slug}`,
   });
@@ -191,15 +192,57 @@ export default function ArticlePage() {
             </div>
           )}
 
-          {/* Article Body with Inline CLS-safe AdSense Slot */}
-          <div className="mt-6 space-y-4 text-[16.5px] sm:text-[17.5px] leading-[1.85] text-gray-800">
-            {article.body.map((paragraph, idx) => (
-              <React.Fragment key={idx}>
-                <p>{paragraph}</p>
-                {idx === 1 && <AdSlot variant="inArticle" className="my-5" />}
-              </React.Fragment>
-            ))}
-          </div>
+          {/* Article Body: Structured Sections (when present) OR Standard Paragraphs */}
+          {Array.isArray(article.sections) && article.sections.length > 0 ? (
+            <div className="mt-6 space-y-6 text-[16.5px] sm:text-[17.5px] leading-[1.85] text-gray-800">
+              {article.sections.map((sec, idx) => (
+                <section key={sec.heading} className="space-y-3.5">
+                  <h2 className="bg-brand-primary text-white text-[17px] sm:text-[19px] font-extrabold px-4 py-2.5 rounded-lg">
+                    {sec.heading}
+                  </h2>
+                  {sec.paragraphs.map((para, pIdx) => (
+                    <p key={pIdx}>{para}</p>
+                  ))}
+                  {sec.table && (
+                    <div className="border border-gray-200 rounded-xl overflow-hidden my-3">
+                      <div className="overflow-x-auto">
+                        <table className="w-full text-sm text-left">
+                          <thead className="bg-brand-primary-light text-brand-primary text-xs sm:text-[13px] font-extrabold border-b border-brand-primary/20">
+                            <tr>
+                              {sec.table.headers.map((h) => (
+                                <th key={h} className="px-4 py-2.5">{h}</th>
+                              ))}
+                            </tr>
+                          </thead>
+                          <tbody className="divide-y divide-gray-200 bg-white">
+                            {sec.table.rows.map((row, rIdx) => (
+                              <tr key={rIdx} className="hover:bg-brand-surface/50">
+                                {row.map((cell, cIdx) => (
+                                  <td key={cIdx} className={`px-4 py-2.5 ${cIdx === 0 ? 'font-bold text-brand-charcoal' : 'text-gray-700'}`}>
+                                    {cell}
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  )}
+                  {idx === 1 && <AdSlot variant="inArticle" className="my-4" />}
+                </section>
+              ))}
+            </div>
+          ) : (
+            <div className="mt-6 space-y-4 text-[16.5px] sm:text-[17.5px] leading-[1.85] text-gray-800">
+              {article.body.map((paragraph, idx) => (
+                <React.Fragment key={idx}>
+                  <p>{paragraph}</p>
+                  {idx === 1 && <AdSlot variant="inArticle" className="my-5" />}
+                </React.Fragment>
+              ))}
+            </div>
+          )}
 
           {/* Quick Jump to UP Election Data Hub */}
           <div className="mt-7 p-4 rounded-xl bg-brand-surface border border-gray-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
