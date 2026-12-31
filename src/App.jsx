@@ -90,6 +90,10 @@ export default function App() {
             path="/cities/dehradun/rashtrapati-udyan-opens-new-year-traffic-plan-2027"
             element={<ArticlePage forcedSlug="rashtrapati-udyan-opens-new-year-traffic-plan-2027" />}
           />
+          <Route
+            path="/cities/rishikesh/ram-jhula-reopening-new-year-traffic-plan-zero-zone-2027"
+            element={<ArticlePage forcedSlug="ram-jhula-reopening-new-year-traffic-plan-zero-zone-2027" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
