@@ -114,6 +114,10 @@ export default function App() {
             path="/international/nepal/nepal-2027-india-border-security-tourism-energy-relations"
             element={<ArticlePage forcedSlug="nepal-2027-india-border-security-tourism-energy-relations" />}
           />
+          <Route
+            path="/international/nepal/hetauda-padampokhari-2027-development-connectivity-report"
+            element={<ArticlePage forcedSlug="hetauda-padampokhari-2027-development-connectivity-report" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
