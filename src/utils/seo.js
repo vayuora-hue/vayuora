@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 /**
  * Lightweight per-route SEO & meta updater (no extra dependency needed)
  */
-export function usePageMeta({ title, description, canonicalPath = '' }) {
+export function usePageMeta({ title, description, keywords, canonicalPath = '' }) {
   useEffect(() => {
     const fullTitle = title
       ? `${title} | Vayuora Media`
@@ -15,6 +15,16 @@ export function usePageMeta({ title, description, canonicalPath = '' }) {
       metaDesc.setAttribute('content', description);
     }
 
+    if (keywords) {
+      let metaKeywords = document.querySelector('meta[name="keywords"]');
+      if (!metaKeywords) {
+        metaKeywords = document.createElement('meta');
+        metaKeywords.setAttribute('name', 'keywords');
+        document.head.appendChild(metaKeywords);
+      }
+      metaKeywords.setAttribute('content', keywords);
+    }
+
     const ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) ogTitle.setAttribute('content', fullTitle);
 
@@ -23,7 +33,7 @@ export function usePageMeta({ title, description, canonicalPath = '' }) {
 
     const ogUrl = document.querySelector('meta[property="og:url"]');
     if (ogUrl) ogUrl.setAttribute('content', `https://www.vayuora.com${canonicalPath}`);
-  }, [title, description, canonicalPath]);
+  }, [title, description, keywords, canonicalPath]);
 }
 
 /**

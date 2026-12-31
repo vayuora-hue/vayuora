@@ -52,11 +52,15 @@ export default function App() {
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
 
-          {/* Article Detail (+ SEO URL for flagship Jharkhand 2027 cover story) */}
+          {/* Article Detail (+ SEO URLs for flagship state cover stories) */}
           <Route path="/article/:slug" element={<ArticlePage />} />
           <Route
             path="/states/jharkhand/ranchi-law-order-and-census-2027-phase-2"
             element={<ArticlePage forcedSlug="ranchi-law-order-and-census-2027-phase-2" />}
+          />
+          <Route
+            path="/states/bihar/55-ias-promotion-new-universities-recruitment-policy-2027"
+            element={<ArticlePage forcedSlug="55-ias-promotion-new-universities-recruitment-policy-2027" />}
           />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}

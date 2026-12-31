@@ -27,8 +27,9 @@ export default function ArticlePage({ forcedSlug }) {
 
   usePageMeta({
     title: article.metaTitle || article.title,
-    description: article.summary,
-    canonicalPath: `/article/${article.slug}`,
+    description: article.metaDescription || article.summary,
+    keywords: article.keywords,
+    canonicalPath: article.canonicalPath || `/article/${article.slug}`,
   });
 
   const shareUrl =
