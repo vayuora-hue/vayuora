@@ -218,5 +218,104 @@
     "query": "Ram Jhula",
     "watermarkVariant": "badge",
     "cornerLuminance": 112
+  },
+  "news_highway": {
+    "path": "/images/editorial/news_highway.jpg",
+    "title": "File:Yamuna Expressway India 2012.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Ian Brown",
+    "source": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_India_2012.jpg",
+    "bytes": 108966,
+    "query": "Yamuna Expressway",
+    "watermarkVariant": "dark",
+    "cornerLuminance": 84
+  },
+  "news_industry": {
+    "path": "/images/editorial/news_industry.jpg",
+    "title": "File:Tata steel view from adityapur toll bridge - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Prashant Madhup (Psy…",
+    "source": "https://commons.wikimedia.org/wiki/File:Tata_steel_view_from_adityapur_toll_bridge_-_panoramio.jpg",
+    "bytes": 223656,
+    "query": "Tata Steel Jamshedpur",
+    "watermarkVariant": "dark",
+    "cornerLuminance": 79
+  },
+  "news_sports": {
+    "path": "/images/editorial/news_sports.jpg",
+    "title": "File:JSCAInternational Stadium1.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Akash Guruji",
+    "source": "https://commons.wikimedia.org/wiki/File:JSCAInternational_Stadium1.jpg",
+    "bytes": 68915,
+    "query": "JSCA cricket stadium Ranchi",
+    "watermarkVariant": "badge",
+    "cornerLuminance": 119
+  },
+  "story_budget": {
+    "path": "/images/editorial/story_budget.jpg",
+    "title": "File:Sansad Bhavan.JPG",
+    "license": "CC BY-SA 2.1 es",
+    "artist": "Wikimedia Contributor",
+    "source": "https://commons.wikimedia.org/wiki/File:Sansad_Bhavan.JPG",
+    "bytes": 271706,
+    "query": "Sansad Bhavan New Delhi",
+    "watermarkVariant": "badge",
+    "cornerLuminance": 129
+  },
+  "story_riverfront": {
+    "path": "/images/editorial/story_riverfront.jpg",
+    "title": "File:India - Varanasi - 005 - sunset rowboat tour (2146259565).jpg",
+    "license": "CC BY 2.0",
+    "artist": "McKay Savage from London, UK",
+    "source": "https://commons.wikimedia.org/wiki/File:India_-_Varanasi_-_005_-_sunset_rowboat_tour_(2146259565).jpg",
+    "bytes": 272923,
+    "query": "Varanasi ghat Ganga sunrise",
+    "watermarkVariant": "badge",
+    "cornerLuminance": 103
+  },
+  "news_education": {
+    "path": "/images/editorial/news_education.jpg",
+    "title": "File:A building at IIT Kanpur.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Johannes Bader",
+    "source": "https://commons.wikimedia.org/wiki/File:A_building_at_IIT_Kanpur.jpg",
+    "bytes": 454047,
+    "query": "IIT Kanpur building",
+    "watermarkVariant": "dark",
+    "cornerLuminance": 76
+  },
+  "news_entertainment": {
+    "path": "/images/editorial/news_entertainment.jpg",
+    "title": "File:Mandrem Beach, Goa, India, Filming the Bollywood movie on the beach.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Vyacheslav Argenberg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandrem_Beach,_Goa,_India,_Filming_the_Bollywood_movie_on_the_beach.jpg",
+    "bytes": 148050,
+    "query": "Bollywood cinema",
+    "watermarkVariant": "dark",
+    "cornerLuminance": 77
+  },
+  "story_metro": {
+    "path": "/images/editorial/story_metro.jpg",
+    "title": "File:DelhiMetroYellowLine2.JPG",
+    "license": "Public domain",
+    "artist": "WillaMissionary",
+    "source": "https://commons.wikimedia.org/wiki/File:DelhiMetroYellowLine2.JPG",
+    "bytes": 178193,
+    "query": "Delhi Metro",
+    "watermarkVariant": "light",
+    "cornerLuminance": 165
+  },
+  "story_solar": {
+    "path": "/images/editorial/story_solar.jpg",
+    "title": "File:AMP Energy Bhadla Solar Power Plant.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Sarvajanik Puralekh",
+    "source": "https://commons.wikimedia.org/wiki/File:AMP_Energy_Bhadla_Solar_Power_Plant.jpg",
+    "bytes": 346788,
+    "query": "Bhadla Solar",
+    "watermarkVariant": "badge",
+    "cornerLuminance": 151
   }
 }

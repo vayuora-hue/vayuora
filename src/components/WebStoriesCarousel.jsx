@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Play, X, ArrowRight } from 'lucide-react';
 import { WEB_STORIES } from '../data/articles';
+import PhotoWatermark from './PhotoWatermark';
 
 export default function WebStoriesCarousel() {
   const [activeStory, setActiveStory] = useState(null);
@@ -37,6 +38,14 @@ export default function WebStoriesCarousel() {
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-transparent" />
+
+            {/* Vayuora™ Brand Logo (Top Left) */}
+            <img
+              src="/logos/vayuora-watermark-dark.svg"
+              alt="Vayuora™ Media"
+              aria-hidden="true"
+              className="pointer-events-none select-none absolute top-2.5 left-2.5 h-5 w-auto opacity-95 notranslate"
+            />
 
             {/* Subtle Top Play Button */}
             <div className="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/50 backdrop-blur-sm border border-white/30 flex items-center justify-center text-white group-hover:bg-brand-breaking transition-colors">
