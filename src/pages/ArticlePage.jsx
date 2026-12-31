@@ -169,9 +169,27 @@ export default function ArticlePage({ forcedSlug }) {
                 className="w-full h-full object-cover"
               />
             </div>
-            {article.imageCaption && (
-              <figcaption className="text-xs text-gray-500 mt-2 italic">
-                {article.imageCaption}
+            {(article.imageCaption || article.imageCredit) && (
+              <figcaption className="text-xs text-gray-500 mt-2 italic flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                {article.imageCaption && <span>{article.imageCaption}</span>}
+                {article.imageCredit && (
+                  <span className="not-italic text-[11px] text-gray-400">
+                    फ़ोटो:{' '}
+                    {article.imageSource ? (
+                      <a
+                        href={article.imageSource}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline hover:text-brand-primary"
+                      >
+                        {article.imageCredit}
+                      </a>
+                    ) : (
+                      article.imageCredit
+                    )}
+                    {article.imageLicense ? ` (${article.imageLicense}, Wikimedia Commons)` : ' (Wikimedia Commons)'}
+                  </span>
+                )}
               </figcaption>
             )}
           </figure>
