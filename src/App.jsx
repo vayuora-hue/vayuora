@@ -8,6 +8,7 @@ import ElectionsHubPage from './pages/ElectionsHubPage';
 import MlaProfilePage from './pages/MlaProfilePage';
 import MarketsPage from './pages/MarketsPage';
 import StatesPage from './pages/StatesPage';
+import RashifalPage from './pages/RashifalPage';
 import LegalPage from './pages/LegalPage';
 import ProtectedRoute from './components/admin/ProtectedRoute';
 import AdminLoginPage from './pages/AdminLoginPage';
@@ -59,6 +60,10 @@ export default function App() {
 
           {/* Dedicated States & UTs Daily Briefs Hub (1 Jan 2027) */}
           <Route path="/states" element={<StatesPage />} />
+
+          {/* Dedicated Astrology / 2027 Yearly Horoscope Section */}
+          <Route path="/rashifal" element={<RashifalPage />} />
+          <Route path="/rashifal/2027" element={<RashifalPage />} />
 
           {/* Mandatory Google News & AdSense Legal Pages */}
           <Route path="/about" element={<LegalPage type="about" />} />

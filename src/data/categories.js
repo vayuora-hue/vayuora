@@ -85,6 +85,15 @@ export const NAV_CATEGORIES = [
     isSpecial: true,
     description: 'उत्तर प्रदेश 403 विधानसभा सीटों का सत्यापित चुनावी डेटा, विधायक प्रोफ़ाइल व वोट शेयर विश्लेषण।',
   },
+  {
+    id: 'rashifal',
+    slug: 'rashifal',
+    path: '/rashifal/2027',
+    label: 'राशिफल 2027',
+    shortLabel: 'राशिफल 2027',
+    isSpecial: true,
+    description: 'मेष से मीन तक 2027 वार्षिक वैदिक राशिफल, टैरो कार्ड मार्गदर्शन, ग्रह गोचर व 5 ग्रहण।',
+  },
 ];
 
 export const CATEGORY_MAP = NAV_CATEGORIES.reduce((acc, cat) => {

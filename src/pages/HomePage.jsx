@@ -276,6 +276,30 @@ export default function HomePage() {
         />
       </section>
 
+      {/* 6b. Rashifal 2027 Promo Strip */}
+      <section
+        aria-label="वार्षिक राशिफल 2027"
+        className="bg-gradient-to-r from-brand-charcoal via-[#142921] to-brand-primary text-white rounded-2xl p-5 sm:p-6 shadow-card flex flex-col md:flex-row md:items-center justify-between gap-4"
+      >
+        <div className="space-y-1">
+          <span className="inline-block text-[11px] font-extrabold bg-white/15 border border-white/25 text-amber-200 px-2.5 py-0.5 rounded-full">
+            अंक ज्योतिष वर्ष 11 / 2 • 5 ग्रहण • ग्रह गोचर
+          </span>
+          <h2 className="text-xl sm:text-2xl font-extrabold">
+            वार्षिक राशिफल 2027: मेष से मीन — वैदिक व टैरो मार्गदर्शन
+          </h2>
+          <p className="text-xs sm:text-sm text-emerald-100">
+            शनि, बृहस्पति व राहु–केतु गोचर, 2 अगस्त 2027 आंशिक सूर्य ग्रहण और सभी 12 राशियों की वर्षफल सलाह पढ़ें।
+          </p>
+        </div>
+        <Link
+          to="/rashifal/2027"
+          className="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl bg-white text-brand-primary hover:bg-amber-100 font-extrabold text-sm whitespace-nowrap shrink-0 transition-colors"
+        >
+          राशिफल 2027 देखें <ArrowRight className="w-4 h-4" />
+        </Link>
+      </section>
+
       {/* 7. Dedicated FII / DII Flows & Market Analysis Section (Above Footer) */}
       <WidgetErrorBoundary>
         <FiiDiiSection />
