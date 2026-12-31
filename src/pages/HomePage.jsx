@@ -219,7 +219,7 @@ export default function HomePage() {
       {/* 2c. Quick Utility Shortcuts: Indian Railways IRCTC + Jharkhand 81 MLAs */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
         <Link
-          to="/railways"
+          to="/railway"
           className="group bg-brand-charcoal hover:bg-[#1a2436] text-white rounded-xl p-4 flex items-center justify-between gap-3 border-l-4 border-brand-primary shadow-card transition-colors"
         >
           <div>

@@ -10,6 +10,7 @@ import MarketsPage from './pages/MarketsPage';
 import StatesPage from './pages/StatesPage';
 import RashifalPage from './pages/RashifalPage';
 import PanchangPage from './pages/PanchangPage';
+import RailwayPage from './pages/RailwayPage';
 import RailwaysPage from './pages/RailwaysPage';
 import LegalPage from './pages/LegalPage';
 import ProtectedRoute from './components/admin/ProtectedRoute';
@@ -68,7 +69,8 @@ export default function App() {
           <Route path="/rashifal/2027" element={<RashifalPage />} />
           <Route path="/panchang" element={<PanchangPage />} />
 
-          {/* Dedicated Indian Railways Live Status & IRCTC Booking Module */}
+          {/* Dedicated Indian Railways Live Seat Search (30s auto-refresh) */}
+          <Route path="/railway" element={<RailwayPage />} />
           <Route path="/railways" element={<RailwaysPage />} />
 
           {/* Mandatory Google News & AdSense Legal Pages */}

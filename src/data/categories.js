@@ -86,6 +86,15 @@ export const NAV_CATEGORIES = [
     isSpecial: true,
     description: 'मेष से मीन तक 2027 वार्षिक वैदिक राशिफल, टैरो कार्ड मार्गदर्शन, ग्रह गोचर व 5 ग्रहण।',
   },
+  {
+    id: 'railway',
+    slug: 'railway',
+    path: '/railway',
+    label: 'रेलवे / सीट',
+    shortLabel: 'रेलवे / सीट',
+    isSpecial: true,
+    description: 'भारतीय रेलवे लाइव ट्रेन खोज, क्लास-वाइज सीट उपलब्धता (30s लाइव रिफ्रेश) व IRCTC बुकिंग लिंक।',
+  },
 ];
 
 export const CATEGORY_MAP = NAV_CATEGORIES.reduce((acc, cat) => {
