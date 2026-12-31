@@ -12,6 +12,7 @@ import {
   AlertCircle,
 } from 'lucide-react';
 import { CONSTITUENCIES, PARTY_META } from '../data/constituencies';
+import { ORG_META } from '../data/orgMeta';
 import { ARTICLES } from '../data/articles';
 import { usePageMeta } from '../utils/seo';
 import AdSlot from '../components/AdSlot';
@@ -491,8 +492,8 @@ export default function MlaProfilePage() {
                 <p className="leading-relaxed text-amber-900">{ac.factCheckNote}</p>
                 <p className="text-xs text-amber-800/90 pt-1">
                   संशोधन या आपत्ति हेतु:{' '}
-                  <a href="mailto:vayuoragst@gmail.com" className="underline font-bold">
-                    vayuoragst@gmail.com
+                  <a href={`mailto:${ORG_META.emails[0]}`} className="underline font-bold">
+                    {ORG_META.emails[0]}
                   </a>
                 </p>
               </div>

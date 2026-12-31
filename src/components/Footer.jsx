@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, ShieldCheck } from 'lucide-react';
+import { Mail, Phone, MapPin, ShieldCheck, Building2 } from 'lucide-react';
 import { NAV_CATEGORIES } from '../data/categories';
+import { ORG_META } from '../data/orgMeta';
 
 export default function Footer() {
   return (
@@ -18,11 +19,11 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm text-gray-400 leading-relaxed max-w-md">
-              Vayuora Media (www.vayuora.com) रांची, झारखंड से संचालित एक स्वतंत्र हिंदी डिजिटल न्यूज़ पोर्टल है। हमारा उद्देश्य झारखंड, उत्तर प्रदेश व देश-दुनिया की खबरें बिना किसी पक्षपात, तेज़ी और तथ्यपरक डेटा विश्लेषण के साथ पाठकों तक पहुंचाना है।
+              {ORG_META.brand} ({ORG_META.domain}) रांची, झारखंड से संचालित एक स्वतंत्र हिंदी डिजिटल न्यूज़ पोर्टल है। स्वामित्व एवं प्रकाशन: <strong className="text-gray-200">{ORG_META.entity}</strong>। संपादक: <strong className="text-gray-200">{ORG_META.proprietorEditorHi}</strong>।
             </p>
             <div className="inline-flex items-center gap-2 text-xs text-emerald-300 bg-emerald-950/60 border border-emerald-800/70 px-3 py-1.5 rounded-full">
               <ShieldCheck className="w-4 h-4 shrink-0" />
-              <span>Google News & तथ्य-जांच मानकों के अनुरूप संपादकीय प्रक्रिया</span>
+              <span>MSME Udyam: <strong className="num-tabular">{ORG_META.udyamNumber}</strong></span>
             </div>
           </div>
 
@@ -60,28 +61,38 @@ export default function Footer() {
             </h3>
             <ul className="space-y-3 text-sm text-gray-300">
               <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                <Building2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                 <span>
-                  Vayuora Media न्यूज़ रूम,<br />
-                  रांची, झारखंड — 834001, भारत
+                  <strong className="text-white">{ORG_META.entity}</strong> — संपादक: {ORG_META.proprietorEditorEn}
                 </span>
               </li>
-              <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-emerald-400 shrink-0" />
-                <a
-                  href="mailto:vayuoragst@gmail.com"
-                  className="hover:text-white transition-colors break-all"
-                >
-                  vayuoragst@gmail.com
-                </a>
+              <li className="flex items-start gap-2.5">
+                <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                <span className="leading-relaxed">
+                  {ORG_META.addressHi}
+                </span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Mail className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-0.5">
+                  {ORG_META.emails.map((email) => (
+                    <a
+                      key={email}
+                      href={`mailto:${email}`}
+                      className="hover:text-white transition-colors break-all"
+                    >
+                      {email}
+                    </a>
+                  ))}
+                </div>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-emerald-400 shrink-0" />
                 <a
-                  href="tel:+917033404615"
+                  href={`tel:${ORG_META.phone.replace(/\s+/g, '')}`}
                   className="hover:text-white transition-colors num-tabular"
                 >
-                  +91 7033404615
+                  {ORG_META.phone}
                 </a>
               </li>
             </ul>
@@ -102,7 +113,7 @@ export default function Footer() {
             </Link>
           </div>
           <p className="text-center sm:text-right text-gray-500 num-tabular">
-            © 2026 Vayuora Media (www.vayuora.com). सर्वाधिकार सुरक्षित।
+            © 2026 {ORG_META.brand} ({ORG_META.entity} • {ORG_META.domain}). सर्वाधिकार सुरक्षित।
           </p>
         </div>
       </div>
