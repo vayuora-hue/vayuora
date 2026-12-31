@@ -53,9 +53,9 @@ export default function HomePage() {
   const leadArticle = ARTICLES.find((a) => a.isLead) || ARTICLES[0];
   const latestNews = ARTICLES.filter((a) => a.isLatest);
   const liveUpdatedLabel = '1 जनवरी 2027';
-  const trendingNews = ARTICLES.filter((a) => a.isTrending).sort(
-    (a, b) => (a.trendingRank || 99) - (b.trendingRank || 99)
-  );
+  const trendingNews = ARTICLES.filter((a) => a.isTrending)
+    .sort((a, b) => (a.trendingRank || 99) - (b.trendingRank || 99))
+    .slice(0, 8);
   const specialArticles = ARTICLES.filter((a) => a.isSpecial).slice(0, 4);
 
   const jharkhandNews = ARTICLES.filter((a) => a.category === 'local').slice(0, 4);
@@ -65,6 +65,24 @@ export default function HomePage() {
 
   return (
     <div className="max-w-[1320px] mx-auto px-3 sm:px-4 py-4 sm:py-6 space-y-6 sm:space-y-8">
+      {/* Master Digest Feature Strip: 100 Top Stories (1 Jan 2027) */}
+      <Link
+        to="/roundup/2027/100-top-news-stories-ranchi-jharkhand-india-world-jan-1-2027"
+        className="group flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-brand-charcoal text-white rounded-xl px-4 py-3 sm:px-5 sm:py-3.5 border-l-4 border-l-brand-breaking shadow-card hover:bg-gray-900 transition-colors"
+      >
+        <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
+          <span className="inline-flex items-center gap-1 text-[11px] font-extrabold bg-brand-breaking text-white px-2 py-0.5 rounded shrink-0">
+            विशेष संकलन
+          </span>
+          <span className="text-[14px] sm:text-[15.5px] font-extrabold leading-snug group-hover:text-emerald-300 transition-colors">
+            100 प्रमुख समाचार (1 जनवरी 2027): राष्ट्रीय, बैंकिंग-साइबर, झारखंड, रांची, जिले, खेल व विश्व बुलेटिन
+          </span>
+        </div>
+        <span className="inline-flex items-center gap-1 text-xs font-bold text-orange-300 group-hover:translate-x-0.5 transition-transform whitespace-nowrap shrink-0">
+          सभी 100 खबरें पढ़ें <ArrowRight className="w-3.5 h-3.5" />
+        </span>
+      </Link>
+
       {/* 1. High-Density 3-Column Hero Grid */}
       <section aria-label="प्रमुख व ताज़ा समाचार" className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
         {/* Left Column: ताज़ा खबरें / लाइव अपडेट्स */}

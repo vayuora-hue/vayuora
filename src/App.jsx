@@ -13,6 +13,7 @@ import PanchangPage from './pages/PanchangPage';
 import RailwayPage from './pages/RailwayPage';
 import RailwaysPage from './pages/RailwaysPage';
 import FlightsPage from './pages/FlightsPage';
+import Top100DigestPage from './pages/Top100DigestPage';
 import LegalPage from './pages/LegalPage';
 import ProtectedRoute from './components/admin/ProtectedRoute';
 import AdminLoginPage from './pages/AdminLoginPage';
@@ -130,6 +131,17 @@ export default function App() {
             path="/business-tech/new-jersey-deloitte-moodys-infosys-2027-report"
             element={<ArticlePage forcedSlug="new-jersey-deloitte-moodys-infosys-2027-report" />}
           />
+
+          {/* 100 Top News Stories Digest (1 Jan 2027) */}
+          <Route
+            path="/roundup/2027/100-top-news-stories-ranchi-jharkhand-india-world-jan-1-2027"
+            element={<Top100DigestPage />}
+          />
+          <Route
+            path="/article/100-top-news-stories-ranchi-jharkhand-india-world-jan-1-2027"
+            element={<Top100DigestPage />}
+          />
+          <Route path="/top-100" element={<Top100DigestPage />} />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
