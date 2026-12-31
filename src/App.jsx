@@ -70,6 +70,10 @@ export default function App() {
             path="/states/uttarakhand/uttarakhand-2027-development-winter-tourism-migration-safety"
             element={<ArticlePage forcedSlug="uttarakhand-2027-development-winter-tourism-migration-safety" />}
           />
+          <Route
+            path="/states/himachal-pradesh/himachal-2027-winter-tourism-horticulture-green-energy"
+            element={<ArticlePage forcedSlug="himachal-2027-winter-tourism-horticulture-green-energy" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
