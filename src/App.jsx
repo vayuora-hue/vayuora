@@ -122,6 +122,10 @@ export default function App() {
             path="/international/nepal/kathmandu-2027-pashupatinath-heritage-tourism-traffic-report"
             element={<ArticlePage forcedSlug="kathmandu-2027-pashupatinath-heritage-tourism-traffic-report" />}
           />
+          <Route
+            path="/international/japan/japan-2027-ai-robotics-demographics-india-partnership"
+            element={<ArticlePage forcedSlug="japan-2027-ai-robotics-demographics-india-partnership" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
