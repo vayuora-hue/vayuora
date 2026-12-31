@@ -102,6 +102,10 @@ export default function App() {
             path="/cities/hyderabad/old-city-metro-construction-2027-real-estate-boost"
             element={<ArticlePage forcedSlug="old-city-metro-construction-2027-real-estate-boost" />}
           />
+          <Route
+            path="/cities/kiriburu/kiriburu-jharkhand-2027-mahaulgulan-delimitation-census-phase-2"
+            element={<ArticlePage forcedSlug="kiriburu-jharkhand-2027-mahaulgulan-delimitation-census-phase-2" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
