@@ -1,6 +1,6 @@
 {
   "group": "A+B",
-  "step": 2,
+  "step": 3,
   "scope": "2026-2027",
   "updated_at": "2027-01-01",
   "state_labels": {
@@ -11,7 +11,9 @@
     "chhattisgarh": "छत्तीसगढ़",
     "goa": "गोवा",
     "himachal-pradesh": "हिमाचल प्रदेश",
-    "jharkhand": "झारखंड"
+    "jharkhand": "झारखंड",
+    "karnataka": "कर्नाटक",
+    "kerala": "केरल"
   },
   "states": {
     "andhra-pradesh": [
@@ -328,6 +330,134 @@
         "author": "Vayuora Media",
         "highlights_hi": [
           "रांची, जमशेदपुर, धनबाद या बोकारो की सत्यापित रिपोर्ट जोड़ें"
+        ],
+        "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
+      }
+    ],
+    "karnataka": [
+      {
+        "id": "KA-01",
+        "headline_hi": "केंद्र सरकार ने कर्नाटक व महाराष्ट्र के लिए ₹10,339 करोड़ की अतिरिक्त सूखा सहायता मंजूर की",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "Statewide",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "राष्ट्रीय आपदा प्रतिक्रिया कोष (NDRF) से अतिरिक्त आवंटन",
+          "राज्य स्तर के राहत कार्यों को वित्तीय मदद"
+        ],
+        "summary_hi": "केंद्र सरकार ने कर्नाटक और महाराष्ट्र में सूखे की स्थिति से निपटने के लिए ₹10,339 करोड़ की अतिरिक्त सहायता राशि को स्वीकृति दी है।"
+      },
+      {
+        "id": "KA-02",
+        "headline_hi": "बेंगलुरु में नए साल 2027 के लिए 20,000 से अधिक पुलिसकर्मी, ड्रोन व AI क्राउड मॉनिटरिंग तैनात",
+        "status": "verified_brief",
+        "published_at": "2026-12-29",
+        "district": "Bengaluru",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "2,201 अतिरिक्त CCTV कैमरे और 41 ड्रोन की तैनाती",
+          "199 फूड सेफ्टी व ड्रग अधिकारियों का विशेष निरीक्षण अभियान"
+        ],
+        "summary_hi": "नववर्ष की भीड़ को संभालने के लिए बेंगलुरु पुलिस ने AI हीट-मैपिंग और अतिरिक्त सुरक्षा बलों के साथ कड़े इंतजाम किए।"
+      },
+      {
+        "id": "KA-03",
+        "headline_hi": "2026–27 सीजन में कर्नाटक की चीनी मिलों ने 27 दिसंबर तक 288 लाख टन से अधिक गन्ना पेरा",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "Statewide",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "राज्य की फैक्ट्री-वाइज रिपोर्ट के अनुसार पेराई में तेजी",
+          "ISMA के आंकड़ों के मुताबिक चीनी उत्पादन में वार्षिक बढ़त"
+        ],
+        "summary_hi": "कर्नाटक की चीनी मिलों ने चालू पेराई सीजन में 27 दिसंबर 2026 तक 2.88 करोड़ टन से अधिक गन्ने की पेराई दर्ज की।"
+      },
+      {
+        "id": "KA-04",
+        "headline_hi": "KPCL और JSW Energy ने छत्तीसगढ़ में 1,600 MW थर्मल पावर प्लांट के लिए समझौता किया",
+        "status": "verified_brief",
+        "published_at": "2026-12-30",
+        "district": "Bengaluru",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "जॉइंट वेंचर और शेयरहोल्डर एग्रीमेंट पर हस्ताक्षर",
+          "दीर्घकालिक ऊर्जा आपूर्ति क्षमता बढ़ाने पर फोकस"
+        ],
+        "summary_hi": "कर्नाटक पावर कॉरपोरेशन लिमिटेड और JSW Energy ने 1,600 मेगावाट की परियोजना विकसित करने हेतु समझौता किया।"
+      },
+      {
+        "id": "KA-05",
+        "headline_hi": "कर्नाटक 2026–27 ब्यूरो अपडेट #5 (संपादन लंबित)",
+        "status": "needs_wire_verification",
+        "published_at": "2026-2027",
+        "district": "Statewide",
+        "source_credit": "Pending Verification",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "आधिकारिक प्रेस नोट या एजेंसी पुष्टि जोड़ें"
+        ],
+        "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
+      }
+    ],
+    "kerala": [
+      {
+        "id": "KL-01",
+        "headline_hi": "नववर्ष 2027 पर कोच्चि मेट्रो और वाटर मेट्रो ने देर रात तक चलाई विशेष सेवाएं",
+        "status": "verified_brief",
+        "published_at": "2027-01-01",
+        "district": "Ernakulam (Kochi)",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "तड़के 2 बजे तक मेट्रो और 5 बजे तक वाटर मेट्रो संचालन",
+          "फोर्ट कोच्चि, कोवलम और वर्कला में भारी भीड़"
+        ],
+        "summary_hi": "नए साल के जश्न को देखते हुए यात्रियों की सुविधा के लिए कोच्चि मेट्रो और वाटर मेट्रो के संचालन समय में विस्तार किया गया।"
+      },
+      {
+        "id": "KL-02",
+        "headline_hi": "मकरविलक्कु सीजन की शुरुआत के साथ सबरीमाला में भारी भीड़, वन मार्गों पर सुरक्षा बढ़ाई गई",
+        "status": "verified_brief",
+        "published_at": "2026-12-30",
+        "district": "Pathanamthitta",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "सत्रम-सन्निधानम पारंपरिक वन मार्ग पर अतिरिक्त सतर्कता",
+          "श्रद्धालुओं के लिए चिकित्सा और पेयजल सुविधाएं मजबूत"
+        ],
+        "summary_hi": "मकरविलक्कु पर्व के मद्देनजर सबरीमाला में बड़ी संख्या में श्रद्धालु पहुंच रहे हैं और प्रशासन ने सुरक्षा व्यवस्था कड़ी कर दी है।"
+      },
+      {
+        "id": "KL-03",
+        "headline_hi": "सूचना एवं प्रसारण मंत्रालय ने रिपोर्टर टीवी (Reporter TV) का प्रसारण लाइसेंस रद्द किया",
+        "status": "verified_brief",
+        "published_at": "2026-12-31",
+        "district": "Statewide",
+        "source_credit": "Vayuora Media",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "आदेश तत्काल प्रभाव से लागू, अपलिंकिंग रोकने का निर्देश",
+          "राज्य में राजनीतिक दलों की तीखी प्रतिक्रियाएं"
+        ],
+        "summary_hi": "केंद्र सरकार के मंत्रालय द्वारा रिपोर्टर टीवी का ब्रॉडकास्टिंग लाइसेंस रद्द किए जाने के बाद केरल में सियासी बहस तेज हो गई है।"
+      },
+      {
+        "id": "KL-04",
+        "headline_hi": "केरल 2026–27 ब्यूरो अपडेट #4 (संपादन लंबित)",
+        "status": "needs_wire_verification",
+        "published_at": "2026-2027",
+        "district": "Statewide",
+        "source_credit": "Pending Verification",
+        "author": "Vayuora Media",
+        "highlights_hi": [
+          "आधिकारिक प्रेस नोट या एजेंसी पुष्टि जोड़ें"
         ],
         "summary_hi": "इस स्लॉट में 2026–27 की सत्यापित राज्य रिपोर्ट जोड़नी है।"
       }
