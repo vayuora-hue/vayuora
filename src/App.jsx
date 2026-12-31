@@ -62,6 +62,10 @@ export default function App() {
             path="/states/bihar/55-ias-promotion-new-universities-recruitment-policy-2027"
             element={<ArticlePage forcedSlug="55-ias-promotion-new-universities-recruitment-policy-2027" />}
           />
+          <Route
+            path="/states/uttar-pradesh/up-election-2027-border-security-youth-agenda-cold-wave"
+            element={<ArticlePage forcedSlug="up-election-2027-border-security-youth-agenda-cold-wave" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
