@@ -2,11 +2,13 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { ARTICLES } from '../data/articles';
+import dailyBriefs from '../data/dailyBriefs.json';
 import { usePageMeta } from '../utils/seo';
 import DistrictWidget from '../components/DistrictWidget';
 import WebStoriesCarousel from '../components/WebStoriesCarousel';
 import NewsCard from '../components/NewsCard';
 import AdSlot from '../components/AdSlot';
+import DailyBriefsGrid from '../components/DailyBriefsGrid';
 import CricketScoreWidget from '../components/widgets/CricketScoreWidget';
 import BullionWidget from '../components/widgets/BullionWidget';
 import FiiDiiSection from '../components/widgets/FiiDiiSection';
@@ -243,7 +245,38 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* 6. Dedicated FII / DII Flows & Market Analysis Section (Above Footer) */}
+      {/* 6. Daily Briefs Showcase (1 जनवरी 2027 — 45 Original Stories) */}
+      <section aria-label="डेली ब्रीफ़्स 1 जनवरी 2027" className="space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="text-[19px] sm:text-[22px] font-extrabold text-brand-primary flex items-center gap-2">
+              <span className="w-1.5 h-5 bg-brand-breaking rounded-full inline-block" aria-hidden="true" />
+              डेली ब्रीफ़्स • 1 जनवरी 2027 (राज्य, UT व भू-राजनीति)
+            </h2>
+            <p className="text-xs sm:text-[13px] text-gray-500 mt-0.5">
+              45 संक्षिप्त, मूल हिंदी समाचार ब्रीफ़्स — खास बातें सहित
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
+            <Link to="/states" className="px-3 py-1 rounded-full bg-brand-primary-light text-brand-primary hover:bg-brand-primary hover:text-white transition-colors">
+              राज्य व UT (30) →
+            </Link>
+            <Link to="/international" className="px-3 py-1 rounded-full bg-red-50 text-brand-breaking hover:bg-brand-breaking hover:text-white transition-colors">
+              भू-राजनीति (15) →
+            </Link>
+          </div>
+        </div>
+        <DailyBriefsGrid
+          stories={[
+            ...dailyBriefs.states.slice(0, 3),
+            ...dailyBriefs.uts.slice(0, 3),
+            ...dailyBriefs.geopolitics.slice(0, 3),
+          ]}
+          columns={3}
+        />
+      </section>
+
+      {/* 7. Dedicated FII / DII Flows & Market Analysis Section (Above Footer) */}
       <WidgetErrorBoundary>
         <FiiDiiSection />
       </WidgetErrorBoundary>

@@ -7,6 +7,7 @@ import ArticlePage from './pages/ArticlePage';
 import ElectionsHubPage from './pages/ElectionsHubPage';
 import MlaProfilePage from './pages/MlaProfilePage';
 import MarketsPage from './pages/MarketsPage';
+import StatesPage from './pages/StatesPage';
 import LegalPage from './pages/LegalPage';
 import ProtectedRoute from './components/admin/ProtectedRoute';
 import AdminLoginPage from './pages/AdminLoginPage';
@@ -55,6 +56,9 @@ export default function App() {
 
           {/* Dedicated Markets & Commodities Hub */}
           <Route path="/markets" element={<MarketsPage />} />
+
+          {/* Dedicated States & UTs Daily Briefs Hub (1 Jan 2027) */}
+          <Route path="/states" element={<StatesPage />} />
 
           {/* Mandatory Google News & AdSense Legal Pages */}
           <Route path="/about" element={<LegalPage type="about" />} />

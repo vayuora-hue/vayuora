@@ -45,6 +45,14 @@ export default function Footer() {
               ))}
               <li>
                 <Link
+                  to="/states"
+                  className="text-emerald-300 hover:text-white transition-colors font-medium"
+                >
+                  राज्य व UT
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/markets"
                   className="text-emerald-300 hover:text-white transition-colors font-medium"
                 >

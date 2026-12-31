@@ -3,9 +3,11 @@ import { useParams, useSearchParams, Link } from 'react-router-dom';
 import { ChevronRight, TrendingUp } from 'lucide-react';
 import { CATEGORY_MAP } from '../data/categories';
 import { ARTICLES } from '../data/articles';
+import dailyBriefs from '../data/dailyBriefs.json';
 import { usePageMeta } from '../utils/seo';
 import NewsCard from '../components/NewsCard';
 import AdSlot from '../components/AdSlot';
+import DailyBriefsGrid from '../components/DailyBriefsGrid';
 import CricketScoreWidget from '../components/widgets/CricketScoreWidget';
 import WidgetErrorBoundary from '../components/widgets/WidgetErrorBoundary';
 
@@ -94,6 +96,44 @@ export default function CategoryPage() {
                 होमपेज पर वापस जाएं
               </Link>
             </div>
+          )}
+          {/* Daily Briefs Integrations for /national and /international */}
+          {!searchQuery && category === 'national' && (
+            <section className="mt-8 space-y-6">
+              <div>
+                <div className="flex items-center justify-between mb-3">
+                  <h2 className="text-xl font-extrabold text-brand-primary">
+                    केंद्रशासित प्रदेश ब्रीफ़्स (15) — 1 जनवरी 2027
+                  </h2>
+                  <Link to="/states" className="text-xs font-bold text-brand-primary hover:underline">
+                    सभी राज्य व UT देखें →
+                  </Link>
+                </div>
+                <DailyBriefsGrid stories={dailyBriefs.uts} columns={2} />
+              </div>
+              <div>
+                <div className="flex items-center justify-between mb-3">
+                  <h2 className="text-xl font-extrabold text-brand-charcoal">
+                    प्रमुख राज्य अपडेट ({dailyBriefs.states.length})
+                  </h2>
+                  <Link to="/states" className="text-xs font-bold text-brand-primary hover:underline">
+                    पूरा /states पेज →
+                  </Link>
+                </div>
+                <DailyBriefsGrid stories={dailyBriefs.states} columns={2} />
+              </div>
+            </section>
+          )}
+
+          {!searchQuery && category === 'international' && (
+            <section className="mt-8 space-y-4">
+              <div className="flex items-center justify-between">
+                <h2 className="text-xl font-extrabold text-brand-breaking">
+                  भू-राजनीति व वैश्विक ब्रीफ़्स (15) — 1 जनवरी 2027
+                </h2>
+              </div>
+              <DailyBriefsGrid stories={dailyBriefs.geopolitics} columns={2} />
+            </section>
           )}
         </div>
 
