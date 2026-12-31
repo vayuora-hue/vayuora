@@ -7,6 +7,7 @@ import { usePageMeta } from '../utils/seo';
 import DistrictWidget from '../components/DistrictWidget';
 import WebStoriesCarousel from '../components/WebStoriesCarousel';
 import NewsCard from '../components/NewsCard';
+import PhotoWatermark from '../components/PhotoWatermark';
 import AdSlot from '../components/AdSlot';
 import DailyBriefsGrid from '../components/DailyBriefsGrid';
 import LiveFeedPanel from '../components/LiveFeedPanel';
@@ -115,12 +116,13 @@ export default function HomePage() {
         {/* Center Column: Big Lead Story */}
         <article className="order-1 lg:order-2 lg:col-span-6 bg-white border border-brand-border rounded-xl shadow-card overflow-hidden">
           <Link to={`/article/${leadArticle.slug}`} className="block group">
-            <div className="aspect-[16/9] w-full overflow-hidden bg-gray-100">
+            <div className="relative aspect-[16/9] w-full overflow-hidden bg-gray-100">
               <img
                 src={leadArticle.image}
                 alt={leadArticle.title}
                 className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
               />
+              <PhotoWatermark variant={leadArticle.watermarkVariant || 'badge'} size="lg" />
             </div>
             <div className="p-4 sm:p-5">
               <div className="flex flex-wrap items-center gap-2 mb-2.5">

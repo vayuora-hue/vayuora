@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" width="210" height="48" role="img" aria-label="Vayuora™ Media">
+  <defs>
+    <filter id="vmDarkShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.72"/>
+    </filter>
+  </defs>
+  <g filter="url(#vmDarkShadow)">
+    <rect x="4" y="6" width="36" height="36" rx="8" fill="#0D5C34" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="22" y="31" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Mukta', sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">वा</text>
+    <text x="48" y="25" font-family="'Mukta', 'Noto Sans Devanagari', system-ui, sans-serif" font-size="17" font-weight="800" letter-spacing="0.8" fill="#FFFFFF">VAYUORA<tspan font-size="8" font-weight="700" dy="-7" fill="#5EEAD4">™</tspan></text>
+    <text x="48" y="39" font-family="'Mukta', 'Noto Sans Devanagari', system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#E5E7EB">MEDIA</text>
+  </g>
+</svg>

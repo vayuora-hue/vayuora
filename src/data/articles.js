@@ -52,6 +52,7 @@ export const ARTICLES = [
     imageCredit: 'Shubjt',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Ranchi_lake.jpg',
+    watermarkVariant: 'badge',
     imageCaption: 'रांची, झारखंड — कानून-व्यवस्था, प्रशासनिक सुधार और जनगणना 2027 की तैयारियों पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'रांची के चर्चित बिट्टू मिश्रा हत्याकांड में प्रशासन ने आरोपी संदीप थापा के ठिकाने पर दूसरी बार बुलडोजर कार्रवाई की; मामले में अब तक 8 आरोपियों की गिरफ्तारी की पुष्टि हो चुकी है।',
@@ -136,6 +137,7 @@ export const ARTICLES = [
     imageCredit: 'Aniket IIT K',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Gnaga_River_2.jpg',
+    watermarkVariant: 'light',
     imageCaption: 'पटना, बिहार — प्रशासनिक फेरबदल, उच्च शिक्षा विस्तार और भर्ती नीति 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'बिहार सरकार ने 1 जनवरी 2027 से पांच बैच के 55 IAS अधिकारियों के ग्रेड अपग्रेडेशन और पदोन्नति को मंजूरी दी है।',
@@ -220,6 +222,7 @@ export const ARTICLES = [
     imageCredit: 'Mohammad Azahar',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Vidhan_Bhawan_Lucknow.jpg',
+    watermarkVariant: 'dark',
     imageCaption: 'लखनऊ, उत्तर प्रदेश — यूपी चुनाव 2027, सीमा सुरक्षा, भर्ती एजेंडा और शीतलहर की स्थिति पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'यूपी विधानसभा चुनाव 2027 की तैयारियों के बीच भारत-नेपाल सीमा (विशेषकर बहराइच सेक्टर) पर सुरक्षा और निगरानी को काफी बढ़ा दिया गया है।',
@@ -304,6 +307,7 @@ export const ARTICLES = [
     imageCredit: 'Photos Worldwide',
     imageLicense: 'CC0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Majestic_and_Serene_Kedarnath_temple.jpg',
+    watermarkVariant: 'dark',
     imageCaption: 'देहरादून, उत्तराखंड — पर्वतीय विकास, पर्यटन प्रबंधन, पर्यावरण सुरक्षा और रोजगार 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'नए साल 2027 में उत्तराखंड के सामने सबसे बड़ी प्राथमिकता पर्वतीय क्षेत्रों में संतुलित पर्यटन, पर्यावरणीय सुरक्षा और स्थानीय आजीविका के बीच तालमेल बिठाना है।',
@@ -388,6 +392,7 @@ export const ARTICLES = [
     imageCredit: 'Pratihas Sharma',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Village_,_valleys_and_mountains_coved_with_snow_in_winter_season.jpg',
+    watermarkVariant: 'badge',
     imageCaption: 'शिमला, हिमाचल प्रदेश — शीतकालीन पर्यटन, बागवानी अर्थव्यवस्था, हरित ऊर्जा और पर्वतीय सुरक्षा 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'नए साल 2027 की शुरुआत के साथ शिमला, मनाली, धर्मशाला और डलहौजी जैसे पर्यटन स्थलों पर सैलानियों की भीड़ बढ़ी है, जिससे यातायात और पार्किंग प्रबंधन प्रशासन की शीर्ष प्राथमिकता बना हुआ है।',
@@ -472,6 +477,7 @@ export const ARTICLES = [
     imageCredit: 'Jasleen Kaur',
     imageLicense: 'CC BY-SA 2.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Akal_Takht_and_Harmandir_Sahib,_Amritsar,_Punjab,_India.jpg',
+    watermarkVariant: 'dark',
     imageCaption: 'चंडीगढ़, पंजाब — जनगणना 2027, कृषि विविधीकरण, युवा रोजगार और औद्योगिक रोडमैप पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'गोवा के साथ पंजाब में भी जनगणना 2027 के दूसरे चरण की फील्ड प्रक्रिया आगे बढ़ रही है, जिससे आने वाले दशक की योजनाओं और बजट आवंटन को ठोस डेटा मिलेगा।',
@@ -556,6 +562,7 @@ export const ARTICLES = [
     imageCredit: 'Cephas 405',
     imageLicense: 'CC BY-SA 3.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Hussainsagar_hyd.jpg',
+    watermarkVariant: 'dark',
     imageCaption: 'हैदराबाद, तेलंगाना — आईटी व एआई विस्तार, शहरी बुनियादी ढांचा, कृषि सिंचाई और युवा रोजगार 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'नए साल 2027 की शुरुआत में तेलंगाना अपनी पहचान को आईटी और फार्मा हब से आगे बढ़ाकर आर्टिफिशियल इंटेलिजेंस (AI), सेमीकंडक्टर और लाइफ साइंसेज के वैश्विक केंद्र के रूप में मजबूत करने की दिशा में आगे बढ़ रहा है।',
@@ -640,6 +647,7 @@ export const ARTICLES = [
     imageCredit: 'Moheen Reeyad',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg',
+    watermarkVariant: 'dark',
     imageCaption: 'बेंगलुरु, कर्नाटक — सूखा राहत पैकेज, AI सुरक्षा मॉडल, चीनी उत्पादन और ऊर्जा समझौते 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'केंद्र सरकार ने कर्नाटक और महाराष्ट्र में सूखे की स्थिति से निपटने के लिए राष्ट्रीय आपदा प्रतिक्रिया कोष (NDRF) से ₹10,339 करोड़ की अतिरिक्त सूखा सहायता मंजूर की है।',
@@ -725,6 +733,7 @@ export const ARTICLES = [
     imageCredit: 'Gonesomewhereepic',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:The_himalayan_city_of_Dehradun_in_north_India.jpg',
+    watermarkVariant: 'badge',
     imageCaption: 'देहरादून, उत्तराखंड — राष्ट्रपति उद्यान लोकार्पण, ट्रैफिक प्लान, पार्किंग व्यवस्था और सुरक्षा अभियान 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       "राष्ट्रपति द्रौपदी मुर्मु द्वारा 29 दिसंबर 2026 को उद्घाटित 132 एकड़ में फैला नया 'राष्ट्रपति उद्यान' आज (1 जनवरी 2027) से आम जनता के लिए खोल दिया गया है; टिकट ऑनलाइन (visit.rashtrapatibhavan.gov.in) या मौके पर उपलब्ध हैं।",
@@ -810,6 +819,7 @@ export const ARTICLES = [
     imageCredit: 'Man',
     imageLicense: 'CC BY 2.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Ram_Jhula_crowded_with_pilgrims,_Rishikesh.jpg',
+    watermarkVariant: 'badge',
     imageCaption: 'ऋषिकेश, उत्तराखंड — रामझूला पुल पुनर्संचालन, नववर्ष ट्रैफिक प्लान, पार्किंग और तीर्थनगरी व्यवस्था 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'लगभग ₹10 करोड़ की लागत से मरम्मत कार्य पूरा होने के बाद टिहरी और पौड़ी को जोड़ने वाला ऐतिहासिक रामझूला पुल जनवरी 2027 के पहले सप्ताह में आवाजाही के लिए फिर से खुलने वाला है।',
@@ -895,6 +905,7 @@ export const ARTICLES = [
     imageCredit: 'SivramK',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Karnataka_Institute_of_Medical_Sciences,_Hubballi.jpg',
+    watermarkVariant: 'dark',
     imageCaption: 'हुबली (हुब्बल्ली), कर्नाटक — सामाजिक सुधार, नववर्ष सुरक्षा व्यवस्था और उत्तर कर्नाटक सूखा राहत 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'हुबली शहर में बागबान जमात ने 1 जनवरी 2027 से मंगनी/रिंग सेरेमनी समारोहों पर प्रतिबंध लगाने का बड़ा सामाजिक फैसला लिया है; अब केवल निकाह की अनुमति होगी।',
@@ -980,6 +991,7 @@ export const ARTICLES = [
     imageCredit: 'Nikhil B',
     imageLicense: 'CC BY 3.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Hyderabad_Metro_Blue_Line_14042019.jpg',
+    watermarkVariant: 'badge',
     imageCaption: 'हैदराबाद, तेलंगाना — ओल्ड सिटी मेट्रो कॉरिडोर, धरोहर सुरक्षा, नववर्ष सुरक्षा व्यवस्था और रियल एस्टेट 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'MGBS से चंद्रायणगुट्टा तक 7.5 किमी लंबे ओल्ड सिटी मेट्रो कॉरिडोर का ग्राउंड कंस्ट्रक्शन जनवरी 2027 से शुरू होने जा रहा है; 888 में से 833 संपत्तियों (93%) का अधिग्रहण पूरा हो चुका है।',
@@ -1065,6 +1077,7 @@ export const ARTICLES = [
     imageCredit: 'Tarunsamanta',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Trikut_Hills_IMG_20150407_171345_04.jpg',
+    watermarkVariant: 'badge',
     imageCaption: 'किरीबुरू / पश्चिमी सिंहभूम, झारखंड — आदिवासी अधिकार आंदोलन, परिसीमन चिंता, साइबर सुरक्षा और जनगणना 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'किरीबुरू के लिए आज की अलग स्थानीय अपडेट उपलब्ध नहीं है; यह रिपोर्ट किरीबुरू सहित पूरे झारखंड और आदिवासी बहुल क्षेत्रों से जुड़े प्रमुख जनवरी 2027 अपडेट्स पर आधारित है।',
@@ -1150,6 +1163,7 @@ export const ARTICLES = [
     imageCredit: 'Dr Umesh Prasad',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Paddy_field_Siwan_81.jpg',
+    watermarkVariant: 'badge',
     imageCaption: 'सीवान / सारण प्रमंडल, बिहार — प्रशासन, उच्च शिक्षा विस्तार, भर्ती नीति और शीतलहर 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'सीवान जिले के लिए आज की अलग स्थानीय अपडेट उपलब्ध नहीं है; यह रिपोर्ट सीवान सहित पूरे बिहार और सारण प्रमंडल को प्रभावित करने वाले 1 जनवरी 2027 के प्रमुख नीतिगत व प्रशासनिक अपडेट्स पर आधारित है।',
@@ -1235,6 +1249,7 @@ export const ARTICLES = [
     imageCredit: 'Bijay Chaurasia',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:View_of_Kathmandu_Valley-070A1871.jpg',
+    watermarkVariant: 'badge',
     imageCaption: 'काठमांडू, नेपाल — भारत-नेपाल सीमा सुरक्षा, पर्यटन, जलविद्युत और द्विपक्षीय संबंध 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'यूपी विधानसभा चुनाव 2027 की तैयारियों के बीच भारत-नेपाल सीमा (विशेषकर बहराइच सेक्टर) पर सुरक्षा और निगरानी को काफी बढ़ा दिया गया है।',
@@ -1320,6 +1335,7 @@ export const ARTICLES = [
     imageCredit: 'Saddam Hussain Ansari',
     imageLicense: 'CC BY 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Road_to_Hetauda_to_Pharping_Kathmandu.jpg',
+    watermarkVariant: 'badge',
     imageCaption: 'हेटौडा (पदमपोखरी), मकवानपुर, नेपाल — बागमती प्रदेश की राजधानी, औद्योगिक विकास, कनेक्टिविटी और स्थानीय सरोकार 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'बागमती प्रदेश की राजधानी हेटौडा (मकवानपुर जिला) नेपाल के प्रमुख औद्योगिक, प्रशासनिक और व्यापारिक केंद्र के रूप में तेजी से आगे बढ़ रहा है, जहां पदमपोखरी एक महत्वपूर्ण आवासीय व तेजी से विकसित होता क्षेत्र है।',
@@ -1405,6 +1421,7 @@ export const ARTICLES = [
     imageCredit: 'Jan Kranendonk',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Pashupatinath_temple_in_Kathmandu.jpg',
+    watermarkVariant: 'dark',
     imageCaption: 'काठमांडू, नेपाल — सांस्कृतिक धरोहर, पशुपतिनाथ तीर्थाटन, शहरी गतिशीलता और डिजिटल अर्थव्यवस्था 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'नए साल 2027 की शुरुआत में नेपाल की राजधानी काठमांडू पशुपतिनाथ मंदिर, स्वयंभूनाथ, बौद्धनाथ और दरबार स्क्वायर जैसे विरासत स्थलों पर देशी-विदेशी श्रद्धालुओं व पर्यटकों की भारी आवक का केंद्र बनी हुई है।',
@@ -1490,6 +1507,7 @@ export const ARTICLES = [
     imageCredit: 'David Kernan',
     imageLicense: 'CC BY 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Minato_City,_Tokyo,_Japan_(Night).jpg',
+    watermarkVariant: 'dark',
     imageCaption: 'टोक्यो, जापान — तकनीक व रोबोटिक्स, जनसांख्यिकीय चुनौती, पर्यटन और भारत-जापान साझेदारी 2027 पर Vayuora Media की विशेष रिपोर्ट।',
     highlights: [
       'नए साल 2027 में जापान एक अनूठे मोड़ पर खड़ा है—जहां एक ओर वह आर्टिफिशियल इंटेलिजेंस (AI), सेमीकंडक्टर और रोबोटिक्स के क्षेत्र में वैश्विक नेतृत्व बनाए रखने की कोशिश कर रहा है, वहीं दूसरी ओर घटती जन्मदर और बढ़ती बुजुर्ग आबादी उसके कार्यबल की सबसे बड़ी परीक्षा बनी हुई है।',
@@ -1575,6 +1593,7 @@ export const ARTICLES = [
     imageCredit: 'King of Hearts',
     imageLicense: 'CC BY-SA 4.0',
     imageSource: 'https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_December_2017_001.jpg',
+    watermarkVariant: 'light',
     imageCaption: "न्यू जर्सी (NY-NJ) टेक हब — Deloitte, Moody's और Infosys के 2027 के बड़े कॉर्पोरेट फैसलों पर Vayuora Media की विशेष रिपोर्ट।",
     highlights: [
       'Deloitte के 2027 TMT अनुमानों के अनुसार, एंटरप्राइज SaaS सेक्टर में AI-आधारित प्रतिस्पर्धा के चलते 900 से 1,000 M&A सौदे ($400B–$450B मूल्य) होने की संभावना है।',

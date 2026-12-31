@@ -15,6 +15,7 @@ import { ARTICLES } from '../data/articles';
 import { usePageMeta } from '../utils/seo';
 import AdSlot from '../components/AdSlot';
 import NewsCard from '../components/NewsCard';
+import PhotoWatermark from '../components/PhotoWatermark';
 
 export default function ArticlePage({ forcedSlug }) {
   const { slug: routeSlug } = useParams();
@@ -162,12 +163,13 @@ export default function ArticlePage({ forcedSlug }) {
 
           {/* Lead Image */}
           <figure className="mt-5">
-            <div className="aspect-[16/9] w-full rounded-xl overflow-hidden bg-gray-100">
+            <div className="relative aspect-[16/9] w-full rounded-xl overflow-hidden bg-gray-100">
               <img
                 src={article.image}
                 alt={article.title}
                 className="w-full h-full object-cover"
               />
+              <PhotoWatermark variant={article.watermarkVariant || 'badge'} size="lg" />
             </div>
             {(article.imageCaption || article.imageCredit) && (
               <figcaption className="text-xs text-gray-500 mt-2 italic flex flex-wrap items-center gap-x-2 gap-y-0.5">

@@ -137,7 +137,7 @@ export default function Footer() {
             </Link>
           </div>
           <p className="text-center sm:text-right text-gray-500 num-tabular">
-            © 2026 {ORG_META.brand} ({ORG_META.entity} • {ORG_META.domain}). सर्वाधिकार सुरक्षित।
+            © 2026 Vayuora™ Media ({ORG_META.entity} • {ORG_META.domain}). सर्वाधिकार सुरक्षित।
           </p>
         </div>
       </div>
