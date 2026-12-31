@@ -74,6 +74,10 @@ export default function App() {
             path="/states/himachal-pradesh/himachal-2027-winter-tourism-horticulture-green-energy"
             element={<ArticlePage forcedSlug="himachal-2027-winter-tourism-horticulture-green-energy" />}
           />
+          <Route
+            path="/states/punjab/punjab-2027-census-phase-2-agriculture-industry-roadmap"
+            element={<ArticlePage forcedSlug="punjab-2027-census-phase-2-agriculture-industry-roadmap" />}
+          />
 
           {/* UP 403 Vidhan Sabha Data Hub & Individual MLA Profile */}
           <Route path="/elections" element={<ElectionsHubPage />} />
