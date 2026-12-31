@@ -12,6 +12,7 @@ import {
 import AdSlot from './AdSlot';
 import WeatherWidget from './widgets/WeatherWidget';
 import WidgetErrorBoundary from './widgets/WidgetErrorBoundary';
+import LanguageTranslator from './LanguageTranslator';
 import { getFormattedISTDate } from '../utils/seo';
 
 export default function Header({ onOpenSearch }) {
@@ -43,8 +44,8 @@ export default function Header({ onOpenSearch }) {
       <div className="bg-[#F8FAFC] border-b border-gray-200">
         <div className="max-w-[1320px] mx-auto px-3 sm:px-4 h-9 flex items-center justify-between text-[12px] sm:text-[12.5px] text-gray-600 gap-2">
           {/* Date & Ranchi Weather */}
-          <div className="flex items-center gap-3 sm:gap-4 min-w-0">
-            <span className="inline-flex items-center gap-1.5 font-medium text-gray-700 whitespace-nowrap">
+          <div className="flex items-center gap-2 sm:gap-4 min-w-0">
+            <span className="hidden sm:inline-flex items-center gap-1.5 font-medium text-gray-700 whitespace-nowrap">
               <Calendar className="w-3.5 h-3.5 text-brand-primary shrink-0" />
               <span className="num-tabular truncate">{formattedDate}</span>
             </span>
@@ -60,24 +61,31 @@ export default function Header({ onOpenSearch }) {
             </WidgetErrorBoundary>
           </div>
 
-          {/* Right Utility Links & Social Icons */}
-          <div className="flex items-center gap-2.5 sm:gap-3.5 shrink-0">
+          {/* Right Utility Links, Language Translator & Social Icons */}
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <Link
-              to="/local"
-              className="hidden sm:inline-flex items-center gap-1 font-semibold text-gray-700 hover:text-brand-primary transition-colors"
+              to="/national"
+              className="hidden md:inline-flex items-center gap-1 font-semibold text-gray-700 hover:text-brand-primary transition-colors whitespace-nowrap"
+            >
+              <span>राज्य चुनें</span>
+            </Link>
+            <LanguageTranslator />
+            <span className="hidden sm:inline-block w-px h-3.5 bg-gray-300" aria-hidden="true" />
+            <Link
+              to="/national?state=झारखंड"
+              className="hidden lg:inline-flex items-center gap-1 font-semibold text-gray-700 hover:text-brand-primary transition-colors"
             >
               <Newspaper className="w-3.5 h-3.5" />
               <span>ई-पेपर</span>
             </Link>
             <a
               href="/#web-stories"
-              className="hidden sm:inline-flex items-center gap-1 font-semibold text-gray-700 hover:text-brand-primary transition-colors"
+              className="hidden lg:inline-flex items-center gap-1 font-semibold text-gray-700 hover:text-brand-primary transition-colors"
             >
               <PlaySquare className="w-3.5 h-3.5" />
               <span>वीडियो</span>
             </a>
-            <span className="hidden sm:inline-block w-px h-3.5 bg-gray-300" aria-hidden="true" />
-            <div className="flex items-center gap-2 text-gray-500">
+            <div className="hidden sm:flex items-center gap-2 text-gray-500">
               <a
                 href="https://www.vayuora.com"
                 target="_blank"
@@ -121,7 +129,8 @@ export default function Header({ onOpenSearch }) {
           <div className="flex items-center justify-between gap-3">
             <Link
               to="/"
-              className="inline-flex items-center gap-2.5 sm:gap-3 group shrink-0"
+              className="inline-flex items-center gap-2.5 sm:gap-3 group shrink-0 notranslate"
+              translate="no"
               aria-label="Vayuora Media होमपेज"
             >
               <img

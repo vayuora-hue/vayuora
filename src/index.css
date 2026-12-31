@@ -105,3 +105,71 @@
     animation: none;
   }
 }
+
+/* Google Translate clean pill styling & hide intrusive top banner frame */
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+iframe.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+.VIpgJd-ZVi9od-l4eHX-hSRGPd {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+}
+
+body {
+  top: 0px !important;
+  position: static !important;
+}
+
+.goog-tooltip,
+.goog-tooltip:hover {
+  display: none !important;
+}
+
+.goog-text-highlight {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.vayuora-translate-mount {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.vayuora-translate-mount .goog-te-gadget {
+  font-size: 0 !important;
+  color: transparent !important;
+  line-height: 1 !important;
+  display: inline-flex !important;
+  align-items: center;
+}
+
+.vayuora-translate-mount .goog-te-gadget > span,
+.vayuora-translate-mount .goog-logo-link {
+  display: none !important;
+}
+
+.vayuora-translate-mount .goog-te-combo {
+  margin: 0 !important;
+  padding: 0 2px !important;
+  border: none !important;
+  background-color: transparent !important;
+  color: #0D5C34 !important;
+  font-family: 'Mukta', 'Noto Sans Devanagari', system-ui, sans-serif !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  max-width: 96px;
+  cursor: pointer;
+  outline: none !important;
+}
+
+@media (min-width: 640px) {
+  .vayuora-translate-mount .goog-te-combo {
+    max-width: 124px;
+    font-size: 12px !important;
+  }
+}

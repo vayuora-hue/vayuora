@@ -11,7 +11,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 pb-8 border-b border-gray-800">
           {/* Column 1: Brand & Mission */}
           <div className="md:col-span-5 space-y-4">
-            <Link to="/" className="inline-block" aria-label="Vayuora Media होमपेज">
+            <Link to="/" className="inline-block notranslate" translate="no" aria-label="Vayuora Media होमपेज">
               <img
                 src="/logo-dark.svg"
                 alt="Vayuora Media Dark Logo"
@@ -21,7 +21,7 @@ export default function Footer() {
             <p className="text-sm text-gray-400 leading-relaxed max-w-md">
               {ORG_META.brand} ({ORG_META.domain}) रांची, झारखंड से संचालित एक स्वतंत्र हिंदी डिजिटल न्यूज़ पोर्टल है। स्वामित्व एवं प्रकाशन: <strong className="text-gray-200">{ORG_META.entity}</strong>। संपादक: <strong className="text-gray-200">{ORG_META.proprietorEditorHi}</strong>।
             </p>
-            <div className="inline-flex items-center gap-2 text-xs text-emerald-300 bg-emerald-950/60 border border-emerald-800/70 px-3 py-1.5 rounded-full">
+            <div className="inline-flex items-center gap-2 text-xs text-emerald-300 bg-emerald-950/60 border border-emerald-800/70 px-3 py-1.5 rounded-full notranslate" translate="no">
               <ShieldCheck className="w-4 h-4 shrink-0" />
               <span>MSME Udyam: <strong className="num-tabular">{ORG_META.udyamNumber}</strong></span>
             </div>
