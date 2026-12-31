@@ -31,7 +31,7 @@ function getAqiBadge(aqiValue) {
   if (aqiValue <= 50) return { label: 'अच्छा', color: '#0D5C34', bg: '#E8F3EC' };
   if (aqiValue <= 100) return { label: 'संतोषजनक', color: '#15803D', bg: '#ECFDF5' };
   if (aqiValue <= 200) return { label: 'मध्यम', color: '#B45309', bg: '#FFFBEB' };
-  return { label: 'खराब', color: '#D32F2F', bg: '#FEF2F2' };
+  return { label: 'खराब', color: '#EA580C', bg: '#FFF7ED' };
 }
 
 /**

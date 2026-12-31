@@ -53,6 +53,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  to="/panchang"
+                  className="text-orange-300 hover:text-white transition-colors font-medium"
+                >
+                  पंचांग व मुहूर्त
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/railways"
                   className="text-emerald-300 hover:text-white transition-colors font-medium"
                 >

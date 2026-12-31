@@ -6,7 +6,8 @@
   --brand-primary: #0D5C34;
   --brand-primary-dark: #094326;
   --brand-primary-light: #E8F3EC;
-  --brand-breaking: #D32F2F;
+  --brand-breaking: #EA580C;
+  --brand-breaking-dark: #C2410C;
   --brand-surface: #F4F6F9;
   --brand-white: #FFFFFF;
   --brand-charcoal: #111827;
@@ -23,6 +24,12 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: 'Noto Sans Devanagari', 'Mukta', system-ui, sans-serif;
+  }
+
+  /* Accessible focus ring for keyboard navigation */
+  *:focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 2px;
   }
 
   /* Tabular numerals for clean election data & timestamps */

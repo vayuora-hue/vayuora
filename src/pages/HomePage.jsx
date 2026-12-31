@@ -313,28 +313,36 @@ export default function HomePage() {
         />
       </section>
 
-      {/* 6b. Rashifal 2027 Promo Strip */}
+      {/* 6b. Rashifal 2027 & Panchang / Shubh Muhurat Strip */}
       <section
-        aria-label="वार्षिक राशिफल 2027"
-        className="bg-gradient-to-r from-brand-charcoal via-[#142921] to-brand-primary text-white rounded-2xl p-5 sm:p-6 shadow-card flex flex-col md:flex-row md:items-center justify-between gap-4"
+        aria-label="वार्षिक राशिफल 2027 व पंचांग"
+        className="bg-gradient-to-r from-brand-charcoal via-[#1e2923] to-brand-breaking text-white rounded-2xl p-5 sm:p-6 shadow-card flex flex-col md:flex-row md:items-center justify-between gap-4"
       >
         <div className="space-y-1">
           <span className="inline-block text-[11px] font-extrabold bg-white/15 border border-white/25 text-amber-200 px-2.5 py-0.5 rounded-full">
-            अंक ज्योतिष वर्ष 11 / 2 • 5 ग्रहण • ग्रह गोचर
+            अंक ज्योतिष वर्ष 11 / 2 • आज का पंचांग • शुभ मुहूर्त
           </span>
           <h2 className="text-xl sm:text-2xl font-extrabold">
-            वार्षिक राशिफल 2027: मेष से मीन — वैदिक व टैरो मार्गदर्शन
+            राशिफल 2027, आज का पंचांग व जनवरी शुभ मुहूर्त
           </h2>
-          <p className="text-xs sm:text-sm text-emerald-100">
-            शनि, बृहस्पति व राहु–केतु गोचर, 2 अगस्त 2027 आंशिक सूर्य ग्रहण और सभी 12 राशियों की वर्षफल सलाह पढ़ें।
+          <p className="text-xs sm:text-sm text-orange-100">
+            ग्रह गोचर, 2 अगस्त 2027 आंशिक सूर्य ग्रहण, अभिजीत मुहूर्त, राहुकाल और विवाह/गृह प्रवेश तिथियां एक जगह देखें।
           </p>
         </div>
-        <Link
-          to="/rashifal/2027"
-          className="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl bg-white text-brand-primary hover:bg-amber-100 font-extrabold text-sm whitespace-nowrap shrink-0 transition-colors"
-        >
-          राशिफल 2027 देखें <ArrowRight className="w-4 h-4" />
-        </Link>
+        <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+          <Link
+            to="/panchang"
+            className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-white text-brand-breaking hover:bg-amber-100 font-extrabold text-sm whitespace-nowrap transition-colors"
+          >
+            पंचांग व मुहूर्त →
+          </Link>
+          <Link
+            to="/rashifal/2027"
+            className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-brand-primary hover:bg-brand-primary-dark text-white font-extrabold text-sm whitespace-nowrap transition-colors"
+          >
+            राशिफल 2027 <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
       </section>
 
       {/* 7. Dedicated FII / DII Flows & Market Analysis Section (Above Footer) */}

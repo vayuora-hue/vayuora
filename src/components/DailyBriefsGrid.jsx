@@ -4,7 +4,7 @@ import { X, Clock, CheckCircle2, MessageCircle, Copy, Check, AlertCircle } from 
 const SEGMENT_META = {
   states: { label: 'राज्य', badgeBg: '#E8F3EC', badgeText: '#0D5C34' },
   uts: { label: 'केंद्रशासित प्रदेश', badgeBg: '#EFF6FF', badgeText: '#1D4ED8' },
-  geopolitics: { label: 'भू-राजनीति', badgeBg: '#FEF2F2', badgeText: '#D32F2F' },
+  geopolitics: { label: 'भू-राजनीति', badgeBg: '#FFF7ED', badgeText: '#C2410C' },
 };
 
 function formatDateHi(iso) {

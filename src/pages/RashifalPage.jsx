@@ -345,8 +345,14 @@ export default function RashifalPage() {
             <p className="text-sm sm:text-base text-emerald-100 leading-relaxed">
               मेष से मीन तक सभी 12 राशियों का वार्षिक भविष्यफल, प्रमुख ग्रह गोचर (शनि, बृहस्पति, राहु-केतु), 2027 के 5 ग्रहण और अंक ज्योतिष वर्ष {rashifalData.numerology.universal_year}।
             </p>
-            <p className="text-xs text-gray-300">
-              लेखक: <strong className="text-white">{rashifalData.author}</strong> • अपडेट: 1 जनवरी 2027
+            <p className="text-xs text-gray-300 flex flex-wrap items-center gap-3">
+              <span>लेखक: <strong className="text-white">{rashifalData.author}</strong> • अपडेट: 1 जनवरी 2027</span>
+              <Link
+                to="/panchang"
+                className="inline-flex items-center gap-1 bg-brand-breaking hover:bg-brand-breaking-dark text-white font-bold px-3 py-1 rounded-full transition-colors"
+              >
+                आज का पंचांग व शुभ मुहूर्त →
+              </Link>
             </p>
           </div>
 

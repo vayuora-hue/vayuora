@@ -9,6 +9,7 @@ import MlaProfilePage from './pages/MlaProfilePage';
 import MarketsPage from './pages/MarketsPage';
 import StatesPage from './pages/StatesPage';
 import RashifalPage from './pages/RashifalPage';
+import PanchangPage from './pages/PanchangPage';
 import RailwaysPage from './pages/RailwaysPage';
 import LegalPage from './pages/LegalPage';
 import ProtectedRoute from './components/admin/ProtectedRoute';
@@ -62,9 +63,10 @@ export default function App() {
           {/* Dedicated States & UTs Daily Briefs Hub (1 Jan 2027) */}
           <Route path="/states" element={<StatesPage />} />
 
-          {/* Dedicated Astrology / 2027 Yearly Horoscope Section */}
+          {/* Dedicated Astrology / 2027 Yearly Horoscope & Panchang */}
           <Route path="/rashifal" element={<RashifalPage />} />
           <Route path="/rashifal/2027" element={<RashifalPage />} />
+          <Route path="/panchang" element={<PanchangPage />} />
 
           {/* Dedicated Indian Railways Live Status & IRCTC Booking Module */}
           <Route path="/railways" element={<RailwaysPage />} />
