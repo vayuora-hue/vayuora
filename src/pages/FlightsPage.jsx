@@ -62,7 +62,6 @@ export default function FlightsPage() {
   const [flights, setFlights] = useState([]);
   const [isLive, setIsLive] = useState(false);
   const [isCached, setIsCached] = useState(false);
-  const [previewInfo, setPreviewInfo] = useState({ reason: null, upstreamStatus: null });
   const [loading, setLoading] = useState(false);
   const [lastUpdated, setLastUpdated] = useState(null);
   const [hasSearched, setHasSearched] = useState(false);
@@ -93,17 +92,12 @@ export default function FlightsPage() {
         setFlights(Array.isArray(data.flights) ? data.flights : []);
         setIsLive(Boolean(data.isLive));
         setIsCached(Boolean(data.cached));
-        setPreviewInfo({
-          reason: data.reason || null,
-          upstreamStatus: data.upstreamStatus ?? null,
-        });
         setLastUpdated(new Date(data.updatedAt || Date.now()).toLocaleTimeString('hi-IN'));
       } catch {
         const fb = buildClientFallback(payload);
         setFlights(fb.flights);
         setIsLive(false);
         setIsCached(false);
-        setPreviewInfo({ reason: 'network_error', upstreamStatus: null });
         setLastUpdated(new Date().toLocaleTimeString('hi-IN'));
       } finally {
         setHasSearched(true);
@@ -381,25 +375,6 @@ export default function FlightsPage() {
             </button>
           </div>
         </div>
-
-        {/* Preview Notice (shown only when API env vars are missing or upstream returns an error) */}
-        {!isLive && (
-          <div className="bg-amber-50 border border-amber-200 text-amber-900 rounded-lg px-4 py-2.5 text-xs">
-            <strong>सूचना (Preview Mode):</strong>{' '}
-            {previewInfo.reason === 'upstream_error' && previewInfo.upstreamStatus ? (
-              <>
-                लाइव फ्लाइट API से अस्थायी त्रुटि (<code>HTTP {previewInfo.upstreamStatus}</code>) मिली है, इसलिए अभी सांकेतिक उड़ान डेटा दिखाया जा रहा है।
-              </>
-            ) : previewInfo.reason === 'network_error' ? (
-              <>लाइव फ्लाइट API अभी अनुपलब्ध है, इसलिए अभी सांकेतिक उड़ान डेटा दिखाया जा रहा है।</>
-            ) : (
-              <>
-                अभी सांकेतिक किराया व उड़ान स्थिति दिखाई जा रही है। लाइव API डेटा के लिए Vercel Environment Variables में <code>FLIGHT_API_KEY</code> और <code>FLIGHT_API_HOST</code> जोड़ें।
-              </>
-            )}{' '}
-            अंतिम किराये व बुकिंग हेतु एयरलाइन / Google Flights पर पुष्टि करें।
-          </div>
-        )}
 
         {/* Flight Result Cards */}
         <div className="space-y-4">
