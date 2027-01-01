@@ -167,7 +167,7 @@ export default function ArticlePage({ forcedSlug }) {
               <img
                 src={article.image}
                 alt={article.title}
-                className="w-full h-full object-cover"
+                className={`w-full h-full object-cover ${article.isPortrait ? 'object-top' : ''}`}
               />
               {!article.hideWatermark && (
                 <PhotoWatermark variant={article.watermarkVariant || 'badge'} size="lg" />

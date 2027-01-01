@@ -10,7 +10,7 @@ export default function NewsCard({ article, compact = false }) {
           src={article.image}
           alt={article.title}
           loading="lazy"
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          className={`w-full h-full object-cover ${article.isPortrait ? 'object-top' : ''} group-hover:scale-105 transition-transform duration-500`}
         />
         {!article.hideWatermark && (
           <PhotoWatermark variant={article.watermarkVariant || 'badge'} size="sm" />

@@ -878,10 +878,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:47 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/satindarajit-singh-urf-goldi-brar.png",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सतिंदरजीत सिंह उर्फ गोल्डी बराड़ (FBI वॉन्टेड पोर्ट्रेट — Public Domain)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: पुलिस इंस्पेक्टर का बेटा और लॉरेंस बिश्नोई से दोस्ती",
@@ -957,7 +957,12 @@
     "body": [
       "आधुनिक भारतीय अंडरवर्ल्ड के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने भारत की धरती पर एक भी गोली खुद चलाए बिना—हजारों किलोमीटर दूर कनाडा और अमेरिका में बैठकर—पूरे उत्तर भारत की राजनीति, पंजाबी संगीत उद्योग और वैश्विक सुरक्षा एजेंसियों की नींद उड़ा दी, तो सबसे ऊपर नाम उभरता है सतिंदरजीत सिंह उर्फ 'गोल्डी बराड़' का।",
       "पंजाब पुलिस के एक सहायक उप-निरीक्षक (ASI) के घर जन्म लेने से लेकर 2017 में स्टूडेंट वीजा पर कनाडा जाने, चचेरे भाई गुरलाल बराड़ की हत्या का बदला लेने के लिए 29 मई 2022 को विश्व-प्रसिद्ध पंजाबी गायक सिद्धू मूसेवाला की दिनदहाड़े हत्या करवाने, भारत सरकार द्वारा UAPA के तहत 'आतंकवादी' घोषित किए जाने और 2026 में अमेरिकी जांच एजेंसी FBI की 'टॉप-10 मोस्ट वांटेड' सूची (1 मिलियन डॉलर इनाम) व कनाडा की नंबर-1 मोस्ट वांटेड सूची में शामिल होने तक—गोल्डी बराड़ की कहानी 21वीं सदी के 'रिमोट-कंट्रोल अंडरवर्ल्ड' का सबसे खौफनाक और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "watermarkVariant": "badge",
+    "isPortrait": true,
+    "imageCredit": "Federal Bureau of Investigation (FBI)",
+    "imageLicense": "Public domain",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:FBI_most_wanted_SATINDERJEET_SINGH_picture.png"
   },
   {
     "id": "art-crime-013",
@@ -1979,10 +1984,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:35 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/dawood-ibrahim-kaskar.png",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "दाऊद इब्राहिम कास्कर (अमेरिकी ट्रेज़री विभाग — Public Domain)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: कांस्टेबल पिता की बेल्ट से पिटाई और 'बाशु दादा' की शरण",
@@ -2057,7 +2062,12 @@
     ],
     "body": [
       "भारतीय अंडरवर्ल्ड के इतिहास में जब भी जुर्म, सियासत, बॉलीवुड और आतंकवाद के सबसे खतरनाक गठजोड़ की बात होती है, तो सबसे ऊपर और सबसे काला नाम लिखा जाता है दाऊद इब्राहिम कास्कर। दक्षिण मुंबई के डोंगरी की संकरी गलियों में एक मामूली हेड कांस्टेबल के घर जन्मे इस शख्स ने न केवल भारत की आर्थिक राजधानी को अपनी उंगलियों पर नचाया, बल्कि 1993 के सीरियल बम धमाकों के बाद एक साधारण स्मगलर से बदलकर संयुक्त राष्ट्र (UN) और अमेरिका द्वारा घोषित 'ग्लोबल टेररिस्ट' बन गया। 25 मिलियन डॉलर (करीब 200 करोड़ रुपये) के अमेरिकी इनाम वाला यह भगोड़ा आज भी कराची के सुरक्षित ठिकानों से अपना अंतरराष्ट्रीय सिंडिकेट चला रहा है।"
-    ]
+    ],
+    "watermarkVariant": "badge",
+    "isPortrait": true,
+    "imageCredit": "United States Department of Treasury",
+    "imageLicense": "Public domain",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dawood_ibrahim.png"
   },
   {
     "id": "art-crime-025",
@@ -2161,10 +2171,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:33 IST",
     "readTime": "8 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/brijabhushan-sharan-singh.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "बृजभूषण शरण सिंह (आधिकारिक संसद प्रोफ़ाइल फ़ोटो — GODL-India)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: विश्नोहरपुर की मिट्टी, अखाड़ा और बड़े बेटे की आत्महत्या का दर्द",
@@ -2234,7 +2244,12 @@
       "(नोट: भारतीय राजनीति, अपराध इतिहास और मीडिया रिकॉर्ड्स में 'भूषण सिंह' नाम से सबसे चर्चित और प्रभावशाली बाहुबली चेहरा उत्तर प्रदेश के गोंडा-कैसरगंज-अयोध्या बेल्ट के दिग्गज नेता बृजभूषण शरण सिंह का है, जिन्हें उनके समर्थक 'नेताजी' या 'छोटे सरकार' कहकर बुलाते हैं।)",
       "उत्तर प्रदेश के अवध और पूर्वांचल क्षेत्र (गोंडा, अयोध्या, बलरामपुर, श्रावस्ती और बहराइच) की सियासत और बाहुबल के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने एक छात्र नेता और अखाड़े के पहलवान के रूप में शुरुआत कर न केवल 30 से अधिक शिक्षण संस्थानों का साम्राज्य खड़ा किया, बल्कि 6 बार लोकसभा सांसद बनकर देश की संसद तक का सफर तय किया—और दूसरी तरफ 38 से 40 संगीन आपराधिक मुकदमों, टाडा (TADA), गैंगस्टर एक्ट और महिला पहलवानों के यौन उत्पीड़न जैसे गंभीर आरोपों का सामना किया—तो सबसे ऊपर नाम उभरता है बृजभूषण शरण सिंह (Brij Bhushan Sharan Singh) का।",
       "8 जनवरी 1957 को गोंडा के विश्नोहरपुर में जन्म लेने से लेकर, 1980 के दशक में अयोध्या के साकेत पीजी कॉलेज में छात्र संघ अध्यक्ष बनने, 1992 के बाबरी मस्जिद विध्वंस और 1993 के मुंबई जेजे अस्पताल शूटआउट (दाऊद इब्राहिम गिरोह को पनाह देने के आरोप में TADA) में जेल जाने, 2022 में एक टीवी इंटरव्यू के दौरान खुलेआम \"मेरे हाथ से जीवन में एक हत्या हुई है\" कबूल करने, 2023 में जंतर-मंतर पर ओलंपिक पदक विजेता पहलवानों के विरोध प्रदर्शन से पूरे देश में सुर्खियां बटोरने और 2024 में टिकट कटने के बावजूद अपने छोटे बेटे करण भूषण सिंह को कैसरगंज से सांसद बनवाने तक—बृजभूषण शरण सिंह की कहानी 'खादी, अखाड़ा और बाहुबल' का सबसे विवादास्पद व अनकहा दस्तावेज है।"
-    ]
+    ],
+    "watermarkVariant": "badge",
+    "isPortrait": true,
+    "imageCredit": "sansad.in",
+    "imageLicense": "GODL-India",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Brij_Bhushan_Sharan_Singh.jpg"
   },
   {
     "id": "art-crime-027",
@@ -4329,10 +4344,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:09 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/osama-bin-laden.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "ओसामा बिन लादेन (आर्काइव फ़ोटो — Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: अरबपति साम्राज्य का वारिस",
@@ -4413,7 +4428,12 @@
     ],
     "body": [
       "21वीं सदी के वैश्विक भू-राजनीतिक परिदृश्य और आधुनिक सुरक्षा तंत्र को जिस एक शख्स ने सबसे गहराई से बदला, वह नाम है ओसामा बिन मोहम्मद बिन अवद बिन लादेन। अरबपति कारोबारी परिवार के ऐशो-आराम को छोड़कर अफगानिस्तान के बीहड़ पहाड़ों में पनाह लेने और 'अल-कायदा' के जरिए इतिहास के सबसे घातक आतंकी हमले को अंजाम देने वाला ओसामा दशकों तक दुनिया का 'मोस्ट वांटेड' चेहरा बना रहा।"
-    ]
+    ],
+    "watermarkVariant": "badge",
+    "isPortrait": true,
+    "imageCredit": "Hamid Mir",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Osama_bin_Laden_portrait.jpg"
   },
   {
     "id": "art-crime-051",
@@ -6338,10 +6358,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:48 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/charles-sobhraj.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "गोवा में चार्ल्स शोभराज से जुड़ी चर्चित प्रतिमा (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत जीवन: पहचान का संकट और भटकाव",
@@ -6406,7 +6426,12 @@
     ],
     "body": [
       "वैश्विक अपराध इतिहास में चार्ल्स शोभराज (हॉटचंद भावनानी गुरुमुख शोभराज) जैसा शातिर, बहुभाषी और मनोवैज्ञानिक जाल बुनने वाला सीरियल किलर शायद ही कोई दूसरा हुआ हो। 'द बिकिनी किलर' और 'द सर्पेंट' के नाम से कुख्यात शोभराज ने 1970 के दशक में एशिया के 'हिप्पी ट्रेल' पर पश्चिमी पर्यटकों को अपना शिकार बनाया। उसका पूरा जीवन जासूसी थ्रिलर, कूटनीतिक चालबाजियों, कई देशों की पुलिस को चकमा देने और कानून की खामियों का फायदा उठाने का जीता-जागता उदाहरण है।"
-    ]
+    ],
+    "watermarkVariant": "badge",
+    "isPortrait": true,
+    "imageCredit": "Frederick Noronha fredericknoronha1@gmail.com",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Charles_Sobhraj_statue_(cropped).jpg"
   },
   {
     "id": "art-crime-072",
@@ -6770,10 +6795,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:43 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/manya-surve.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मान्या सुर्वे (आर्काइव पुलिस रिकॉर्ड फ़ोटो — Public Domain)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "पारिवारिक व शैक्षणिक पृष्ठभूमि: कोंकण से कीर्ति कॉलेज का होनहार छात्र",
@@ -6851,7 +6876,12 @@
     ],
     "body": [
       "मुंबई अंडरवर्ल्ड के इतिहास में जब अपराध केवल अनपढ़ और गली-मोहल्लों के गुंडों तक सीमित माना जाता था, तब 1970 और 80 के दशक में एक ऐसा गैंगस्टर उभरा जिसने कॉलेज में 78% अंकों के साथ केमिस्ट्री में ग्रेजुएशन किया था। वह धाराप्रवाह अंग्रेजी बोलता था, अपराध की प्लानिंग वैज्ञानिक और रणनीतिक तरीके से करता था और उसने पठान गैंग व डी-कंपनी दोनों को खुली चुनौती दी थी। उसका नाम था मनोहर अर्जुन सुर्वे उर्फ 'मान्या सुर्वे'। मान्या का नाम भारतीय पुलिस प्रणाली के इतिहास में इसलिए भी दर्ज है क्योंकि वही वह गैंगस्टर था जिसके खात्मे के साथ मुंबई पुलिस के 'एनकाउंटर' युग की आधिकारिक शुरुआत हुई थी।"
-    ]
+    ],
+    "watermarkVariant": "badge",
+    "isPortrait": true,
+    "imageCredit": "Wikimedia Commons (Public Domain)",
+    "imageLicense": "Public domain",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Real_pic_of_Manya_Surve.jpg"
   },
   {
     "id": "art-crime-077",
@@ -6868,10 +6898,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:42 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/mukhtar-ansari.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुख्तार अंसारी (आर्काइव फ़ोटो — Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत जीवन और पारिवारिक विरासत का विरोधाभास",
@@ -6930,7 +6960,12 @@
     ],
     "body": [
       "उत्तर प्रदेश के राजनीतिक और आपराधिक इतिहास में मुख्तार अंसारी का नाम सत्ता, अपराध और सामाजिक विरोधाभासों का सबसे जटिल उदाहरण रहा है। एक अत्यंत प्रतिष्ठित और देशभक्त परिवार से ताल्लुक रखने के बावजूद, उन्होंने जिस रास्ते को चुना उसने पूर्वांचल को दशकों तक गैंगवार, ठेकेदारी की खूनी जंग और आतंक के साए में रखा।"
-    ]
+    ],
+    "watermarkVariant": "badge",
+    "isPortrait": true,
+    "imageCredit": "Cooljangra",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mukhtar_ansari_image.jpg"
   },
   {
     "id": "art-crime-078",
@@ -7802,10 +7837,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:32 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/ajay-ray.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "अजय राय (आर्काइव फ़ोटो — Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "पारिवारिक व व्यक्तिगत पृष्ठभूमि: काशी विद्यापीठ और छात्र राजनीति की शुरुआत",
@@ -7873,7 +7908,12 @@
     ],
     "body": [
       "पूर्वांचल के राजनीतिक और माफिया-द्वंद्व के इतिहास में वाराणसी की धरती केवल घाटों और मंदिरों का शहर नहीं रही, बल्कि 1980 और 90 के दशक में यह कोयला मंडी, रेलवे ठेकों और बाहुबलियों के खूनी टकराव का अखाड़ा भी बनी। इसी दौर की आग से निकलकर जो राजनेता राष्ट्रीय स्तर पर चर्चा का केंद्र बना, वह नाम है अजय राय। अपनी आंखों के सामने सगे बड़े भाई को गोलियों से छलनी होते देखने के बाद माफिया मुख्तार अंसारी के खिलाफ 32 वर्षों तक अदालत में डटकर खड़े रहने वाले, आरएसएस-एबीवीपी से सियासी पारी शुरू कर 5 बार विधायक बनने वाले और देश के सबसे हाई-प्रोफाइल लोकसभा मुकाबले (वाराणसी से पीएम नरेंद्र मोदी के खिलाफ) में लगातार ताल ठोकने वाले अजय राय की कहानी पूर्वांचल के संघर्ष, रसूख और सियासत का सबसे जीवंत आईना है।"
-    ]
+    ],
+    "watermarkVariant": "badge",
+    "isPortrait": true,
+    "imageCredit": "Ajit Anjum",
+    "imageLicense": "CC BY 3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ajay_Rai_Varanasi.jpg"
   },
   {
     "id": "art-crime-088",
@@ -7975,10 +8015,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:30 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/osho.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "ओशो (आर्काइव फ़ोटो — CC0, Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत जीवन: कुचवाड़ा के बागी बालक से दर्शनशास्त्र के प्रोफेसर तक",
@@ -8038,7 +8078,12 @@
     ],
     "body": [
       "20वीं सदी के सबसे विवादास्पद और क्रांतिकारी विचारकों में शुमार चंद्र मोहन जैन उर्फ 'ओशो' (पूर्व में भगवान श्री रजनीश) का जीवन आध्यात्म, बौद्धिक विद्रोह और वैश्विक विवादों का ऐसा अनूठा संगम रहा है, जिसने पूरब से लेकर पश्चिम तक हलचल मचा दी। पारंपरिक संतों के विपरीत उन्होंने धर्म, राजनीति, धन और कामुकता पर ऐसी बेबाक राय रखी जिसने तत्कालीन सत्ता प्रतिष्ठानों की नींव हिला दी।"
-    ]
+    ],
+    "watermarkVariant": "badge",
+    "isPortrait": true,
+    "imageCredit": "Sjakkelien Vollebregt",
+    "imageLicense": "CC0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Bhagwan_beweging_gekwetst_door_reclame-affiche_van_het_NRC_met_de_tekst_profeet,_Bestanddeelnr_933-0734-cropped.jpg"
   },
   {
     "id": "art-crime-090",
