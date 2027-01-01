@@ -46,7 +46,7 @@ export default function FlightsPage() {
   usePageMeta({
     title: 'फ्लाइट खोज व लाइव स्टेटस (घरेलू + अंतर्राष्ट्रीय)',
     description:
-      'रांची (IXR), दिल्ली (DEL), मुंबई (BOM), दुबई (DXB), सिंगापुर (SIN), लंदन (LHR) समेत घरेलू व अंतर्राष्ट्रीय उड़ानों की खोज और 30-सेकंड लाइव स्टेटस।',
+      'रांची (IXR), दिल्ली (DEL), मुंबई (BOM), दुबई (DXB), सिंगापुर (SIN), लंदन (LHR) समेत घरेलू व अंतर्राष्ट्रीय उड़ानों की खोज, लाइव किराया और स्मार्ट कैश।',
     canonicalPath: '/flights',
   });
 
@@ -61,9 +61,9 @@ export default function FlightsPage() {
 
   const [flights, setFlights] = useState([]);
   const [isLive, setIsLive] = useState(false);
+  const [isCached, setIsCached] = useState(false);
+  const [previewInfo, setPreviewInfo] = useState({ reason: null, upstreamStatus: null });
   const [loading, setLoading] = useState(false);
-  const [autoRefresh, setAutoRefresh] = useState(true);
-  const [countdown, setCountdown] = useState(30);
   const [lastUpdated, setLastUpdated] = useState(null);
   const [hasSearched, setHasSearched] = useState(false);
 
@@ -79,10 +79,12 @@ export default function FlightsPage() {
         adults: overrides.adults ?? adults,
         cabin: overrides.cabin ?? cabin,
       };
+      const forceRefresh = Boolean(overrides.refresh);
       setLoading(true);
       try {
-        const qs = new URLSearchParams(payload).toString();
-        const res = await fetch(`/api/flights?${qs}`);
+        const params = new URLSearchParams(payload);
+        if (forceRefresh) params.set('refresh', '1');
+        const res = await fetch(`/api/flights?${params.toString()}`);
         const contentType = res.headers.get('content-type') || '';
         if (!res.ok || !contentType.includes('application/json')) {
           throw new Error('Preview mode');
@@ -90,14 +92,20 @@ export default function FlightsPage() {
         const data = await res.json();
         setFlights(Array.isArray(data.flights) ? data.flights : []);
         setIsLive(Boolean(data.isLive));
+        setIsCached(Boolean(data.cached));
+        setPreviewInfo({
+          reason: data.reason || null,
+          upstreamStatus: data.upstreamStatus ?? null,
+        });
         setLastUpdated(new Date(data.updatedAt || Date.now()).toLocaleTimeString('hi-IN'));
       } catch {
         const fb = buildClientFallback(payload);
         setFlights(fb.flights);
         setIsLive(false);
+        setIsCached(false);
+        setPreviewInfo({ reason: 'network_error', upstreamStatus: null });
         setLastUpdated(new Date().toLocaleTimeString('hi-IN'));
       } finally {
-        setCountdown(30);
         setHasSearched(true);
         setLoading(false);
       }
@@ -105,27 +113,11 @@ export default function FlightsPage() {
     [tripType, scope, from, to, depDate, retDate, adults, cabin]
   );
 
-  // Initial load
+  // Initial load (uses 20-min server-side cache; no 30s auto-refresh to protect API quota)
   useEffect(() => {
-    fetchFlights();
+    fetchFlights({ refresh: false });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-
-  // 30-second live auto-refresh timer (pauses cleanly when tab is hidden)
-  useEffect(() => {
-    if (!autoRefresh || !hasSearched) return undefined;
-    const id = setInterval(() => {
-      if (document.hidden) return;
-      setCountdown((prev) => {
-        if (prev <= 1) {
-          fetchFlights();
-          return 30;
-        }
-        return prev - 1;
-      });
-    }, 1000);
-    return () => clearInterval(id);
-  }, [autoRefresh, hasSearched, fetchFlights]);
 
   const handleScopeChange = (nextScope) => {
     setScope(nextScope);
@@ -133,7 +125,7 @@ export default function FlightsPage() {
     const nextTo = nextScope === 'international' ? 'DXB' : 'DEL';
     setFrom(nextFrom);
     setTo(nextTo);
-    fetchFlights({ scope: nextScope, from: nextFrom, to: nextTo });
+    fetchFlights({ scope: nextScope, from: nextFrom, to: nextTo, refresh: false });
   };
 
   const handleSwap = () => {
@@ -178,7 +170,7 @@ export default function FlightsPage() {
                 फ्लाइट खोज व लाइव स्टेटस (घरेलू + अंतर्राष्ट्रीय)
               </h1>
               <p className="text-sm text-green-100 mt-1">
-                IXR (रांची), DEL, BOM, DXB, SIN, LHR समेत प्रमुख उड़ानें — हर 30 सेकंड में लाइव स्टेटस अपडेट।
+                IXR (रांची), DEL, BOM, DXB, SIN, LHR समेत प्रमुख उड़ानें — 20-मिनट स्मार्ट कैश व लाइव किराया।
               </p>
             </div>
             <span
@@ -355,7 +347,7 @@ export default function FlightsPage() {
 
             <button
               type="button"
-              onClick={() => fetchFlights()}
+              onClick={() => fetchFlights({ refresh: true })}
               disabled={loading}
               className={`h-[42px] px-5 rounded-lg bg-[#0D5C34] hover:bg-[#094728] text-white font-bold text-sm transition disabled:opacity-60 ${
                 tripType === 'oneway' ? 'lg:col-span-2' : ''
@@ -365,21 +357,15 @@ export default function FlightsPage() {
             </button>
           </div>
 
-          {/* 30-Second Auto-Refresh Bar */}
+          {/* Smart Cache & Manual Refresh Bar (no 30s auto-polling to protect API quota) */}
           <div className="pt-3 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3 text-xs text-gray-600">
             <div className="flex flex-wrap items-center gap-3">
-              <label className="inline-flex items-center gap-2 cursor-pointer font-bold text-[#111827]">
-                <input
-                  type="checkbox"
-                  checked={autoRefresh}
-                  onChange={(e) => setAutoRefresh(e.target.checked)}
-                  className="accent-[#0D5C34] w-4 h-4"
-                />
-                ऑटो-रिफ्रेश (हर 30 सेकंड)
-              </label>
-              {autoRefresh && (
-                <span className="px-2.5 py-0.5 rounded-full bg-green-50 text-[#0D5C34] font-bold num-tabular">
-                  अगला अपडेट: {countdown}s
+              <span className="px-2.5 py-0.5 rounded-full bg-green-50 text-[#0D5C34] font-bold">
+                20-मिनट स्मार्ट कैश सक्रिय (कोटा सुरक्षा)
+              </span>
+              {isCached && (
+                <span className="px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 font-semibold">
+                  कैश्ड परिणाम
                 </span>
               )}
               {lastUpdated && <span className="num-tabular">अंतिम अपडेट: {lastUpdated}</span>}
@@ -387,26 +373,49 @@ export default function FlightsPage() {
 
             <button
               type="button"
-              onClick={() => fetchFlights()}
+              onClick={() => fetchFlights({ refresh: true })}
               disabled={loading}
-              className="px-3 py-1.5 rounded-lg border border-gray-300 hover:bg-gray-100 font-bold text-[#111827] transition"
+              className="px-3 py-1.5 rounded-lg border border-gray-300 hover:bg-gray-100 font-bold text-[#111827] transition disabled:opacity-60"
             >
-              ↻ रिफ्रेश
+              {loading ? 'रिफ्रेश हो रहा है...' : '↻ रिफ्रेश'}
             </button>
           </div>
         </div>
 
-        {/* Preview Notice */}
+        {/* Preview Notice (shown only when API env vars are missing or upstream returns an error) */}
         {!isLive && (
           <div className="bg-amber-50 border border-amber-200 text-amber-900 rounded-lg px-4 py-2.5 text-xs">
-            <strong>सूचना (Preview Mode):</strong> अभी सांकेतिक किराया व उड़ान स्थिति दिखाई जा रही है। लाइव API डेटा के लिए Vercel Environment Variables में <code>FLIGHT_API_KEY</code> और <code>FLIGHT_API_HOST</code> जोड़ें। अंतिम किराये व बुकिंग हेतु एयरलाइन / Google Flights पर पुष्टि करें।
+            <strong>सूचना (Preview Mode):</strong>{' '}
+            {previewInfo.reason === 'upstream_error' && previewInfo.upstreamStatus ? (
+              <>
+                लाइव फ्लाइट API से अस्थायी त्रुटि (<code>HTTP {previewInfo.upstreamStatus}</code>) मिली है, इसलिए अभी सांकेतिक उड़ान डेटा दिखाया जा रहा है।
+              </>
+            ) : previewInfo.reason === 'network_error' ? (
+              <>लाइव फ्लाइट API अभी अनुपलब्ध है, इसलिए अभी सांकेतिक उड़ान डेटा दिखाया जा रहा है।</>
+            ) : (
+              <>
+                अभी सांकेतिक किराया व उड़ान स्थिति दिखाई जा रही है। लाइव API डेटा के लिए Vercel Environment Variables में <code>FLIGHT_API_KEY</code> और <code>FLIGHT_API_HOST</code> जोड़ें।
+              </>
+            )}{' '}
+            अंतिम किराये व बुकिंग हेतु एयरलाइन / Google Flights पर पुष्टि करें।
           </div>
         )}
 
         {/* Flight Result Cards */}
         <div className="space-y-4">
+          {isLive && hasSearched && !loading && flights.length === 0 && (
+            <div className="bg-white rounded-xl border border-gray-200 p-8 text-center text-sm text-gray-600">
+              इस रूट और तारीख पर कोई उड़ान नहीं मिली। कृपया दूसरी तारीख या एयरपोर्ट चुनें।
+            </div>
+          )}
+
           {flights.map((fl) => {
-            const isDelayed = fl.status === 'DELAYED';
+            const isAlert = fl.status === 'DELAYED' || fl.status === 'CANCELLED';
+            const fallbackBookUrl = `https://www.google.com/travel/flights?q=${encodeURIComponent(
+              tripType === 'roundtrip' && retDate
+                ? `Flights from ${fl.from || from} to ${fl.to || to} on ${depDate} returning ${retDate}`
+                : `Flights from ${fl.from || from} to ${fl.to || to} on ${depDate}`
+            )}`;
             return (
               <article
                 key={fl.id}
@@ -428,7 +437,7 @@ export default function FlightsPage() {
                     </div>
                     <span
                       className={`inline-block mt-1 text-[11px] font-extrabold px-2 py-0.5 rounded-full ${
-                        isDelayed
+                        isAlert
                           ? 'bg-red-50 text-[#D32F2F] border border-red-200'
                           : 'bg-[#0D5C34]/10 text-[#0D5C34] border border-[#0D5C34]/25'
                       }`}
@@ -442,7 +451,7 @@ export default function FlightsPage() {
                 <div className="flex items-center justify-between sm:justify-center gap-4 flex-1 num-tabular">
                   <div className="text-center">
                     <p className="text-xl font-extrabold text-[#111827]">{fl.depTime}</p>
-                    <p className="text-xs font-bold text-[#0D5C34]">{from}</p>
+                    <p className="text-xs font-bold text-[#0D5C34]">{fl.from || from}</p>
                   </div>
 
                   <div className="text-center px-3 min-w-[120px]">
@@ -456,7 +465,7 @@ export default function FlightsPage() {
 
                   <div className="text-center">
                     <p className="text-xl font-extrabold text-[#111827]">{fl.arrTime}</p>
-                    <p className="text-xs font-bold text-[#0D5C34]">{to}</p>
+                    <p className="text-xs font-bold text-[#0D5C34]">{fl.to || to}</p>
                   </div>
                 </div>
 
@@ -464,9 +473,11 @@ export default function FlightsPage() {
                 <div className="flex sm:flex-row lg:flex-col items-center lg:items-end justify-between gap-2 pt-3 lg:pt-0 border-t lg:border-t-0 border-gray-100 shrink-0">
                   <div className="text-left lg:text-right">
                     <p className="text-xl font-extrabold text-[#111827] num-tabular">
-                      ₹{Number(fl.fare).toLocaleString('en-IN')}
+                      {Number(fl.fare) > 0
+                        ? `₹${Number(fl.fare).toLocaleString('en-IN')}`
+                        : 'किराया जांचें'}
                     </p>
-                    {fl.seatsLeft <= 5 && (
+                    {fl.seatsLeft != null && fl.seatsLeft > 0 && fl.seatsLeft <= 5 && (
                       <p className="text-[11px] font-extrabold text-[#D32F2F] num-tabular">
                         केवल {fl.seatsLeft} सीटें बाकी
                       </p>
@@ -474,7 +485,7 @@ export default function FlightsPage() {
                   </div>
 
                   <a
-                    href={fl.bookingUrl}
+                    href={fl.bookingUrl || fallbackBookUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-brand-breaking hover:bg-brand-breaking-dark text-white text-sm font-bold transition whitespace-nowrap"
