@@ -112,3 +112,16 @@ Used strictly as **labeled symbolic editorial photos** (*"प्रतीका�
 | `pakistan-gcc-saudi-fta-deal-2027` | `/images/world/pakistan-gcc-saudi-fta-deal-2027.jpg` | `CC BY-SA 4.0` | Unknown photographer; Saudi Press Agency (SPA) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Riyadh_skyline_illuminated_in_green_for_Saudi_National_Day_(2026).jpg) | 305 KB |
 
 - Note: The 5th requested story (*Pakistan New Year 2027 & petrol*) was not attached or present in `/Users/shankey/Downloads/` and has not been added yet.
+
+## 9. Landmark Scams & Serial Cases (12 Stories)
+
+| Story Slug | Image File | License | Credit | Source | Size |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| `2g-spectrum-scam-2008` | `/images/crime/2g-spectrum-scam-2008.jpg` | `CC0` | W.carter | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sunset_behind_a_telecom_tower.jpg) | 122 KB |
+| `isro-espionage-case-1994` | `/images/crime/isro-espionage-case-1994.jpg` | `CC BY-SA 4.0` | Gomathi Jayasankar | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rocket_wings.jpg) | 203 KB |
+| `coal-gate-scam-2012` | `/images/crime/coal-gate-scam-2012.jpg` | `CC BY 2.0` | Photographer: Unknown | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aerial_Cableway,_Maramarua_Open_Cast_Coal_Mine,_1966.jpg) | 173 KB |
+| `joshi-abhyankar-serial-murder-pune` | `/images/crime/joshi-abhyankar-serial-murder-pune.jpg` | `CC BY-SA 2.0` | Ramakrishna Reddy y | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shaniwar_Wada_fort,_Pune.jpg) | 269 KB |
+| `nirav-modi-vijay-mallya-bank-scams` | `/images/crime/nirav-modi-vijay-mallya-bank-scams.jpg` | `CC BY-SA 3.0` | Dimitri Hon | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:City_of_London_skyline_1.jpg) | 234 KB |
+| `bofors-scandal-1987` | `/images/crime/bofors-scandal-1987.jpg` | `CC BY-SA 3.0` | Husainr4444 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ArmyExhibition_Apogee_2011.jpg) | 88 KB |
+
+- Reused existing verified site photos for: `fodder-scam-bihar-1996` (`bihar.jpg`), `charles-sobhraj-bikini-killer-full-story` (`charles-sobhraj.jpg`), `nagarwala-case-1971` (`story_budget.jpg`), `raman-raghav-serial-killer-mumbai` (`mumbai_night.jpg`), `cyanide-mallika-kempamma-full-story` (`court_law.jpg`), `harshad-mehta-stock-market-scam-1992` (`1993-mumbai-serial-blast.jpg`).
