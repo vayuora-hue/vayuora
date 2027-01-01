@@ -1,5 +1,29 @@
 {
+  "functions": {
+    "api/route-guard.js": {
+      "includeFiles": "{dist/index.html,src/data/constituencies.json,src/data/crimeStories.json,src/data/worldStories.json,src/data/articles.js}"
+    },
+    "api/sitemap.js": {
+      "includeFiles": "{src/data/sitemapManifest.json,src/data/constituencies.json,src/data/crimeStories.json,src/data/worldStories.json,src/data/articles.js}"
+    }
+  },
   "rewrites": [
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/sitemap"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/api/robots"
+    },
+    {
+      "source": "/elections/:slug",
+      "destination": "/api/route-guard?type=election&slug=:slug"
+    },
+    {
+      "source": "/article/:slug",
+      "destination": "/api/route-guard?type=article&slug=:slug"
+    },
     {
       "source": "/((?!api/).*)",
       "destination": "/index.html"

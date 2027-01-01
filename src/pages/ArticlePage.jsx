@@ -16,22 +16,38 @@ import { usePageMeta } from '../utils/seo';
 import AdSlot from '../components/AdSlot';
 import NewsCard from '../components/NewsCard';
 import PhotoWatermark from '../components/PhotoWatermark';
+import NotFoundView from '../components/NotFoundView';
 
 export default function ArticlePage({ forcedSlug }) {
   const { slug: routeSlug } = useParams();
   const slug = forcedSlug || routeSlug;
   const [copied, setCopied] = useState(false);
 
-  const article = ARTICLES.find((a) => a.slug === slug) || ARTICLES[0];
-  const related = ARTICLES.filter((a) => a.slug !== article.slug).slice(0, 4);
-  const trending = ARTICLES.filter((a) => a.isTrending);
+  const article = ARTICLES.find((a) => a.slug === slug) || null;
 
   usePageMeta({
-    title: article.metaTitle || article.title,
-    description: article.metaDescription || article.summary,
-    keywords: article.keywords,
-    canonicalPath: article.canonicalPath || `/article/${article.slug}`,
+    title: article ? article.metaTitle || article.title : '404 — लेख नहीं मिला',
+    description: article
+      ? article.metaDescription || article.summary
+      : 'यह लेख उपलब्ध नहीं है या हटा दिया गया है।',
+    keywords: article?.keywords,
+    canonicalPath: article ? article.canonicalPath || `/article/${article.slug}` : '',
+    noindex: !article,
   });
+
+  if (!article) {
+    return (
+      <NotFoundView
+        title="लेख नहीं मिला"
+        message="क्षमा करें, आप जिस समाचार या विशेष रिपोर्ट को खोज रहे हैं वह उपलब्ध नहीं है या हटा दी गई है।"
+        backTo="/"
+        backLabel="होम पेज पर जाएं"
+      />
+    );
+  }
+
+  const related = ARTICLES.filter((a) => a.slug !== article.slug).slice(0, 4);
+  const trending = ARTICLES.filter((a) => a.isTrending);
 
   const shareUrl =
     typeof window !== 'undefined'

@@ -100,6 +100,7 @@ export default function AdminMlaImportPage({ user }) {
     title: 'MLA .docx Importer — Vayuora Admin',
     description: 'Upload .docx MLA records, map fields, review diffs, and commit constituencies.json to GitHub.',
     canonicalPath: '/admin/mla-import',
+    noindex: true,
   });
 
   const [dragActive, setDragActive] = useState(false);

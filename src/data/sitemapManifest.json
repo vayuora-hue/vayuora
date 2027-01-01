@@ -1,0 +1,2094 @@
+{
+  "generatedAt": "2027-01-01T13:47:27.015Z",
+  "siteUrl": "https://www.vayuora.com",
+  "mode": "offline-data-check",
+  "checkedBaseUrl": null,
+  "totalCandidates": 284,
+  "verifiedCount": 284,
+  "skippedNotFoundCount": 0,
+  "skippedForbiddenCount": 0,
+  "transientErrorCount": 0,
+  "urls": [
+    {
+      "path": "/",
+      "url": "https://www.vayuora.com/",
+      "type": "home",
+      "changefreq": "hourly",
+      "priority": "1.0"
+    },
+    {
+      "path": "/national",
+      "url": "https://www.vayuora.com/national",
+      "type": "category",
+      "changefreq": "hourly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/international",
+      "url": "https://www.vayuora.com/international",
+      "type": "category",
+      "changefreq": "hourly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/politics",
+      "url": "https://www.vayuora.com/politics",
+      "type": "category",
+      "changefreq": "hourly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/crime",
+      "url": "https://www.vayuora.com/crime",
+      "type": "category",
+      "changefreq": "hourly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/sports",
+      "url": "https://www.vayuora.com/sports",
+      "type": "category",
+      "changefreq": "hourly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/entertainment",
+      "url": "https://www.vayuora.com/entertainment",
+      "type": "category",
+      "changefreq": "daily",
+      "priority": "0.7"
+    },
+    {
+      "path": "/social",
+      "url": "https://www.vayuora.com/social",
+      "type": "category",
+      "changefreq": "daily",
+      "priority": "0.7"
+    },
+    {
+      "path": "/elections",
+      "url": "https://www.vayuora.com/elections",
+      "type": "hub",
+      "changefreq": "daily",
+      "priority": "0.9"
+    },
+    {
+      "path": "/markets",
+      "url": "https://www.vayuora.com/markets",
+      "type": "hub",
+      "changefreq": "hourly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/states",
+      "url": "https://www.vayuora.com/states",
+      "type": "hub",
+      "changefreq": "daily",
+      "priority": "0.8"
+    },
+    {
+      "path": "/rashifal/2027",
+      "url": "https://www.vayuora.com/rashifal/2027",
+      "type": "hub",
+      "changefreq": "weekly",
+      "priority": "0.7"
+    },
+    {
+      "path": "/panchang",
+      "url": "https://www.vayuora.com/panchang",
+      "type": "hub",
+      "changefreq": "daily",
+      "priority": "0.7"
+    },
+    {
+      "path": "/railway",
+      "url": "https://www.vayuora.com/railway",
+      "type": "utility",
+      "changefreq": "daily",
+      "priority": "0.8"
+    },
+    {
+      "path": "/railways",
+      "url": "https://www.vayuora.com/railways",
+      "type": "utility",
+      "changefreq": "daily",
+      "priority": "0.7"
+    },
+    {
+      "path": "/flights",
+      "url": "https://www.vayuora.com/flights",
+      "type": "utility",
+      "changefreq": "daily",
+      "priority": "0.8"
+    },
+    {
+      "path": "/top-100",
+      "url": "https://www.vayuora.com/top-100",
+      "type": "roundup",
+      "changefreq": "daily",
+      "priority": "0.8"
+    },
+    {
+      "path": "/about",
+      "url": "https://www.vayuora.com/about",
+      "type": "legal",
+      "changefreq": "monthly",
+      "priority": "0.5"
+    },
+    {
+      "path": "/editorial-policy",
+      "url": "https://www.vayuora.com/editorial-policy",
+      "type": "legal",
+      "changefreq": "monthly",
+      "priority": "0.5"
+    },
+    {
+      "path": "/privacy-policy",
+      "url": "https://www.vayuora.com/privacy-policy",
+      "type": "legal",
+      "changefreq": "monthly",
+      "priority": "0.4"
+    },
+    {
+      "path": "/article/ranchi-law-order-and-census-2027-phase-2",
+      "url": "https://www.vayuora.com/article/ranchi-law-order-and-census-2027-phase-2",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/states/bihar/55-ias-promotion-new-universities-recruitment-policy-2027",
+      "url": "https://www.vayuora.com/states/bihar/55-ias-promotion-new-universities-recruitment-policy-2027",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/states/uttar-pradesh/up-election-2027-border-security-youth-agenda-cold-wave",
+      "url": "https://www.vayuora.com/states/uttar-pradesh/up-election-2027-border-security-youth-agenda-cold-wave",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/states/uttarakhand/uttarakhand-2027-development-winter-tourism-migration-safety",
+      "url": "https://www.vayuora.com/states/uttarakhand/uttarakhand-2027-development-winter-tourism-migration-safety",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/states/himachal-pradesh/himachal-2027-winter-tourism-horticulture-green-energy",
+      "url": "https://www.vayuora.com/states/himachal-pradesh/himachal-2027-winter-tourism-horticulture-green-energy",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/states/punjab/punjab-2027-census-phase-2-agriculture-industry-roadmap",
+      "url": "https://www.vayuora.com/states/punjab/punjab-2027-census-phase-2-agriculture-industry-roadmap",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/states/telangana/telangana-2027-hyderabad-tech-ai-urban-infra-agriculture",
+      "url": "https://www.vayuora.com/states/telangana/telangana-2027-hyderabad-tech-ai-urban-infra-agriculture",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/states/karnataka/karnataka-2027-drought-relief-bengaluru-ai-security-power-deal",
+      "url": "https://www.vayuora.com/states/karnataka/karnataka-2027-drought-relief-bengaluru-ai-security-power-deal",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/cities/dehradun/rashtrapati-udyan-opens-new-year-traffic-plan-2027",
+      "url": "https://www.vayuora.com/cities/dehradun/rashtrapati-udyan-opens-new-year-traffic-plan-2027",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/cities/rishikesh/ram-jhula-reopening-new-year-traffic-plan-zero-zone-2027",
+      "url": "https://www.vayuora.com/cities/rishikesh/ram-jhula-reopening-new-year-traffic-plan-zero-zone-2027",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/cities/hubballi/hubballi-2027-bagban-jamaat-ban-policing-drought-relief",
+      "url": "https://www.vayuora.com/cities/hubballi/hubballi-2027-bagban-jamaat-ban-policing-drought-relief",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/cities/hyderabad/old-city-metro-construction-2027-real-estate-boost",
+      "url": "https://www.vayuora.com/cities/hyderabad/old-city-metro-construction-2027-real-estate-boost",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/cities/kiriburu/kiriburu-jharkhand-2027-mahaulgulan-delimitation-census-phase-2",
+      "url": "https://www.vayuora.com/cities/kiriburu/kiriburu-jharkhand-2027-mahaulgulan-delimitation-census-phase-2",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/cities/siwan/siwan-bihar-2027-ias-promotion-universities-recruitment-rules",
+      "url": "https://www.vayuora.com/cities/siwan/siwan-bihar-2027-ias-promotion-universities-recruitment-rules",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/international/nepal/nepal-2027-india-border-security-tourism-energy-relations",
+      "url": "https://www.vayuora.com/international/nepal/nepal-2027-india-border-security-tourism-energy-relations",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/international/nepal/hetauda-padampokhari-2027-development-connectivity-report",
+      "url": "https://www.vayuora.com/international/nepal/hetauda-padampokhari-2027-development-connectivity-report",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/international/nepal/kathmandu-2027-pashupatinath-heritage-tourism-traffic-report",
+      "url": "https://www.vayuora.com/international/nepal/kathmandu-2027-pashupatinath-heritage-tourism-traffic-report",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/international/japan/japan-2027-ai-robotics-demographics-india-partnership",
+      "url": "https://www.vayuora.com/international/japan/japan-2027-ai-robotics-demographics-india-partnership",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/business-tech/new-jersey-deloitte-moodys-infosys-2027-report",
+      "url": "https://www.vayuora.com/business-tech/new-jersey-deloitte-moodys-infosys-2027-report",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/digital-road-irrigation-audit-bill-403-constituencies",
+      "url": "https://www.vayuora.com/article/digital-road-irrigation-audit-bill-403-constituencies",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ranchi-smart-city-ring-road-phase-3-tender",
+      "url": "https://www.vayuora.com/article/ranchi-smart-city-ring-road-phase-3-tender",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/dhanbad-coal-belt-solar-microgrid-launch",
+      "url": "https://www.vayuora.com/article/dhanbad-coal-belt-solar-microgrid-launch",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/vande-bharat-sleeper-trains-eastern-india-schedule",
+      "url": "https://www.vayuora.com/article/vande-bharat-sleeper-trains-eastern-india-schedule",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ranji-trophy-jharkhand-312-4-day-one",
+      "url": "https://www.vayuora.com/article/ranji-trophy-jharkhand-312-4-day-one",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ranchi-varanasi-economic-corridor-6-lane-approval",
+      "url": "https://www.vayuora.com/article/ranchi-varanasi-economic-corridor-6-lane-approval",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/rabi-crop-procurement-digital-token-48-hour-payment",
+      "url": "https://www.vayuora.com/article/rabi-crop-procurement-digital-token-48-hour-payment",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/metro-phase-2-expansion-charbagh-basantkunj-corridor",
+      "url": "https://www.vayuora.com/article/metro-phase-2-expansion-charbagh-basantkunj-corridor",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/bhu-ranchi-university-data-science-hindi-journalism-center",
+      "url": "https://www.vayuora.com/article/bhu-ranchi-university-data-science-hindi-journalism-center",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/jamshedpur-electronics-manufacturing-cluster-18000-jobs",
+      "url": "https://www.vayuora.com/article/jamshedpur-electronics-manufacturing-cluster-18000-jobs",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/up-bihar-voter-list-revision-14-lakh-youth-voters",
+      "url": "https://www.vayuora.com/article/up-bihar-voter-list-revision-14-lakh-youth-voters",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/bokaro-steel-plant-modernization-4200-crore-investment",
+      "url": "https://www.vayuora.com/article/bokaro-steel-plant-modernization-4200-crore-investment",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/up-wheat-procurement-msp-payment-record-increase",
+      "url": "https://www.vayuora.com/article/up-wheat-procurement-msp-payment-record-increase",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/regional-hindi-cinema-jharkhand-film-policy-new-subsidy",
+      "url": "https://www.vayuora.com/article/regional-hindi-cinema-jharkhand-film-policy-new-subsidy",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/global-clean-energy-summit-india-solar-alliance-agreement",
+      "url": "https://www.vayuora.com/article/global-clean-energy-summit-india-solar-alliance-agreement",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ranchi-cyber-crime-helpline-1930-recovery-record",
+      "url": "https://www.vayuora.com/article/ranchi-cyber-crime-helpline-1930-recovery-record",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/womens-hockey-india-league-ranchi-hosting-prep",
+      "url": "https://www.vayuora.com/article/womens-hockey-india-league-ranchi-hosting-prep",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ott-winter-releases-hindi-thriller-drama-list",
+      "url": "https://www.vayuora.com/article/ott-winter-releases-hindi-thriller-drama-list",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/viral-story-jamshedpur-teacher-mobile-library-bicycle",
+      "url": "https://www.vayuora.com/article/viral-story-jamshedpur-teacher-mobile-library-bicycle",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/amanadip-singh-urf-happy-deora",
+      "url": "https://www.vayuora.com/article/amanadip-singh-urf-happy-deora",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/kulaprit-singh-urf-neeta-deol",
+      "url": "https://www.vayuora.com/article/kulaprit-singh-urf-neeta-deol",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/guramit-singh-man-urf-kala-dhanaula",
+      "url": "https://www.vayuora.com/article/guramit-singh-man-urf-kala-dhanaula",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/daku-man-singh",
+      "url": "https://www.vayuora.com/article/daku-man-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/dilip-singh-urf-bade-sarkar",
+      "url": "https://www.vayuora.com/article/dilip-singh-urf-bade-sarkar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/nikkit-sema-urf-niki-sumi",
+      "url": "https://www.vayuora.com/article/nikkit-sema-urf-niki-sumi",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/manish-singh-urf-sonu",
+      "url": "https://www.vayuora.com/article/manish-singh-urf-sonu",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/mithilesh-shrivastav-urf-natwarlal",
+      "url": "https://www.vayuora.com/article/mithilesh-shrivastav-urf-natwarlal",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sheela-rathore-alias-mami",
+      "url": "https://www.vayuora.com/article/sheela-rathore-alias-mami",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/shri-prakash-shukla",
+      "url": "https://www.vayuora.com/article/shri-prakash-shukla",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/satindarajit-singh-urf-goldi-brar",
+      "url": "https://www.vayuora.com/article/satindarajit-singh-urf-goldi-brar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/harajindar-singh-bhullar-urf-vikki-gaundar",
+      "url": "https://www.vayuora.com/article/harajindar-singh-bhullar-urf-vikki-gaundar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/harish-urf-harish-khanavar",
+      "url": "https://www.vayuora.com/article/harish-urf-harish-khanavar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/arif-abubakar-shaikh",
+      "url": "https://www.vayuora.com/article/arif-abubakar-shaikh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/jayapal-singh-bhullar",
+      "url": "https://www.vayuora.com/article/jayapal-singh-bhullar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/junaid-akaram-malik",
+      "url": "https://www.vayuora.com/article/junaid-akaram-malik",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/prem-prakash-singh",
+      "url": "https://www.vayuora.com/article/prem-prakash-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/rubina-siraj-saiyad",
+      "url": "https://www.vayuora.com/article/rubina-siraj-saiyad",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/lakhabir-singh-sandhu",
+      "url": "https://www.vayuora.com/article/lakhabir-singh-sandhu",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/vakil-ahamad",
+      "url": "https://www.vayuora.com/article/vakil-ahamad",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/shashikala-ramesh-patanakar",
+      "url": "https://www.vayuora.com/article/shashikala-ramesh-patanakar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/jaranail-singh-bhindaranvale",
+      "url": "https://www.vayuora.com/article/jaranail-singh-bhindaranvale",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/dawood-ibrahim-kaskar",
+      "url": "https://www.vayuora.com/article/dawood-ibrahim-kaskar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/nirbhay-singh-gurjar",
+      "url": "https://www.vayuora.com/article/nirbhay-singh-gurjar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/brijabhushan-sharan-singh",
+      "url": "https://www.vayuora.com/article/brijabhushan-sharan-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/bhupat-singh-chauhan",
+      "url": "https://www.vayuora.com/article/bhupat-singh-chauhan",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/maulana-masud-ajahar",
+      "url": "https://www.vayuora.com/article/maulana-masud-ajahar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/vishnu-bala-patil",
+      "url": "https://www.vayuora.com/article/vishnu-bala-patil",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/virendr-singh-basoya",
+      "url": "https://www.vayuora.com/article/virendr-singh-basoya",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/shabbir-ibrahim-kaskar",
+      "url": "https://www.vayuora.com/article/shabbir-ibrahim-kaskar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sher-singh-rana",
+      "url": "https://www.vayuora.com/article/sher-singh-rana",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/santokhaben-saramanabhaee-jadeja",
+      "url": "https://www.vayuora.com/article/santokhaben-saramanabhaee-jadeja",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/alamzeb-afridi",
+      "url": "https://www.vayuora.com/article/alamzeb-afridi",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/indradev-singh",
+      "url": "https://www.vayuora.com/article/indradev-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/kapil-sangavan",
+      "url": "https://www.vayuora.com/article/kapil-sangavan",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/gulam-saravar",
+      "url": "https://www.vayuora.com/article/gulam-saravar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/jayaprakash-yadav",
+      "url": "https://www.vayuora.com/article/jayaprakash-yadav",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/jasavindar-singh",
+      "url": "https://www.vayuora.com/article/jasavindar-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/rajesh-bavaniya",
+      "url": "https://www.vayuora.com/article/rajesh-bavaniya",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/vijay-singh",
+      "url": "https://www.vayuora.com/article/vijay-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sanovar-dhillon",
+      "url": "https://www.vayuora.com/article/sanovar-dhillon",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sijar-artizu",
+      "url": "https://www.vayuora.com/article/sijar-artizu",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sumit-singh",
+      "url": "https://www.vayuora.com/article/sumit-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ataurrahaman-urf-babu-urf-sikandar",
+      "url": "https://www.vayuora.com/article/ataurrahaman-urf-babu-urf-sikandar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/atul-urf-mota",
+      "url": "https://www.vayuora.com/article/atul-urf-mota",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/anil-dujana",
+      "url": "https://www.vayuora.com/article/anil-dujana",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/iliyas-kashmiri",
+      "url": "https://www.vayuora.com/article/iliyas-kashmiri",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/iliyas-bachakana",
+      "url": "https://www.vayuora.com/article/iliyas-bachakana",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/osama-bin-laden",
+      "url": "https://www.vayuora.com/article/osama-bin-laden",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/karim-lala",
+      "url": "https://www.vayuora.com/article/karim-lala",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/chhota-rajan",
+      "url": "https://www.vayuora.com/article/chhota-rajan",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/niraj-bavana",
+      "url": "https://www.vayuora.com/article/niraj-bavana",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/paramabir-singh",
+      "url": "https://www.vayuora.com/article/paramabir-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/phoolan-devi",
+      "url": "https://www.vayuora.com/article/phoolan-devi",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/vikas-dube",
+      "url": "https://www.vayuora.com/article/vikas-dube",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sandip-urf-kala-jatheri",
+      "url": "https://www.vayuora.com/article/sandip-urf-kala-jatheri",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sandip-thapa",
+      "url": "https://www.vayuora.com/article/sandip-thapa",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sabha-yadav",
+      "url": "https://www.vayuora.com/article/sabha-yadav",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sunil-pande",
+      "url": "https://www.vayuora.com/article/sunil-pande",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/hamaja-bendelaj",
+      "url": "https://www.vayuora.com/article/hamaja-bendelaj",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/anuradha-chaudhari",
+      "url": "https://www.vayuora.com/article/anuradha-chaudhari",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/badan-singh-baddo",
+      "url": "https://www.vayuora.com/article/badan-singh-baddo",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/munna-mishra",
+      "url": "https://www.vayuora.com/article/munna-mishra",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sher-singh-rana-full-story",
+      "url": "https://www.vayuora.com/article/sher-singh-rana-full-story",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/anil-manju",
+      "url": "https://www.vayuora.com/article/anil-manju",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/anis-ibrahim",
+      "url": "https://www.vayuora.com/article/anis-ibrahim",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/abu-bakar",
+      "url": "https://www.vayuora.com/article/abu-bakar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/aajad-ali",
+      "url": "https://www.vayuora.com/article/aajad-ali",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/aashish-yadav",
+      "url": "https://www.vayuora.com/article/aashish-yadav",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/charles-sobhraj",
+      "url": "https://www.vayuora.com/article/charles-sobhraj",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/dimpi-chandabhan",
+      "url": "https://www.vayuora.com/article/dimpi-chandabhan",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/tahsildar-singh",
+      "url": "https://www.vayuora.com/article/tahsildar-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/paramendr-yadav",
+      "url": "https://www.vayuora.com/article/paramendr-yadav",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/brahmeshvar-mukhiya",
+      "url": "https://www.vayuora.com/article/brahmeshvar-mukhiya",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/manya-surve",
+      "url": "https://www.vayuora.com/article/manya-surve",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/mukhtar-ansari",
+      "url": "https://www.vayuora.com/article/mukhtar-ansari",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/mohammad-shahabuddin",
+      "url": "https://www.vayuora.com/article/mohammad-shahabuddin",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/rajesh-kamariya",
+      "url": "https://www.vayuora.com/article/rajesh-kamariya",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/lawrence-bishnoi",
+      "url": "https://www.vayuora.com/article/lawrence-bishnoi",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/shayara-begam",
+      "url": "https://www.vayuora.com/article/shayara-begam",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sandip-dange",
+      "url": "https://www.vayuora.com/article/sandip-dange",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sukkha-kahalavan",
+      "url": "https://www.vayuora.com/article/sukkha-kahalavan",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/sonu-panjaban",
+      "url": "https://www.vayuora.com/article/sonu-panjaban",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/hasina-parakar",
+      "url": "https://www.vayuora.com/article/hasina-parakar",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/haji-mastan",
+      "url": "https://www.vayuora.com/article/haji-mastan",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ajay-ray",
+      "url": "https://www.vayuora.com/article/ajay-ray",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ishak-and-irfan",
+      "url": "https://www.vayuora.com/article/ishak-and-irfan",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/osho",
+      "url": "https://www.vayuora.com/article/osho",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ke-di-kempamma-urf-sayanaid-mallika",
+      "url": "https://www.vayuora.com/article/ke-di-kempamma-urf-sayanaid-mallika",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/jitender-gogi-kala-jatheri-syndicate",
+      "url": "https://www.vayuora.com/article/jitender-gogi-kala-jatheri-syndicate",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/chhota-shakeel",
+      "url": "https://www.vayuora.com/article/chhota-shakeel",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/jenabaee-daruvali",
+      "url": "https://www.vayuora.com/article/jenabaee-daruvali",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/dr-mohammad-shahabuddin-full-story",
+      "url": "https://www.vayuora.com/article/dr-mohammad-shahabuddin-full-story",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/bela-auti",
+      "url": "https://www.vayuora.com/article/bela-auti",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ranga-billa",
+      "url": "https://www.vayuora.com/article/ranga-billa",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/veerappan",
+      "url": "https://www.vayuora.com/article/veerappan",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/shakila",
+      "url": "https://www.vayuora.com/article/shakila",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/shaharukh",
+      "url": "https://www.vayuora.com/article/shaharukh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/surajabhan-singh",
+      "url": "https://www.vayuora.com/article/surajabhan-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/anant-singh",
+      "url": "https://www.vayuora.com/article/anant-singh",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/mukhiya-saiyad-salahuddin",
+      "url": "https://www.vayuora.com/article/mukhiya-saiyad-salahuddin",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/shahabuddin-son-osama-siwan-politics",
+      "url": "https://www.vayuora.com/article/shahabuddin-son-osama-siwan-politics",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/ataurrahaman",
+      "url": "https://www.vayuora.com/article/ataurrahaman",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/basiran",
+      "url": "https://www.vayuora.com/article/basiran",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/tahsildar-singh-chambal-full-story",
+      "url": "https://www.vayuora.com/article/tahsildar-singh-chambal-full-story",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/1993-mumbai-serial-blast",
+      "url": "https://www.vayuora.com/article/1993-mumbai-serial-blast",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/26-11-mumbai-taj-attack",
+      "url": "https://www.vayuora.com/article/26-11-mumbai-taj-attack",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/aarushi-hemraj-case",
+      "url": "https://www.vayuora.com/article/aarushi-hemraj-case",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/chambal-valley-ravines",
+      "url": "https://www.vayuora.com/article/chambal-valley-ravines",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/tandoor-kand-naina-sahni-case",
+      "url": "https://www.vayuora.com/article/tandoor-kand-naina-sahni-case",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/telgi-stamp-paper-scam",
+      "url": "https://www.vayuora.com/article/telgi-stamp-paper-scam",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/nithari-case-noida",
+      "url": "https://www.vayuora.com/article/nithari-case-noida",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/nirbhaya-case-2012",
+      "url": "https://www.vayuora.com/article/nirbhaya-case-2012",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/purulia-arms-drop-1995",
+      "url": "https://www.vayuora.com/article/purulia-arms-drop-1995",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/bundelkhand-crime-history",
+      "url": "https://www.vayuora.com/article/bundelkhand-crime-history",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/burari-deaths-case-2018",
+      "url": "https://www.vayuora.com/article/burari-deaths-case-2018",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/bhopal-gas-tragedy-1984",
+      "url": "https://www.vayuora.com/article/bhopal-gas-tragedy-1984",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/2g-spectrum-scam-2008",
+      "url": "https://www.vayuora.com/article/2g-spectrum-scam-2008",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/isro-espionage-case-1994",
+      "url": "https://www.vayuora.com/article/isro-espionage-case-1994",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/coal-gate-scam-2012",
+      "url": "https://www.vayuora.com/article/coal-gate-scam-2012",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/fodder-scam-bihar-1996",
+      "url": "https://www.vayuora.com/article/fodder-scam-bihar-1996",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/charles-sobhraj-bikini-killer-full-story",
+      "url": "https://www.vayuora.com/article/charles-sobhraj-bikini-killer-full-story",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/joshi-abhyankar-serial-murder-pune",
+      "url": "https://www.vayuora.com/article/joshi-abhyankar-serial-murder-pune",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/nagarwala-case-1971",
+      "url": "https://www.vayuora.com/article/nagarwala-case-1971",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/nirav-modi-vijay-mallya-bank-scams",
+      "url": "https://www.vayuora.com/article/nirav-modi-vijay-mallya-bank-scams",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/bofors-scandal-1987",
+      "url": "https://www.vayuora.com/article/bofors-scandal-1987",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/raman-raghav-serial-killer-mumbai",
+      "url": "https://www.vayuora.com/article/raman-raghav-serial-killer-mumbai",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/cyanide-mallika-kempamma-full-story",
+      "url": "https://www.vayuora.com/article/cyanide-mallika-kempamma-full-story",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/harshad-mehta-stock-market-scam-1992",
+      "url": "https://www.vayuora.com/article/harshad-mehta-stock-market-scam-1992",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/pakistan-reko-diq-balochistan-security-2027",
+      "url": "https://www.vayuora.com/article/pakistan-reko-diq-balochistan-security-2027",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/pakistan-afghanistan-163-strikes-durand-line-2027",
+      "url": "https://www.vayuora.com/article/pakistan-afghanistan-163-strikes-durand-line-2027",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/pakistan-economy-inflation-kse100-2027",
+      "url": "https://www.vayuora.com/article/pakistan-economy-inflation-kse100-2027",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/article/pakistan-gcc-saudi-fta-deal-2027",
+      "url": "https://www.vayuora.com/article/pakistan-gcc-saudi-fta-deal-2027",
+      "type": "article",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/elections/ac-56",
+      "url": "https://www.vayuora.com/elections/ac-56",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-57",
+      "url": "https://www.vayuora.com/elections/ac-57",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-58",
+      "url": "https://www.vayuora.com/elections/ac-58",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-59",
+      "url": "https://www.vayuora.com/elections/ac-59",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-60",
+      "url": "https://www.vayuora.com/elections/ac-60",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-61",
+      "url": "https://www.vayuora.com/elections/ac-61",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-62",
+      "url": "https://www.vayuora.com/elections/ac-62",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-63",
+      "url": "https://www.vayuora.com/elections/ac-63",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-64",
+      "url": "https://www.vayuora.com/elections/ac-64",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-65",
+      "url": "https://www.vayuora.com/elections/ac-65",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-66",
+      "url": "https://www.vayuora.com/elections/ac-66",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-67",
+      "url": "https://www.vayuora.com/elections/ac-67",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-68",
+      "url": "https://www.vayuora.com/elections/ac-68",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-69",
+      "url": "https://www.vayuora.com/elections/ac-69",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-70",
+      "url": "https://www.vayuora.com/elections/ac-70",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-71",
+      "url": "https://www.vayuora.com/elections/ac-71",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-72",
+      "url": "https://www.vayuora.com/elections/ac-72",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-73",
+      "url": "https://www.vayuora.com/elections/ac-73",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-74",
+      "url": "https://www.vayuora.com/elections/ac-74",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-75",
+      "url": "https://www.vayuora.com/elections/ac-75",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-76",
+      "url": "https://www.vayuora.com/elections/ac-76",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-77",
+      "url": "https://www.vayuora.com/elections/ac-77",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-78",
+      "url": "https://www.vayuora.com/elections/ac-78",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-79",
+      "url": "https://www.vayuora.com/elections/ac-79",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-80",
+      "url": "https://www.vayuora.com/elections/ac-80",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-81",
+      "url": "https://www.vayuora.com/elections/ac-81",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-82",
+      "url": "https://www.vayuora.com/elections/ac-82",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-83",
+      "url": "https://www.vayuora.com/elections/ac-83",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-84",
+      "url": "https://www.vayuora.com/elections/ac-84",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-85",
+      "url": "https://www.vayuora.com/elections/ac-85",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-86",
+      "url": "https://www.vayuora.com/elections/ac-86",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-87",
+      "url": "https://www.vayuora.com/elections/ac-87",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-88",
+      "url": "https://www.vayuora.com/elections/ac-88",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-89",
+      "url": "https://www.vayuora.com/elections/ac-89",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-90",
+      "url": "https://www.vayuora.com/elections/ac-90",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-91",
+      "url": "https://www.vayuora.com/elections/ac-91",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-92",
+      "url": "https://www.vayuora.com/elections/ac-92",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-93",
+      "url": "https://www.vayuora.com/elections/ac-93",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-94",
+      "url": "https://www.vayuora.com/elections/ac-94",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-95",
+      "url": "https://www.vayuora.com/elections/ac-95",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-108",
+      "url": "https://www.vayuora.com/elections/ac-108",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-109",
+      "url": "https://www.vayuora.com/elections/ac-109",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-110",
+      "url": "https://www.vayuora.com/elections/ac-110",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-111",
+      "url": "https://www.vayuora.com/elections/ac-111",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-112",
+      "url": "https://www.vayuora.com/elections/ac-112",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-113",
+      "url": "https://www.vayuora.com/elections/ac-113",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-114",
+      "url": "https://www.vayuora.com/elections/ac-114",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-115",
+      "url": "https://www.vayuora.com/elections/ac-115",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-116",
+      "url": "https://www.vayuora.com/elections/ac-116",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-117",
+      "url": "https://www.vayuora.com/elections/ac-117",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-118",
+      "url": "https://www.vayuora.com/elections/ac-118",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-119",
+      "url": "https://www.vayuora.com/elections/ac-119",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-120",
+      "url": "https://www.vayuora.com/elections/ac-120",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-121",
+      "url": "https://www.vayuora.com/elections/ac-121",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-122",
+      "url": "https://www.vayuora.com/elections/ac-122",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-123",
+      "url": "https://www.vayuora.com/elections/ac-123",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-124",
+      "url": "https://www.vayuora.com/elections/ac-124",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-125",
+      "url": "https://www.vayuora.com/elections/ac-125",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-126",
+      "url": "https://www.vayuora.com/elections/ac-126",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-127",
+      "url": "https://www.vayuora.com/elections/ac-127",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-128",
+      "url": "https://www.vayuora.com/elections/ac-128",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-129",
+      "url": "https://www.vayuora.com/elections/ac-129",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-130",
+      "url": "https://www.vayuora.com/elections/ac-130",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-131",
+      "url": "https://www.vayuora.com/elections/ac-131",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-132",
+      "url": "https://www.vayuora.com/elections/ac-132",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-133",
+      "url": "https://www.vayuora.com/elections/ac-133",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-134",
+      "url": "https://www.vayuora.com/elections/ac-134",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-135",
+      "url": "https://www.vayuora.com/elections/ac-135",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-136",
+      "url": "https://www.vayuora.com/elections/ac-136",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-137",
+      "url": "https://www.vayuora.com/elections/ac-137",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-138",
+      "url": "https://www.vayuora.com/elections/ac-138",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-139",
+      "url": "https://www.vayuora.com/elections/ac-139",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-140",
+      "url": "https://www.vayuora.com/elections/ac-140",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-141",
+      "url": "https://www.vayuora.com/elections/ac-141",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-142",
+      "url": "https://www.vayuora.com/elections/ac-142",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-143",
+      "url": "https://www.vayuora.com/elections/ac-143",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-144",
+      "url": "https://www.vayuora.com/elections/ac-144",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-145",
+      "url": "https://www.vayuora.com/elections/ac-145",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-146",
+      "url": "https://www.vayuora.com/elections/ac-146",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-147",
+      "url": "https://www.vayuora.com/elections/ac-147",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-148",
+      "url": "https://www.vayuora.com/elections/ac-148",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-149",
+      "url": "https://www.vayuora.com/elections/ac-149",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-150",
+      "url": "https://www.vayuora.com/elections/ac-150",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-151",
+      "url": "https://www.vayuora.com/elections/ac-151",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-152",
+      "url": "https://www.vayuora.com/elections/ac-152",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-153",
+      "url": "https://www.vayuora.com/elections/ac-153",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-175",
+      "url": "https://www.vayuora.com/elections/ac-175",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-200",
+      "url": "https://www.vayuora.com/elections/ac-200",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-204",
+      "url": "https://www.vayuora.com/elections/ac-204",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-205",
+      "url": "https://www.vayuora.com/elections/ac-205",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-322",
+      "url": "https://www.vayuora.com/elections/ac-322",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-389",
+      "url": "https://www.vayuora.com/elections/ac-389",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    },
+    {
+      "path": "/elections/ac-396",
+      "url": "https://www.vayuora.com/elections/ac-396",
+      "type": "mla-profile",
+      "changefreq": "monthly",
+      "priority": "0.7",
+      "lastmod": "2026-12-30"
+    }
+  ]
+}

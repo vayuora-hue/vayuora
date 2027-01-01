@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 /**
  * Lightweight per-route SEO & meta updater (no extra dependency needed)
  */
-export function usePageMeta({ title, description, keywords, canonicalPath = '' }) {
+export function usePageMeta({ title, description, keywords, canonicalPath = '', noindex = false }) {
   useEffect(() => {
     const fullTitle = title
       ? `${title} | Vayuora Media`
@@ -25,6 +25,27 @@ export function usePageMeta({ title, description, keywords, canonicalPath = '' }
       metaKeywords.setAttribute('content', keywords);
     }
 
+    let metaRobots = document.querySelector('meta[name="robots"]');
+    if (!metaRobots) {
+      metaRobots = document.createElement('meta');
+      metaRobots.setAttribute('name', 'robots');
+      document.head.appendChild(metaRobots);
+    }
+    metaRobots.setAttribute('content', noindex ? 'noindex, nofollow' : 'index, follow');
+
+    const canonicalUrl = `https://www.vayuora.com${canonicalPath}`;
+    let canonicalLink = document.querySelector('link[rel="canonical"]');
+    if (!noindex) {
+      if (!canonicalLink) {
+        canonicalLink = document.createElement('link');
+        canonicalLink.setAttribute('rel', 'canonical');
+        document.head.appendChild(canonicalLink);
+      }
+      canonicalLink.setAttribute('href', canonicalUrl);
+    } else if (canonicalLink) {
+      canonicalLink.remove();
+    }
+
     const ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) ogTitle.setAttribute('content', fullTitle);
 
@@ -32,8 +53,8 @@ export function usePageMeta({ title, description, keywords, canonicalPath = '' }
     if (ogDesc && description) ogDesc.setAttribute('content', description);
 
     const ogUrl = document.querySelector('meta[property="og:url"]');
-    if (ogUrl) ogUrl.setAttribute('content', `https://www.vayuora.com${canonicalPath}`);
-  }, [title, description, keywords, canonicalPath]);
+    if (ogUrl) ogUrl.setAttribute('content', canonicalUrl);
+  }, [title, description, keywords, canonicalPath, noindex]);
 }
 
 /**

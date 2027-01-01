@@ -11,6 +11,7 @@ import AdSlot from '../components/AdSlot';
 import DailyBriefsGrid from '../components/DailyBriefsGrid';
 import CricketScoreWidget from '../components/widgets/CricketScoreWidget';
 import WidgetErrorBoundary from '../components/widgets/WidgetErrorBoundary';
+import NotFoundView from '../components/NotFoundView';
 
 // Normalize Hindi state name mapping across articles, stateBatches, and dailyBriefs
 function normalizeStateLabel(item) {
@@ -53,14 +54,20 @@ export default function CategoryPage() {
           description: 'Vayuora Media के ताज़ा और विश्वसनीय हिंदी समाचार।',
         };
 
+  const isKnownCategory =
+    category === 'local' || Boolean(CATEGORY_MAP[category]) || Boolean(searchQuery);
+
   usePageMeta({
-    title: searchQuery
+    title: !isKnownCategory
+      ? '404 — पृष्ठ नहीं मिला'
+      : searchQuery
       ? `"${searchQuery}" खोज परिणाम`
       : isNationalHub && selectedState !== 'ALL'
       ? `${selectedState} समाचार — नेशनल डेस्क`
       : meta.label,
-    description: meta.description,
-    canonicalPath: `/${category}`,
+    description: !isKnownCategory ? 'यह श्रेणी पृष्ठ उपलब्ध नहीं है।' : meta.description,
+    canonicalPath: isKnownCategory ? `/${category}` : '',
+    noindex: !isKnownCategory || Boolean(searchQuery),
   });
 
   // Collect verified state dispatches (AP, AR, AS, BR, etc.)
@@ -150,6 +157,17 @@ export default function CategoryPage() {
   };
 
   const trending = ARTICLES.filter((a) => a.isTrending);
+
+  if (!isKnownCategory) {
+    return (
+      <NotFoundView
+        title="पृष्ठ नहीं मिला (Page Not Found)"
+        message="क्षमा करें, यह श्रेणी या पेज उपलब्ध नहीं है।"
+        backTo="/"
+        backLabel="होम पेज पर जाएं"
+      />
+    );
+  }
 
   return (
     <div className="max-w-[1320px] mx-auto px-3 sm:px-4 py-5 sm:py-7">

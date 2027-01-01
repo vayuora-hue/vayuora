@@ -16,17 +16,42 @@ import { ORG_META } from '../data/orgMeta';
 import { ARTICLES } from '../data/articles';
 import { usePageMeta } from '../utils/seo';
 import AdSlot from '../components/AdSlot';
+import NotFoundView from '../components/NotFoundView';
 
 export default function MlaProfilePage() {
   const { acCode } = useParams();
   const [copied, setCopied] = useState(false);
 
-  // Supports BOTH /elections/ac-56 AND /elections/56
+  // Supports BOTH /elections/ac-56 AND /elections/56 — no silent fallback to AC[0] (avoids soft-404)
   const param = String(acCode || '').trim().toLowerCase();
-  const numericOnly = param.replace(/\D/g, '');
+  const numericOnly = /^\d+$/.test(param) ? param : '';
   const ac =
-    CONSTITUENCIES.find((c) => c.slug.toLowerCase() === param || c.acCode === numericOnly) ||
-    CONSTITUENCIES[0];
+    CONSTITUENCIES.find(
+      (c) => c.slug.toLowerCase() === param || (numericOnly && c.acCode === numericOnly)
+    ) || null;
+
+  usePageMeta({
+    title: ac
+      ? ac.headline || `AC ${ac.acCode} ${ac.constituencyName}: ${ac.mlaName}`
+      : '404 — विधानसभा प्रोफ़ाइल नहीं मिली',
+    description: ac
+      ? ac.summary ||
+        `${ac.constituencyName} (AC ${ac.acCode}) विधानसभा प्रोफ़ाइल: ${ac.mlaName}, जीत का अंतर ${ac.margin}, घोषित संपत्ति ${ac.assetsDeclared}।`
+      : 'यह विधानसभा प्रोफ़ाइल उपलब्ध नहीं है।',
+    canonicalPath: ac ? `/elections/${ac.slug}` : '',
+    noindex: !ac,
+  });
+
+  if (!ac) {
+    return (
+      <NotFoundView
+        title="विधानसभा प्रोफ़ाइल नहीं मिली"
+        message="क्षमा करें, आप जिस विधानसभा सीट या विधायक प्रोफ़ाइल को खोज रहे हैं वह उपलब्ध नहीं है।"
+        backTo="/elections"
+        backLabel="चुनाव डेटा हब पर लौटें"
+      />
+    );
+  }
 
   const pMeta = PARTY_META[ac.party] || {
     bg: '#F3F4F6',
@@ -36,14 +61,6 @@ export default function MlaProfilePage() {
   };
   const isVerified = ac.verificationLevel === 'verified';
   const isVacant = ac.termStatus === 'vacant';
-
-  usePageMeta({
-    title: ac.headline || `AC ${ac.acCode} ${ac.constituencyName}: ${ac.mlaName}`,
-    description:
-      ac.summary ||
-      `${ac.constituencyName} (AC ${ac.acCode}) विधानसभा प्रोफ़ाइल: ${ac.mlaName}, जीत का अंतर ${ac.margin}, घोषित संपत्ति ${ac.assetsDeclared}।`,
-    canonicalPath: `/elections/${ac.slug}`,
-  });
 
   const shareUrl =
     typeof window !== 'undefined'

@@ -7,7 +7,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "verify:sitemap": "node scripts/verify-sitemap.mjs",
+    "verify:sitemap:offline": "node scripts/verify-sitemap.mjs --offline"
   },
   "dependencies": {
     "lucide-react": "^0.469.0",

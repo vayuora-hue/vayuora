@@ -23,6 +23,7 @@ export default function AdminLoginPage() {
     title: 'Admin Login — Vayuora Media Editorial Desk',
     description: 'WordPress-free GitHub OAuth sign-in for authorized Vayuora Media editors.',
     canonicalPath: '/admin/login',
+    noindex: true,
   });
 
   return (
