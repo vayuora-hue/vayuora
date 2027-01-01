@@ -110,20 +110,63 @@ export default async function handler(req, res) {
   const quota = String(req.query?.quota || 'GENERAL').trim().toUpperCase().slice(0, 20);
 
   const apiKey = process.env.RAILWAY_API_KEY;
-  const apiHost = process.env.RAILWAY_API_HOST;
+  const host = process.env.RAILWAY_API_HOST;
 
-  if (!apiKey || !apiHost) {
-    return res.status(200).json(buildFallbackTrains({ from, to, date, classType, quota }));
+  if (!host || !apiKey) {
+    return res.status(200).json({
+      preview: true,
+      reason: 'missing_env',
+      ...buildFallbackTrains({ from, to, date, classType, quota }),
+    });
+  }
+
+  // Strip accidental protocol prefix or trailing slash if user pasted full URL
+  const cleanHost = host.replace(/^https?:\/\//i, '').replace(/\/+$/, '');
+
+  // Optional PNR status proxy: GET /api/railway?pnr=2265248473
+  const rawPnr = String(req.query?.pnr || '').replace(/\D/g, '');
+  if (rawPnr) {
+    if (rawPnr.length !== 10) {
+      return res.status(400).json({ error: 'PNR must be a 10-digit number.' });
+    }
+    try {
+      const pnrRes = await fetch(`https://${cleanHost}/api/v1/pnr/${encodeURIComponent(rawPnr)}`, {
+        headers: {
+          'x-api-key': apiKey,
+          accept: 'application/json',
+        },
+        cache: 'no-store',
+      });
+      const pnrText = await pnrRes.text();
+      if (!pnrRes.ok) {
+        return res.status(pnrRes.status).json({
+          isLive: false,
+          error: `Upstream HTTP ${pnrRes.status}`,
+        });
+      }
+      return res.status(200).json({
+        isLive: true,
+        mode: 'live',
+        pnr: rawPnr,
+        data: JSON.parse(pnrText),
+        updatedAt: new Date().toISOString(),
+      });
+    } catch {
+      return res.status(502).json({ isLive: false, error: 'Unable to fetch PNR status.' });
+    }
   }
 
   try {
-    // Ready for RapidAPI IRCTC / RailwayAPI live endpoint schema
-    const upstreamUrl = `https://${apiHost}/api/v3/trainBetweenStations?fromStationCode=${encodeURIComponent(from)}&toStationCode=${encodeURIComponent(to)}&dateOfJourney=${encodeURIComponent(date)}`;
+    const params = new URLSearchParams({ from, to });
+    if (date) params.set('date', date);
+
+    const upstreamUrl = `https://${cleanHost}/api/v1/trains/search?${params.toString()}`;
     const upstreamRes = await fetch(upstreamUrl, {
       headers: {
-        'X-RapidAPI-Key': apiKey,
-        'X-RapidAPI-Host': apiHost,
+        'x-api-key': apiKey,
+        accept: 'application/json',
       },
+      cache: 'no-store',
     });
 
     if (!upstreamRes.ok) {
@@ -131,36 +174,71 @@ export default async function handler(req, res) {
     }
 
     const upstreamJson = await upstreamRes.json();
-    const rawTrains = Array.isArray(upstreamJson?.data) ? upstreamJson.data : [];
+    const rawTrains = Array.isArray(upstreamJson?.data?.trains)
+      ? upstreamJson.data.trains
+      : Array.isArray(upstreamJson?.data)
+      ? upstreamJson.data
+      : Array.isArray(upstreamJson?.trains)
+      ? upstreamJson.trains
+      : [];
+
     if (rawTrains.length === 0) {
       return res.status(200).json({
-        ...buildFallbackTrains({ from, to, date, classType, quota }),
         isLive: true,
         mode: 'live',
+        message: 'No direct trains found for the selected route/date.',
+        query: { from, to, date, classType, quota },
+        updatedAt: new Date().toISOString(),
         trains: [],
       });
     }
 
-    const normalized = rawTrains.map((t) => ({
-      trainNumber: String(t.train_number || ''),
-      trainName: String(t.train_name || 'Express Train'),
-      departureTime: String(t.from_std || '--:--'),
-      arrivalTime: String(t.to_std || '--:--'),
-      duration: String(t.duration || '--'),
-      runningDays: Array.isArray(t.run_days) ? t.run_days : ['Daily'],
-      delayMinutes: 0,
-      classes: (Array.isArray(t.class_type) ? t.class_type : [classType]).map((cls) => ({
-        type: String(cls),
-        status: 'AVAILABLE',
-        label: 'Check IRCTC',
-        fare: null,
-      })),
-    }));
+    const normalized = rawTrains.map((t) => {
+      const clsList = Array.isArray(t.classes)
+        ? t.classes
+        : Array.isArray(t.class_type)
+        ? t.class_type
+        : Array.isArray(t.available_classes)
+        ? t.available_classes
+        : [classType];
+
+      return {
+        trainNumber: String(t.train_number || t.trainNumber || t.number || ''),
+        trainName: String(t.train_name || t.trainName || t.name || 'Express Train'),
+        departureTime: String(t.from_std || t.departure_time || t.departureTime || t.departure || '--:--'),
+        arrivalTime: String(t.to_std || t.arrival_time || t.arrivalTime || t.arrival || '--:--'),
+        duration: String(t.duration || t.travel_time || '--'),
+        runningDays: Array.isArray(t.run_days)
+          ? t.run_days
+          : Array.isArray(t.running_days)
+          ? t.running_days
+          : Array.isArray(t.runningDays)
+          ? t.runningDays
+          : ['Daily'],
+        delayMinutes: Number(t.delay_minutes || t.delayMinutes || 0),
+        classes: clsList.map((cls) => {
+          if (typeof cls === 'object' && cls !== null) {
+            return {
+              type: String(cls.type || cls.class || cls.code || classType),
+              status: String(cls.status || 'AVAILABLE'),
+              label: String(cls.label || cls.status || 'Check IRCTC'),
+              fare: cls.fare != null ? Number(cls.fare) : null,
+            };
+          }
+          return {
+            type: String(cls),
+            status: 'AVAILABLE',
+            label: 'Check IRCTC',
+            fare: null,
+          };
+        }),
+      };
+    });
 
     return res.status(200).json({
       isLive: true,
       mode: 'live',
-      message: 'Connected to live Indian Railways API feed.',
+      message: 'Connected to live api.irctc.dev feed.',
       query: { from, to, date, classType, quota },
       updatedAt: new Date().toISOString(),
       trains: normalized,
@@ -168,6 +246,8 @@ export default async function handler(req, res) {
   } catch {
     // Graceful fallback so the UI & 30s refresh loop never crash
     return res.status(200).json({
+      preview: true,
+      reason: 'upstream_error',
       ...buildFallbackTrains({ from, to, date, classType, quota }),
       message: 'Live API temporarily unreachable — showing fallback preview data.',
     });
