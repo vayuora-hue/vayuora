@@ -2,6 +2,7 @@
  * Vayuora Media — Articles, Breaking Ticker, Live Feed, Trending & Web Stories
  * Easily replaceable with WordPress REST API (/wp-json/wp/v2/posts?_embed)
  */
+import crimeStories from './crimeStories.json';
 
 export const BREAKING_TICKER = [
   {
@@ -2239,6 +2240,7 @@ export const ARTICLES = [
       'सोशल मीडिया पर वायरल एक तस्वीर ने पूरे झारखंड का ध्यान अपनी ओर खींचा है, जिसमें एक सेवानिवृत्त शिक्षक अपनी साइकिल के कैरियर पर किताबों का छोटा बक्सा बांधे बच्चों को पढ़ाते नज़र आ रहे हैं।',
     ],
   },
+  ...crimeStories,
 ];
 
 export const WEB_STORIES = [

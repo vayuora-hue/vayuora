@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Vayuora Media — Crime Desk">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1320"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0A2B1D"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#0D5C34" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0D5C34" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed" cx="12%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#D32F2F" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#D32F2F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#glowGreen)"/>
+  <rect width="1280" height="720" fill="url(#glowRed)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <!-- Top & bottom subtle accent bars -->
+  <rect x="0" y="0" width="1280" height="8" fill="#0D5C34"/>
+  <rect x="0" y="0" width="320" height="8" fill="#D32F2F"/>
+  <rect x="0" y="712" width="1280" height="8" fill="#0D5C34" fill-opacity="0.7"/>
+
+  <!-- Decorative border frame -->
+  <rect x="44" y="44" width="1192" height="632" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+
+  <!-- Desk Badge -->
+  <g transform="translate(640, 178)">
+    <rect x="-155" y="-26" width="310" height="52" rx="26" fill="#D32F2F" fill-opacity="0.18" stroke="#F87171" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="-118" cy="0" r="6" fill="#EF4444"/>
+    <text x="8" y="8" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Mukta', system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="2.5" fill="#FECACA">CRIME DESK • क्राइम</text>
+  </g>
+
+  <!-- Center Brand Emblem -->
+  <g transform="translate(640, 326)">
+    <rect x="-78" y="-78" width="156" height="156" rx="34" fill="#0D5C34" stroke="#5EEAD4" stroke-opacity="0.45" stroke-width="3"/>
+    <text x="0" y="28" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Mukta', 'Kohinoor Devanagari', sans-serif" font-size="88" font-weight="800" fill="#FFFFFF">वा</text>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="640" y="476" text-anchor="middle" font-family="'Mukta', 'Noto Sans Devanagari', system-ui, sans-serif" font-size="68" font-weight="800" letter-spacing="3" fill="#FFFFFF">VAYUORA<tspan font-size="24" font-weight="700" dy="-28" fill="#5EEAD4">™</tspan><tspan dy="28"> </tspan><tspan fill="#5EEAD4">MEDIA</tspan></text>
+
+  <!-- Divider -->
+  <line x1="470" y1="508" x2="810" y2="508" stroke="#5EEAD4" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Tagline -->
+  <text x="640" y="556" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Mukta', sans-serif" font-size="28" font-weight="600" fill="#D1D5DB">विश्वसनीय, तेज़ और तथ्यपरक हिंदी पत्रकारिता</text>
+  <text x="640" y="598" text-anchor="middle" font-family="'Mukta', system-ui, sans-serif" font-size="19" font-weight="500" letter-spacing="3" fill="#6EE7B7" fill-opacity="0.85">WWW.VAYUORA.COM • विशेष अपराध रिपोर्ट</text>
+</svg>

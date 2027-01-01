@@ -169,7 +169,9 @@ export default function ArticlePage({ forcedSlug }) {
                 alt={article.title}
                 className="w-full h-full object-cover"
               />
-              <PhotoWatermark variant={article.watermarkVariant || 'badge'} size="lg" />
+              {!article.hideWatermark && (
+                <PhotoWatermark variant={article.watermarkVariant || 'badge'} size="lg" />
+              )}
             </div>
             {(article.imageCaption || article.imageCredit) && (
               <figcaption className="text-xs text-gray-500 mt-2 italic flex flex-wrap items-center gap-x-2 gap-y-0.5">
@@ -224,6 +226,13 @@ export default function ArticlePage({ forcedSlug }) {
                   {sec.paragraphs.map((para, pIdx) => (
                     <p key={pIdx}>{para}</p>
                   ))}
+                  {Array.isArray(sec.bullets) && sec.bullets.length > 0 && (
+                    <ul className="list-disc pl-6 space-y-2 text-[16px] sm:text-[17px] text-gray-800 marker:text-brand-primary">
+                      {sec.bullets.map((item, bIdx) => (
+                        <li key={bIdx}>{item}</li>
+                      ))}
+                    </ul>
+                  )}
                   {sec.table && (
                     <div className="border border-gray-200 rounded-xl overflow-hidden my-3">
                       <div className="overflow-x-auto">

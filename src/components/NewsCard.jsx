@@ -12,7 +12,9 @@ export default function NewsCard({ article, compact = false }) {
           loading="lazy"
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
         />
-        <PhotoWatermark variant={article.watermarkVariant || 'badge'} size="sm" />
+        {!article.hideWatermark && (
+          <PhotoWatermark variant={article.watermarkVariant || 'badge'} size="sm" />
+        )}
       </Link>
       <div className={`${compact ? 'p-3' : 'p-3.5'} flex-1 flex flex-col`}>
         <p className="text-[11.5px] font-bold text-brand-primary mb-1">
