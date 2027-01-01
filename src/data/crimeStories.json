@@ -14,10 +14,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:57 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: पुलिस सब-इंस्पेक्टर का बेटा और बॉडीबिल्डर से गैंगस्टर तक",
@@ -83,7 +83,12 @@
     "body": [
       "पंजाब के आधुनिक गैंगस्टर युग (2003–2016) की नींव जिन कुछ शुरुआती किरदारों, दोस्ती और फिर उसी दोस्ती से निकली खूनी अदावत पर टिकी थी, उनमें सबसे महत्वपूर्ण और निर्णायक नाम है—अमनदीप सिंह उर्फ 'हैप्पी देओड़ा' (Happy Deora / Happy Dewra) का। यदि हैप्पी देओड़ा और उसके बचपन के दोस्त जयपाल सिंह भुल्लर की कहानी को न समझा जाए, तो पंजाब में शेरा खुब्बन, जसविंदर सिंह 'रॉकी', गुरप्रीत सेखों और दविंदर बंबीहा जैसे गिरोहों के जन्म की असली वजह कभी समझ नहीं आ सकती।",
       "फिरोजपुर के एक पुलिस सब-इंस्पेक्टर के घर जन्म लेकर एक होनहार बॉडीबिल्डर बनने, 2003 में लुधियाना की स्पोर्ट्स एकेडमी में जयपाल भुल्लर के साथ मिलकर अपने ही रिश्तेदार के अपहरण की साजिश रचने, चंडीगढ़ के बुड़ैल जेल में फाजिल्का के बाहुबली-राजनेता जसविंदर सिंह 'रॉकी' का सबसे खास सिपहसालार बनने, अपने ही बचपन के दोस्त जयपाल भुल्लर और शेरा खुब्बन से दुश्मनी मोल लेने और अंततः 2012 में फिरोजपुर कैंट (Ferozepur Cantt) में गोलियों का शिकार होने तक—हैप्पी देओड़ा की कहानी पंजाब के 'स्पोर्ट्स-टू-अंडरवर्ल्ड' मॉडल का सबसे पहला और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-003",
@@ -100,10 +105,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:56 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: मोगा का संपन्न ट्रांसपोर्ट परिवार और दुबई का सफर",
@@ -170,7 +175,12 @@
     "body": [
       "पंजाब के आधुनिक अंडरवर्ल्ड और गैंगवार के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जो न तो किसी गरीबी के कारण अपराध की दुनिया में आया और न ही उसे कोई छोटा-मोटा अपराधी कहा जा सकता था—बल्कि वह एक संपन्न और रसूखदार ट्रांसपोर्ट परिवार से ताल्लुक रखता था, दुबई में बसा हुआ था, लेकिन यारी-दोस्ती और गैंगवार के जुनून ने उसे पंजाब के सबसे कुख्यात शार्पशूटरों की कतार में खड़ा कर दिया—तो सबसे ऊपर नाम उभरता है कुलप्रीत सिंह उर्फ 'नीटा देओल' (Kulpreet Singh alias Neeta Deol) का।",
       "मोगा की उपजाऊ धरती से निकलकर विक्की गौंडर (Vicky Gounder) और गुरप्रीत सेखों जैसे खूंखार गैंगस्टरों का सबसे भरोसेमंद साथी बनने, जनवरी 2015 में पंजाब पुलिस की कस्टडी में कुख्यात गैंगस्टर सुक्खा काहलवां की सरेआम हत्या की साजिश में शामिल होने, 27 नवंबर 2016 को देश की सबसे चर्चित जेल फरारी यानी 'नाभा जेल ब्रेक' (Nabha Jailbreak) के जरिए पुलिस की वर्दी पहनकर आए साथियों संग भाग निकलने और फिर मध्य प्रदेश के इंदौर में ट्रक ड्राइवर बनने की कोशिश करते हुए पकड़े जाने तक—नीटा देओल की कहानी पंजाब के जरायम जगत का एक बेहद सनसनीखेज और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-004",
@@ -187,10 +197,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:55 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: बरनाला का धनौला कस्बा और मान परिवार",
@@ -259,7 +269,12 @@
       "(नोट: पंजाब के मालवा बेल्ट और पुलिस रिकॉर्ड्स में चर्चित 'काला धनोआ' का वास्तविक और आधिकारिक नाम गुरमीत सिंह मान उर्फ 'काला धनौला' (Kala Dhanaula) है, जो बरनाला जिले के कस्बा धनौला का रहने वाला था और पंजाब पुलिस की 'ए-कैटेगरी' (Category-A) मोस्ट वांटेड सूची में शामिल था।)",
       "पंजाब के मालवा क्षेत्र (बरनाला, संगरूर, बठिंडा और पटियाला) के संगठित अपराध और सियासी रंजिशों के इतिहास में जब भी किसी ऐसे गैंगस्टर का जिक्र होता है जिसने करीब दो दशकों तक 60 से अधिक हत्या, हत्या के प्रयास, अपहरण, लूट और रंगदारी के मुकदमों का सामना किया, 10 साल जेल में बिताने के बाद मीडिया के सामने आकर कहा कि \"मुझे खुद के लिए 'गैंगस्टर' शब्द सुनकर शर्म आती है\"—लेकिन एक सियासी हमले के बाद फिर से कानून के निशाने पर आकर 18 फरवरी 2024 को पंजाब पुलिस की एंटी-गैंगस्टर टास्क फोर्स (AGTF) के साथ मुठभेड़ में ढेर हो गया—तो सबसे ऊपर नाम उभरता है गुरमीत सिंह मान उर्फ 'काला धनौला' का।",
       "बरनाला के कस्बा धनौला की गलियों से निकलकर ट्रक यूनियनों और स्थानीय वर्चस्व की लड़ाइयों में कूदने, संगरूर जेल के भीतर जानलेवा हमले का शिकार होने, रिहाई के बाद राजनीतिक गलियारों व जनसभाओं में सक्रिय होने और विदेश भागने की कोशिश से ठीक पहले बड़बर टोल प्लाजा के पास एक फार्महाउस में पुलिस की गोलियों का शिकार होने तक—काला धनौला की कहानी पंजाब के 'क्राइम और पॉलिटिक्स' के उलझे हुए ताने-बाने का एक बेहद सनसनीखेज और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-005",
@@ -276,10 +291,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:54 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/chambal_badlands.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "चंबल नदी क्षेत्र (कोटा बैराज) — प्रतीकात्मक चंबल व दस्यु इतिहास फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "पारिवारिक पृष्ठभूमि: जमीन का विवाद और बगावत की शुरुआत",
@@ -346,7 +361,12 @@
     ],
     "body": [
       "चंबल के बीहड़ों में यूं तो सैकड़ों डकैतों ने अपनी बंदूकों का खौफ कायम किया, लेकिन भारतीय अपराध और लोककथाओं के इतिहास में जो स्थान मान सिंह राठौड़ उर्फ 'डाकू मान सिंह' को मिला, वैसा रुतबा किसी अन्य दस्यु को नहीं मिला। 1939 से 1955 के दौर में चंबल घाटी के बेताज बादशाह रहे मान सिंह को पुलिस रिकॉर्ड में भले ही एक खूंखार अपराधी माना गया, लेकिन स्थानीय लोग उन्हें 'दस्यु सम्राट' और गरीबों का मसीहा मानते थे।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Piyush Tripathi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kota_Barrage_l_Chambal_River.jpg"
   },
   {
     "id": "art-crime-006",
@@ -363,10 +383,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:53 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत जीवन: घोड़ों की लगाम से बंदूकों के ट्रिगर तक",
@@ -432,7 +452,12 @@
     ],
     "body": [
       "बिहार की राजनीति में मोकामा और बाहुबल एक-दूसरे के पर्याय माने जाते हैं। इस इलाके में 'छोटे सरकार' (अनंत सिंह) का नाम तो देश भर में जाना जाता है, लेकिन मोकामा में अपराध और सत्ता के जिस समानांतर साम्राज्य की नींव पड़ी, उसके असली सूत्रधार थे अनंत सिंह के बड़े भाई—दिलीप सिंह उर्फ 'बड़े सरकार'। 1990 के दशक में बिहार सरकार में मंत्री रहे दिलीप सिंह का सफर टमटम चलाने से लेकर विधानसभा की कुर्सी और बाहुबल के चरम तक फैला हुआ है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-007",
@@ -449,10 +474,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:52 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/security_border.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "कश्मीर घाटी / सीमावर्ती पहाड़ियां — प्रतीकात्मक राष्ट्रीय सुरक्षा रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: सुमी (सेमा) जनजाति और असम-नागालैंड की जड़ें",
@@ -531,7 +556,12 @@
     "body": [
       "भारत के पूर्वोत्तर राज्यों (नागालैंड, मणिपुर और असम) के उग्रवाद और अंडरग्राउंड मिलिटेंसी इतिहास में जब भी किसी ऐसे कमांडर का जिक्र होता है जिसने एक ओर भारतीय सुरक्षा बलों पर सबसे घातक हमलों की पटकथा लिखी और दूसरी ओर बाद में शांति वार्ता की मेज पर लौटकर पूरे नगा विद्रोही गुट को दो फाड़ कर दिया, तो सबसे प्रमुख नाम उभरता है निक्कित सेमा उर्फ निकी सुमी (Nikkit Sema / Niki Sumi)।",
       "राष्ट्रीय जांच एजेंसी (NIA) की 'मोस्ट वांटेड' सूची में लंबे समय तक ₹10 लाख के इनामी रहे और केस नंबर RC-04/2015/NIA/DLI में वांछित निक्कित सेमा उर्फ निकी सुमी, प्रतिबंधित विद्रोही संगठन NSCN-K (National Socialist Council of Nagaland - Khaplang) की सशस्त्र शाखा (Military Wing) का चीफ कमांडर और 'सैन्य पर्यवेक्षक' (Military Supervisor) था। 4 जून 2015 को मणिपुर के चंदेल जिले में भारतीय सेना के 18 जवानों की शहादत वाले भीषण एंबुश की साजिश रचने से लेकर म्यांमार के सेफ कैंपों में छिपने और फिर सितंबर 2021 में भारत सरकार के साथ सीजफायर समझौता करने तक—निक्कित सेमा की कहानी पूर्वोत्तर की जटिल भू-राजनीति, हथियारबंद बगावत और कूटनीतिक मोड़ का एक बेहद संवेदनशील और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Shahwar A",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg"
   },
   {
     "id": "art-crime-008",
@@ -548,10 +578,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:51 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "पारिवारिक व व्यक्तिगत पृष्ठभूमि: नरोत्तमपुर से ननिहाल उंदी गांव का सफर",
@@ -619,7 +649,12 @@
     ],
     "body": [
       "उत्तर प्रदेश के पूर्वांचल—खासकर वाराणसी, जौनपुर, गाजीपुर, आजमगढ़ और मिर्जापुर के अपराध इतिहास में जब भी आधुनिक हथियारों से लैस सुपारी किलिंग और रंगदारी सिंडिकेट का जिक्र आता है, तो मनीष सिंह उर्फ 'सोनू' का नाम सबसे खूंखार हिस्ट्रीशीटरों में गिना जाता है। चौकाघाट दोहरा हत्याकांड, एनडी तिवारी मर्डर केस, मिर्जापुर कंपनी जीएम की हत्या और व्यापारियों से करोड़ों की रंगदारी मांगने वाला मनीष सिंह 32 से अधिक मुकदमों के साथ यूपी पुलिस के लिए सिरदर्द बन चुका था। नेपाल और बिहार में ठिकाने बदलकर पुलिस को चकमा देने वाले इस ₹2 लाख के इनामी बदमाश का अंत यूपी एसटीएफ ने वाराणसी के लोहता में एक भीषण मुठभेड़ में किया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-009",
@@ -636,10 +671,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:50 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/cyber_crime.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "डेटा सेंटर / साइबर नेटवर्क — प्रतीकात्मक साइबर अपराध फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि और जालसाजी का पहला हुनर",
@@ -702,7 +737,12 @@
     ],
     "body": [
       "भारतीय अपराध के इतिहास में बंदूक, खून-खराबे और बाहुबल के बिना केवल दिमाग, फर्जी दस्तखत और मनोवैज्ञानिक चालों के दम पर एक शख्स ने ऐसा खौफ नहीं बल्कि तिलिस्म खड़ा किया कि उसका नाम ही धोखे का मुहावरा बन गया। नाम था—मिथिलेश कुमार श्रीवास्तव, जिसे दुनिया 'मिस्टर नटवरलाल' के नाम से जानती है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Victorgrigas",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_21.jpg"
   },
   {
     "id": "art-crime-010",
@@ -792,7 +832,8 @@
     ],
     "body": [
       "मध्य प्रदेश के मालवा क्षेत्र और इंदौर के अपराध इतिहास में जब भी महिला अपराधियों या 'लेडी डॉन' का जिक्र होता है, तो सबसे पहला और खौफनाक नाम सामने आता है—शीला राठौर उर्फ 'मामी'। इंदौर के छत्रीपुरा और महू नाका इलाके से अपना आपराधिक साम्राज्य चलाने वाली शीला मामी ने केवल अवैध शराब और सट्टे का नेटवर्क ही नहीं खड़ा किया, बल्कि पुलिस रेड के दौरान खतरनाक शिकारी कुत्ते छोड़ने, मासूम बच्चों को ढाल बनाने और दबंगई से कानून को चुनौती देने के लिए कुख्यात रही।"
-    ]
+    ],
+    "isSymbolicTheme": false
   },
   {
     "id": "art-crime-011",
@@ -809,10 +850,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:48 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत जीवन और अपराध की दुनिया में पहला कदम",
@@ -861,7 +902,12 @@
     ],
     "body": [
       "1990 के दशक के उत्तरार्ध में उत्तर प्रदेश और बिहार के अपराध जगत में एक ऐसा नाम उभरा, जिसने महज़ चार-पांच वर्षों के भीतर पूरे उत्तर भारत में खौफ का साम्राज्य खड़ा कर दिया। नाम था—श्री प्रकाश शुक्ला। महज़ 25 साल की उम्र में जुर्म की दुनिया का बेताज बादशाह बनने वाले शुक्ला का जीवन अपराध, सत्ता, बदले और दुस्साहस का एक खौफनाक मिश्रण था।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-012",
@@ -979,10 +1025,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:46 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: खेतों की मिट्टी से नेशनल लेवल का डिस्कस थ्रो एथलीट",
@@ -1061,7 +1107,12 @@
     ],
     "body": [
       "पंजाब के संगठित अपराध और गैंगस्टर कल्चर के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने खेल के मैदान में देश के लिए मेडल जीतने का सपना छोड़कर बंदूक और बदले की राह चुनी—और जो लॉरेंस बिश्नोई व जग्गू भगवानपुरिया जैसे गैंगस्टरों के लिए भी सबसे बड़ी चुनौती बन गया था—तो सबसे ऊपर नाम आता है हरजिंदर सिंह भुल्लर उर्फ 'विक्की गौंडर'। पंजाब के मुक्तसर जिले के एक सामान्य किसान परिवार में जन्मा यह युवा कभी राष्ट्रीय स्तर पर डिस्कस थ्रो (Discus Throw) का गोल्ड मेडलिस्ट और खेल कोटे से सरकारी नौकरी पाने का दावेदार था। लेकिन कॉलेज की छात्र राजनीति, दोस्त 'शेरा खुब्बन' के एनकाउंटर का बदला लेने की सनक, 2016 का सनसनीखेज नाभा जेल ब्रेक और सोशल मीडिया पर पुलिस व नेताओं को खुली चुनौती देने के अंदाज ने उसे पंजाब का सबसे खूंखार 'A+ कैटेगरी' गैंगस्टर बना दिया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-014",
@@ -1078,10 +1129,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:45 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "पारिवारिक व व्यक्तिगत पृष्ठभूमि: पश्चिमी यूपी की जमीन और जरायम में एंट्री",
@@ -1141,7 +1192,12 @@
     ],
     "body": [
       "उत्तर प्रदेश के पश्चिमी अपराध गलियारे—खासकर सहारनपुर, शामली, मुजफ्फरनगर, बागपत और सीमावर्ती हरियाणा में जब मुकीम काला और सुशील मूंछ जैसे गिरोहों का आतंक चरम पर था, तब भाड़े के शार्पशूटरों के रूप में कई खूंखार चेहरे उभरे। उनमें से एक प्रमुख नाम था हरीश (हरीश खनवर)। व्यापारियों से रंगदारी, सुपारी किलिंग और पुलिस टीमों पर सीधी फायरिंग करने के लिए कुख्यात रहे इस ₹1 लाख के इनामी बदमाश ने पश्चिमी यूपी के ईंट-भट्ठा मालिकों और सर्राफा व्यापारियों में गहरी दहशत पैदा कर दी थी।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-015",
@@ -1158,10 +1214,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:44 IST",
     "readTime": "8 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: छोटा शकील से रिश्तेदारी और 'आरिफ भाईजान' का रुतबा",
@@ -1238,7 +1294,12 @@
       "(नोट: भारतीय अंडरवर्ल्ड और राष्ट्रीय जांच एजेंसी (NIA) के डोजियर में 'आरिफ शेख' नाम से सबसे बड़ा और चर्चित किरदार आरिफ अबूबकर शेख उर्फ 'आरिफ भाईजान' है, जो दाऊद इब्राहिम के दाहिने हाथ और 'डी-कंपनी' के सीईओ छोटा शकील का सगा बहनोई (Brother-in-law) और भारत में उसका सबसे बड़ा फाइनेंशियल मैनेजर था। इसके अलावा 2026 में महाराष्ट्र के नालासोपारा (पालघर) में चर्चित ब्लैकमेलिंग-यौन शोषण केस का आरोपी आरिफ अयूब शेख और मुंबई की स्थानीय राजनीति में सक्रिय आरिफ मोइनुद्दीन शेख भी सुर्खियों में रहे हैं—नीचे मुख्य रूप से अंडरवर्ल्ड डॉन छोटा शकील के सबसे करीबी और D-Company के 'साइलेंट ऑपरेटर' आरिफ भाईजान (आरिफ शेख) की पूरी, तथ्यात्मक और अनकही कहानी दी गई है।)",
       "मुंबई अंडरवर्ल्ड और 'डी-कंपनी' (D-Company) के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने कभी खुद सड़क पर उतरकर गोली नहीं चलाई और न ही कभी फिल्मों या अखबारों की सुर्खियों में आकर 'डॉन' बनने की कोशिश की—बल्कि मुंबई के मीरा रोड स्थित एक आलीशान सोसायटी में किसी साधारण और शरीफ बिजनेसमैन की तरह रहते हुए दशकों तक दाऊद इब्राहिम और छोटा शकील के काले कारोबार, रियल एस्टेट, हवाला और टेरर फंडिंग का पूरा हिसाब-किताब संभाला—तो सबसे ऊपर नाम उभरता है आरिफ अबूबकर शेख उर्फ 'आरिफ भाईजान' का।",
       "छोटा शकील की बहन फहमीदा से निकाह करने के बाद अंडरवर्ल्ड के सबसे ताकतवर परिवार का हिस्सा बनने से लेकर, मुंबई के पश्चिमी उपनगरों (मीरा रोड, भायंदर, जोगेश्वरी, बांद्रा) में विवादित प्रॉपर्टी और अवैध वसूली की रकम को सफेद करने, मई 2022 में NIA की पहली बड़ी कार्रवाई में छोटे भाई शब्बीर शेख के साथ गिरफ्तार होने और 21-22 जून 2024 को आर्थर रोड जेल में बंद रहते हुए जेजे अस्पताल में हुई मौत तक—आरिफ शेख की कहानी डी-कंपनी के 'व्हाइट-कॉलर फ्रंटमैन' का सबसे सनसनीखेज और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-016",
@@ -1255,10 +1316,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:43 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: पुलिस इंस्पेक्टर पिता और नेशनल हैमर थ्रो खिलाड़ी",
@@ -1337,7 +1398,12 @@
     "body": [
       "पंजाब के संगठित अपराध (Organized Crime) के इतिहास में जब भी किसी ऐसे गैंगस्टर का जिक्र होता है जिसने एक तरफ अपने ही महकमे (पुलिस) को खुली चुनौती दी और दूसरी तरफ सामान्य सड़कछाप गुंडागर्दी से ऊपर उठकर करोड़ों रुपये की हाई-प्रोफाइल डकैतियों और सीमा पार से चलने वाले अंतरराष्ट्रीय ड्रग व हथियार सिंडिकेट की कमान संभाली, तो सबसे पहले नाम उभरता है जयपाल सिंह भुल्लर उर्फ 'मंजीत'।",
       "विक्की गौंडर और शेरा खुब्बन के एनकाउंटर के बाद पंजाब के 'ए-प्लस (A+) कैटेगरी' अंडरवर्ल्ड का सबसे बड़ा सरगना बने जयपाल भुल्लर की कहानी किसी फिल्मी स्क्रिप्ट से कम नहीं है। एक ईमानदार पंजाब पुलिस इंस्पेक्टर के घर जन्म लेने से लेकर राष्ट्रीय स्तर पर हैमर थ्रो (Hammer Throw) का खिलाड़ी बनने, फिर जिम की एक गलत संगत से किडनैपिंग, 33 किलो सोने की लूट, दो पुलिस थानेदारों (ASI) की सरेआम हत्या और अंततः जून 2021 में पंजाब से हजारों किलोमीटर दूर कोलकाता के एक आलीशान अपार्टमेंट में एसटीएफ की गोलियों का शिकार होने तक—जयपाल भुल्लर की जिंदगी कानून, खेल और अपराध के सबसे खतरनाक टकराव का दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-017",
@@ -1354,10 +1420,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:42 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/security_border.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "कश्मीर घाटी / सीमावर्ती पहाड़ियां — प्रतीकात्मक राष्ट्रीय सुरक्षा रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: किश्तवाड़ का मलिक परिवार और दो भाइयों का विरोधाभास",
@@ -1427,7 +1493,12 @@
     "body": [
       "भारत की आंतरिक सुरक्षा और राष्ट्रीय जांच एजेंसी (NIA) के सबसे हाई-प्रोफाइल आतंकी मुकदमों में जब 2011 के दिल्ली हाईकोर्ट बम विस्फोट का जिक्र होता है, तो सबसे कम उम्र का लेकिन सबसे खतरनाक चेहरा सामने आता है—जुनैद अकरम मलिक उर्फ 'जुनी' उर्फ 'उमैर'। महज 19 वर्ष की आयु में प्रतिबंधित आतंकी संगठन हिजबुल मुजाहिदीन (Hizbul Mujahideen) और हरकत-उल-जिहाद अल-इस्लामी (HuJI) का सक्रिय कमांडर बन चुका जुनैद, न केवल जम्मू-कश्मीर के किश्तवाड़ से दिल्ली तक विस्फोटक पहुंचाने वाले मॉड्यूल का मुख्य सूत्रधार था, बल्कि उसके इस नेटवर्क में उसका अपना बड़ा भाई (जो बांग्लादेश में एमबीबीएस का छात्र था) भी शामिल पाया गया।",
       "एनआईए की 'मोस्ट वांटेड' सूची में ₹10,00,000 (दस लाख रुपये) के इनामी रहे जुनैद अकरम मलिक की कहानी सिर्फ एक आतंकी हमले तक सीमित नहीं है; बल्कि इसमें परिवार के दो भाइयों की दो अलग राहें, साइबर ईमेल ट्रेसिंग से खुला राज, और अंततः खुद अपने ही आतंकी संगठन के कमांडर के हाथों मारे जाने की सनसनीखेज थ्योरी भी शामिल है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Shahwar A",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg"
   },
   {
     "id": "art-crime-018",
@@ -1444,10 +1515,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:41 IST",
     "readTime": "8 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: जौनपुर का पूरेदयाल गांव और 'मुन्ना बजरंगी' बनने का सफर",
@@ -1524,7 +1595,12 @@
     "body": [
       "पूर्वांचल (वाराणसी, जौनपुर, गाजीपुर, मऊ और आजमगढ़) के रक्तचरित्र और बाहुबली राजनीति के इतिहास में जब भी किसी ऐसे शार्पशूटर और रणनीतिकार का जिक्र होता है जिसने एक छोटे से गांव के साधारण युवक से शुरुआत कर पूरे उत्तर भारत और मुंबई के अंडरवर्ल्ड में 'सुपारी किंग' (Contract Killer) के रूप में अपनी दहशत कायम की—तो सबसे ऊपर नाम उभरता है प्रेम प्रकाश सिंह उर्फ 'मुन्ना बजरंगी' का।",
       "किशोरावस्था में पान की दुकान और कालीन बुनने का काम करने से लेकर, जौनपुर के बाहुबली गजराज सिंह के संपर्क में आकर अपराध की दुनिया में उतरने, फिर मऊ के बाहुबली विधायक मुख्तार अंसारी के सबसे भरोसेमंद सिपहसालार बनकर नवंबर 2005 में गाजीपुर के भाजपा विधायक कृष्णानंद राय की एके-47 से 400 राउंड गोलियां चलाकर हत्या करने, 2012 में मड़ियाहूं सीट से विधानसभा चुनाव लड़ने और अंततः 9 जुलाई 2018 को बागपत जेल के भीतर गैंगस्टर सुनील राठी की गोलियों का शिकार होने तक—मुन्ना बजरंगी की कहानी पूर्वांचल में 'खाकी, खादी और कारतूस' के गठजोड़ का सबसे खौफनाक और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-019",
@@ -1541,10 +1617,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:40 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत जीवन: दक्षिण मुंबई की गलियों से अपराध के ग्लैमर तक",
@@ -1619,7 +1695,12 @@
     ],
     "body": [
       "मुंबई अंडरवर्ल्ड के इतिहास में जब 1990 और 2000 के दशक में 'डी-कंपनी' और 'छोटा राजन' गैंग के बीच खूनी जंग चरम पर थी, तब परदे के पीछे से हथियारों के लॉजिस्टिक्स, जेलों में बंद शूटर्स को फंडिंग और सरकारी तंत्र को साधने का काम एक बेहद खूबसूरत और शातिर महिला संभाल रही थी। पुलिस रिकॉर्ड्स और क्राइम की दुनिया में उसे नाम मिला रुबीना सिराज सैयद उर्फ 'हीरोइन'। छोटा शकील की सबसे भरोसेमंद महिला सिपहसालार रही रुबीना ने अंडरवर्ल्ड के पुरुषों के एकाधिकार को तोड़कर यह साबित किया कि ग्लैमर और क्राइम का कॉकटेल कितना घातक हो सकता है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-020",
@@ -1636,10 +1717,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:39 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/security_border.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "कश्मीर घाटी / सीमावर्ती पहाड़ियां — प्रतीकात्मक राष्ट्रीय सुरक्षा रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: हरिके पत्तन का सियासी परिवार और 'लंडा' नाम का राज",
@@ -1705,7 +1786,12 @@
     "body": [
       "आधुनिक पंजाब के अंडरवर्ल्ड और अंतरराष्ट्रीय आतंकी-गैंगस्टर गठजोड़ (Terror-Gangster Nexus) के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने एक तरफ अपने ही परिवार की सियासी विरासत को छोड़कर बंदूक उठाई और दूसरी तरफ हजारों किलोमीटर दूर कनाडा के एडमोंटन में बैठकर न केवल पंजाब के व्यापारियों से करोड़ों की रंगदारी वसूली, बल्कि सीधे राज्य पुलिस के खुफिया मुख्यालय पर रॉकेट प्रोपेल्ड ग्रेनेड (RPG) दागकर देश की सुरक्षा एजेंसियों को हिला दिया—तो सबसे ऊपर नाम उभरता है लखबीर सिंह संधू उर्फ 'लंडा' (Lakhbir Singh Landa / लंडा हरिके) का।",
       "तरनतारन के हरिके पत्तन की मिट्टी से निकलकर 2017 में कनाडा भागने, वहां पाकिस्तान स्थित बब्बर खालसा इंटरनेशनल (BKI) के आतंकी हरविंदर सिंह रिंदा से हाथ मिलाने, मई 2022 में मोहाली इंटेलिजेंस मुख्यालय और दिसंबर 2022 में सरहाली थाने पर RPG हमला करवाने, दिसंबर 2023 में भारत सरकार द्वारा UAPA के तहत 'आतंकवादी' घोषित किए जाने और लॉरेंस बिश्नोई-गोल्डी बराड़ सिंडिकेट के खिलाफ दविंदर बंबीहा गिरोह के साथ महागठबंधन बनाने तक—लखबीर सिंह लंडा की कहानी अपराध, राजनीति और सीमा पार की साजिशों का सबसे सनसनीखेज दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Shahwar A",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg"
   },
   {
     "id": "art-crime-021",
@@ -1722,10 +1808,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:38 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/cyber_crime.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "डेटा सेंटर / साइबर नेटवर्क — प्रतीकात्मक साइबर अपराध फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: मेवात-भरतपुर की मिट्टी और 'साइबर नटवरलाल' का उदय",
@@ -1792,7 +1878,12 @@
     "body": [
       "भारत में डिजिटल क्रांति और सस्ते इंटरनेट के दौर में जब पारंपरिक बंदूकधारी अपराधों की जगह 'स्मार्टफोन और स्क्रीन रिकॉर्डिंग' वाले सफेदपोश साइबर अपराधों ने लेनी शुरू की, तो पूरे देश के प्रतिष्ठित नागरिकों, राजनेताओं, डॉक्टरों, व्यापारियों और युवाओं को एक ऐसे अदृश्य जाल में फंसाया गया जिससे बाहर निकलना मौत से भी बदतर लगने लगा। इस 'डिजिटल ब्लैकमेलिंग' या सेक्सटॉर्शन (Sextortion) के साम्राज्य का सबसे कुख्यात और शातिर मास्टरमाइंड उभरा वकील अहमद (Wakil Ahmad), जिसे पुलिस और मीडिया की फाइलों में आधुनिक युग का 'साइबर नटवरलाल' कहा गया।",
       "राजस्थान-हरियाणा की सीमा पर स्थित मेवात-भरतपुर (Bharatpur-Alwar-Nuh बेल्ट) के ग्रामीण इलाकों में बैठकर बिना किसी से आमने-सामने मिले महज 2 साल के भीतर 910 से अधिक लोगों को अपना शिकार बनाकर ₹3 करोड़ से ज्यादा की ठगी करने से लेकर, गांव के दर्जनों बेरोजगार युवाओं को बकायदा 'सेक्सटॉर्शन की ट्रेनिंग' देने और फर्जी सीबीआई व दिल्ली क्राइम ब्रांच अधिकारी बनकर लोगों को डराने तक—वकील अहमद की कहानी भारत के सबसे खतरनाक 'डिजिटल नटवरलाल सिंडिकेट' का एक चौंकाने वाला दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Victorgrigas",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_21.jpg"
   },
   {
     "id": "art-crime-022",
@@ -1809,10 +1900,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:37 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_1",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: वर्ली की झुग्गी और दूध बेचने वाली महिला",
@@ -1889,7 +1980,12 @@
     ],
     "body": [
       "मुंबई अंडरवर्ल्ड में जब सोने की तस्करी और सुपारी किलिंग का दौर धीमा पड़ा, तो 1990 और 2000 के दशक में नशीले पदार्थों के एक नए और शांत सिंडिकेट ने शहर को अपनी गिरफ्त में ले लिया। इस सिंडिकेट का सबसे बड़ा, अमीर और शातिर चेहरा बनी एक साधारण घरेलू महिला—शशिकला रमेश पाटणकर उर्फ 'बेबी पाटणकर'। दूध की थैलियां बेचने से लेकर 100 करोड़ रुपये से ज्यादा के नार्कोटिक्स साम्राज्य की मालकिन बनने वाली बेबी पाटणकर ने अपने जाल में न केवल मुंबई के रईसजादों और युवाओं को फंसाया, बल्कि खाकी वर्दी (पुलिस महकमे) के आला अफसरों को भी अपना पार्टनर बना लिया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-023",
@@ -1906,10 +2002,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:36 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/security_border.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "कश्मीर घाटी / सीमावर्ती पहाड़ियां — प्रतीकात्मक राष्ट्रीय सुरक्षा रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत जीवन: रोडे गांव से दमदमी टकसाल तक",
@@ -1967,7 +2063,12 @@
     ],
     "body": [
       "आधुनिक भारत के इतिहास में 1980 का दशक पंजाब के सबसे अशांत और हिंसक दौर के रूप में दर्ज है। इस पूरे कालखंड के केंद्र में एक ही चेहरा था—जरनैल सिंह भिंडरांवाले। एक शांत धार्मिक संस्था का मामूली प्रचारक कैसे कुछ ही वर्षों में देश की संप्रभुता के लिए सबसे बड़ी चुनौती बन गया और जिसने स्वर्ण मंदिर परिसर को सैन्य छावनी में तब्दील कर दिया, यह कहानी धर्म, सियासत और उग्रवाद के खतरनाक गठजोड़ का दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Shahwar A",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg"
   },
   {
     "id": "art-crime-024",
@@ -2084,10 +2185,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:34 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/chambal_badlands.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "चंबल नदी क्षेत्र (कोटा बैराज) — प्रतीकात्मक चंबल व दस्यु इतिहास फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: पंचनद की मिट्टी और जमींदारी विवाद से 'बागी' बनने तक",
@@ -2154,7 +2255,12 @@
     "body": [
       "भारत के आपराधिक इतिहास में जब भी चंबल और यमुना के बीहड़ों (Chambal Ravines) का जिक्र होता है, तो मान सिंह, पान सिंह तोमर और फूलन देवी के बाद जिस नाम ने दो दशकों तक उत्तर प्रदेश और मध्य प्रदेश की सरकारों, पुलिस बल और सियासतदानों की नींद उड़ाए रखी—वह था 'दस्यु सम्राट' निर्भय सिंह गुर्जर (Nirbhay Singh Gujjar)।",
       "एक तरफ वह खुद को बीहड़ का 'बेताज बादशाह' मानता था और रे-बैन का काला चश्मा, सैन्य वर्दी व आधुनिक AK-47 और SLR राइफल के साथ बीहड़ों में राज करता था; तो दूसरी तरफ उसके एक इशारे पर इटावा, औरैया, जालौन, भिंड और मुरैना के दर्जनों गांवों में वोट पड़ते थे और बड़े-बड़े ठेकेदारों व डॉक्टरों से करोड़ों की फिरौती वसूली जाती थी। दत्तक पुत्र श्याम जाटव और खूबसूरत डाकू सरला जाटव के साथ हुए अंदरूनी विद्रोह से लेकर, ₹2.5 लाख का इनामी बनने और 7 नवंबर 2005 को इटावा के अजीतमल के पास यूपी एसटीएफ (UP STF) के एनकाउंटर में ढेर होने तक—निर्भय गुर्जर की दास्तान चंबल के 'आखिरी बड़े दस्यु युग' का सबसे सनसनीखेज और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Piyush Tripathi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kota_Barrage_l_Chambal_River.jpg"
   },
   {
     "id": "art-crime-026",
@@ -2266,10 +2372,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:32 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/chambal_badlands.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "चंबल नदी क्षेत्र (कोटा बैराज) — प्रतीकात्मक चंबल व दस्यु इतिहास फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत जीवन: रियासतों का पतन और बगावत का रास्ता",
@@ -2336,7 +2442,12 @@
     ],
     "body": [
       "भारतीय अपराध और आजादी के फौरन बाद के राजनीतिक इतिहास में भूपत सिंह चौहान (जिन्हें 'डाकू भूपत' या भूपत मकवाना के नाम से जाना गया) का नाम सबसे अनोखे और अंतरराष्ट्रीय स्तर पर चर्चित किरदारों में शुमार है। 1948 से 1952 के बीच तत्कालीन सौराष्ट्र राज्य (वर्तमान गुजरात) में आतंक का पर्याय बने भूपत का रसूख ऐसा था कि अमेरिकी अखबार 'द न्यूयॉर्क टाइम्स' तक ने उसकी तुलना सिसिली के विद्रोही डाकुओं से की थी।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Piyush Tripathi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kota_Barrage_l_Chambal_River.jpg"
   },
   {
     "id": "art-crime-028",
@@ -2353,10 +2464,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:31 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/security_border.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "कश्मीर घाटी / सीमावर्ती पहाड़ियां — प्रतीकात्मक राष्ट्रीय सुरक्षा रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: बहावलपुर से चरमपंथ की राह",
@@ -2429,7 +2540,12 @@
     ],
     "body": [
       "भारतीय उपमहाद्वीप में संगठित सीमा पार आतंकवाद, फिदायीन हमलों और भारत-पाकिस्तान के बीच युद्ध जैसे तनावों के केंद्र में जो नाम सबसे प्रमुखता से रहा है, वह है मौलाना मसूद अजहर। आतंकी संगठन जैश-ए-मोहम्मद (JeM) का संस्थापक और संयुक्त राष्ट्र द्वारा घोषित 'ग्लोबल टेररिस्ट' मसूद अजहर भारतीय सुरक्षा एजेंसियों की सर्वाधिक वांछित सूची के शीर्ष चेहरों में शामिल है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Shahwar A",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg"
   },
   {
     "id": "art-crime-029",
@@ -2446,10 +2562,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 02:30 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/chambal_badlands.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "चंबल नदी क्षेत्र (कोटा बैराज) — प्रतीकात्मक चंबल व दस्यु इतिहास फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: तांबवे का अखाड़ा और दो सगे भाइयों की जोड़ी",
@@ -2519,7 +2635,12 @@
     "body": [
       "(नोट: भारतीय अपराध और बाहुबल के इतिहास में 'विष्णु पटेल' नाम से कोई राष्ट्रीय स्तर का चर्चित डॉन नहीं रहा है; बल्कि महाराष्ट्र के सतारा-कोयना क्षेत्र का ऐतिहासिक बागी और रॉबिनहुड 'विष्णु बाळा पाटील' (तांबव्याचा विष्णू बाळा) ही इस नाम के सबसे करीब और सबसे प्रसिद्ध ऐतिहासिक किरदार हैं।)",
       "महाराष्ट्र के सतारा जिले (कराड-पाटण) और कोयना घाटी के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने भ्रष्ट न्याय व्यवस्था और सामंती सूदखोरी के खिलाफ बंदूक उठाई, तो सबसे पहले और सबसे सम्मान के साथ नाम लिया जाता है विष्णु बाळा पाटील का—जिन्हें पूरा महाराष्ट्र 'तांबव्याचा विष्णू बाळा' के नाम से जानता है। आजादी के तुरंत बाद 1950 के दशक में एक शांत, नेक और अखाड़े में कुश्ती लड़ने वाले पहलवान से लेकर सह्याद्री के घने जंगलों का सबसे खूंखार बागी बनने, 4 साल तक पूरे पुलिस महकमे को छकाने और अंततः तत्कालीन मुख्यमंत्री यशवंतराव चव्हाण के एक शब्द पर खुद को कानून के हवाले कर फांसी के फंदे को चूमने तक—विष्णु बाळा की कहानी न्याय, प्रतिशोध और वचनबद्धता का एक ऐसा जीवंत दस्तावेज है जिस पर मराठी सिनेमा में सुपरहिट फिल्में भी बन चुकी हैं।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Piyush Tripathi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kota_Barrage_l_Chambal_River.jpg"
   },
   {
     "id": "art-crime-030",
@@ -2536,10 +2657,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:29 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: मेरठ से दिल्ली-एनसीआर और दुबई का सफर",
@@ -2612,7 +2733,12 @@
       "(नोट: भारतीय जांच एजेंसियों—NCB, NIA और CBI—के 'मोस्ट वांटेड' रिकॉर्ड्स में 'वीरेंद्र' नाम से सबसे चर्चित और हालिया अंतरराष्ट्रीय चेहरा वीरेंद्र सिंह बसोया (Virender Singh Basoya) है, जिसे भारत सरकार के 'ऑपरेशन ग्लोबल-हंट' के तहत दुबई (UAE) से गिरफ्तार कर भारत लाया गया। इसके अतिरिक्त, हरियाणा-दिल्ली अंडरवर्ल्ड में वीरेंद्र प्रताप उर्फ 'काला राणा' और बिहार-यूपी में वीरेंद्र उर्फ 'गोरख ठाकुर' भी मोस्ट वांटेड रहे हैं—नीचे मुख्य रूप से अंतरराष्ट्रीय ड्रग किंगपिन वीरेंद्र सिंह बसोया की पूरी, तथ्यात्मक और अनकही दास्तान दी गई है।)",
       "भारत के मादक पदार्थ विरोधी अभियानों और राष्ट्रीय सुरक्षा के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने बिना किसी पारंपरिक बंदूकधारी गैंग के, महज केमिकल फैक्ट्रियों, हवाला चैनलों और एन्क्रिप्टेड ऐप्स के सहारे भारत से लेकर ब्रिटेन (UK), यूरोप और खाड़ी देशों तक सिंथेटिक ड्रग्स का एक विशाल साम्राज्य खड़ा कर लिया—तो सबसे ऊपर नाम उभरता है वीरेंद्र सिंह बसोया (Virender Singh Basoya) का।",
       "मूल रूप से उत्तर प्रदेश के मेरठ (और दिल्ली-एनसीआर) से ताल्लुक रखने वाला यह शख्स कैसे दिल्ली की तिहाड़ जेल से जमानत पर बाहर आने के बाद देश छोड़कर दुबई (UAE) भाग गया, वहां से बैठकर पुणे और पश्चिमी भारत के औद्योगिक इलाकों में ₹2,500 करोड़ से अधिक कीमत की मेफेड्रोन (Mephedrone / 'म्याऊं-म्याऊं') बनाने वाली गुप्त फैक्ट्रियां चलवाईं, और अंततः अगस्त 2026 में नारकोटिक्स कंट्रोल ब्यूरो (NCB) के 'ऑपरेशन ग्लोबल-हंट' के जरिए यूएई से भारत प्रत्यर्पित किया गया—पढ़िए वीरेंद्र सिंह बसोया की पूरी, अनकही और सनसनीखेज दास्तान।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-031",
@@ -2629,10 +2755,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:28 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत जीवन: डोंगरी की गलियां और 'यंग कंपनी' का गठन",
@@ -2699,7 +2825,12 @@
     ],
     "body": [
       "मुंबई अंडरवर्ल्ड के खूनी इतिहास में 12 फरवरी 1981 की तारीख एक ऐसा काला मोड़ है जिसने शांत तस्करी और इलाकाई समझौतों के दौर को हमेशा के लिए दफनाकर दो दशकों के भयानक गैंगवार की आग सुलगा दी। इस तारीख से पहले मुंबई के डॉन समझौते की मेज पर बैठकर शहर बांटते थे, लेकिन इस दिन दक्षिण मुंबई की एक सड़क पर जो लाश गिरी, वह थी पुलिस कांस्टेबल इब्राहिम कास्कर के बड़े बेटे और दाऊद इब्राहिम के बड़े भाई शब्बीर इब्राहिम कास्कर की। शब्बीर के कत्ल ने दाऊद को एक मामूली गली के गुंडे से बदलकर देश का सबसे खूंखार और प्रतिशोधी माफिया सरगना बना दिया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-032",
@@ -2716,10 +2847,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:27 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत जीवन और पृष्ठभूमि",
@@ -2774,7 +2905,12 @@
     ],
     "body": [
       "भारतीय अपराध और समकालीन राजनीति के इतिहास में शेर सिंह राणा (वास्तविक नाम: पंकज सिंह पुंडीर) का नाम एक ऐसे विवादित किरदार के रूप में दर्ज है, जिसकी जिंदगी किसी थ्रिलर फिल्म की पटकथा जैसी लगती है। देश की राजधानी में एक मौजूदा महिला सांसद की दिनदहाड़े हत्या, देश की सबसे सुरक्षित तिहाड़ जेल से नाटकीय फरारी और बाद में राजनीति में खुद की पार्टी का गठन—राणा का जीवन जातिगत बदले, दुस्साहस और सत्ता की चाह का अनूठा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-033",
@@ -2791,10 +2927,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:26 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/court_law.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "बॉम्बे हाई कोर्ट परिसर — प्रतीकात्मक न्यायिक व कानून रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "पारिवारिक पृष्ठभूमि: महिया जाति का मान और घरेलू जीवन",
@@ -2872,7 +3008,12 @@
     ],
     "body": [
       "गुजरात के सौराष्ट्र क्षेत्र और पोरबंदर के तटीय इलाके में जब 1980 के दशक में कानून-व्यवस्था पूरी तरह चरमरा चुकी थी, तब गांधी की इस अहिंसक जन्मभूमि पर सफेद साड़ी, माथे पर बड़ा लाल तिलक और हाथों में रिवॉल्वर लिए एक महिला का एकछत्र राज कायम हुआ। उस महिला को दुनिया ने नाम दिया संतोखबेन जडेजा उर्फ 'गॉडमदर'। एक घरेलू गृहिणी से निकलकर पति के कातिलों को चुन-चुनकर खत्म करने, माफिया सिंडिकेट की कमान संभालने और अंततः गुजरात विधानसभा की चौखट तक पहुंचने वाली संतोखबेन की कहानी भारतीय अपराध और राजनीति के इतिहास का सबसे हैरान कर देने वाला अध्याय है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Aleksandr Zykov from Russia",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:View_of_Bombay_High_court_from_Oval_Maidan.jpg"
   },
   {
     "id": "art-crime-034",
@@ -2889,10 +3030,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:25 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/security_border.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "कश्मीर घाटी / सीमावर्ती पहाड़ियां — प्रतीकात्मक राष्ट्रीय सुरक्षा रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: अहमदाबाद का जुहापुरा और संस्कृत बोलने वाला छात्र",
@@ -2960,7 +3101,12 @@
     "body": [
       "भारतीय खुफिया एजेंसियों और राष्ट्रीय जांच एजेंसी (NIA) के मोस्ट वांटेड अपराधियों के इतिहास में कुछ ऐसे नाम दर्ज हैं जिनकी कहानी किसी भी जासूसी थ्रिलर को मात दे सकती है। इन्हीं नामों में एक बेहद चौंकाने वाला नाम है आलमजेब अफरीदी (Alamzeb Afridi) का, जिसे सुरक्षा फाइलों में 'मोहम्मद रफीक', 'जावेद' और 'आलमजेब खान' के नामों से भी जाना जाता है।",
       "अहमदाबाद के जुहापुरा की गलियों में पला-बढ़ा एक ऐसा छात्र जो स्कूल के दिनों में फर्राटेदार संस्कृत (Sanskrit) बोलता और लिखता था, वह कैसे पहले प्रतिबंधित संगठन सिमी (SIMI) का कट्टर कैडर बना, फिर 2008 के अहमदाबाद सिलसिलेवार बम धमाकों की साजिश का हिस्सा रहा, और करीब 8 साल तक पूरे देश की पुलिस की आंखों में धूल झोंकते हुए बेंगलुरु के बाहरी इलाके में एक साधारण एसी (AC) मैकेनिक बनकर छिपा रहा—पढ़िए आलमजेब अफरीदी की पूरी, तथ्यात्मक और अनकही दास्तान।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Shahwar A",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg"
   },
   {
     "id": "art-crime-035",
@@ -2977,10 +3123,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:24 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: धौरहरा गांव, भाई पांचू सिंह का एनकाउंटर और मुंबई कनेक्शन",
@@ -3047,7 +3193,12 @@
     "body": [
       "पूर्वांचल के अंडरवर्ल्ड और बाहुबल के इतिहास में जब भी किसी ऐसे अपराधी का जिक्र होता है जो किसी फिल्मी 'भूत' (Ghost) की तरह दशकों से सक्रिय है—जिसके नाम से वाराणसी से लेकर लखनऊ तक के बड़े से बड़े बाहुबली चौकन्ने रहते हैं, लेकिन जिसकी एक अदद असली तस्वीर या फिंगरप्रिंट तक उत्तर प्रदेश पुलिस और एसटीएफ के रिकॉर्ड्स में मौजूद नहीं है—तो सबसे पहला और सबसे रहस्यमयी नाम उभरता है इंद्रदेव सिंह उर्फ 'बीकेडी' (BKD)।",
       "वाराणसी के चौबेपुर थाना क्षेत्र स्थित धौरहरा गांव—जो खुद माफिया डॉन से एमएलसी बने बृजेश सिंह का पैतृक गांव है—उसी गांव की मिट्टी में जन्मा इंद्रदेव सिंह उर्फ बीकेडी कभी बृजेश सिंह के ही कुनबे और गांव का पड़ोसी हुआ करता था। लेकिन बड़े भाई पांचू सिंह के पुलिस एनकाउंटर और गांव की खूनी अदावत ने बीकेडी को बृजेश सिंह का सबसे बड़ा जानी दुश्मन बना दिया। मुन्ना बजरंगी के सबसे भरोसेमंद शार्पशूटर और रणनीतिकार से लेकर बृजेश सिंह के चचेरे भाई सतीश सिंह की सरेआम हत्या करने और भेष बदलकर झांसी जेल में मुन्ना बजरंगी से मिलने जाने तक—बीकेडी की कहानी पूर्वांचल के सबसे खौफनाक प्रतिशोध का अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-036",
@@ -3064,10 +3215,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:23 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "पारिवारिक व व्यक्तिगत पृष्ठभूमि: दीनपुर गांव से होटल मैनेजमेंट तक",
@@ -3145,7 +3296,12 @@
     ],
     "body": [
       "दिल्ली-एनसीआर और हरियाणा के अपराध इतिहास में जब भी आधुनिक, इंटरनेट-संचालित और सीमा पार से चलने वाले संगठित गैंगवार की बात होती है, तो सबसे चर्चित चेहरा उभरता है कपिल सांगवान उर्फ 'नंदू'। होटल मैनेजमेंट की पढ़ाई बीच में छोड़कर जुर्म की राह चुनने वाला नंदू, पैरोल के दौरान फर्जी पासपोर्ट पर देश छोड़कर ब्रिटेन (लंदन) जा बैठा। वहां से वीओआईपी (VoIP) कॉल्स और वर्चुअल नेटवर्क के जरिए रंगदारी, जमीन विवादों में दखल और नफे सिंह राठी जैसे कद्दावर राजनेता की हत्या की जिम्मेदारी लेकर उसने भारतीय सुरक्षा एजेंसियों के लिए एक बड़ी अंतरराष्ट्रीय चुनौती खड़ी कर दी।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-037",
@@ -3162,10 +3318,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:22 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/security_border.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "कश्मीर घाटी / सीमावर्ती पहाड़ियां — प्रतीकात्मक राष्ट्रीय सुरक्षा रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: पाकिस्तान की जड़ें, चार नाम और भारतीय पत्नी का अनकहा पहलू",
@@ -3231,7 +3387,12 @@
     "body": [
       "भारतीय सुरक्षा एजेंसियों और राष्ट्रीय जांच एजेंसी (NIA) की 'मोस्ट वांटेड' सूची में जिन टॉप इनामी भगोड़ों पर ₹10,00,000 (दस लाख रुपये) का इनाम घोषित है, उनमें एक बेहद रहस्यमयी और खतरनाक नाम दर्ज है—गुलाम सरवर (Ghulam Sarwar / Gulam Sarbar)। सरकारी फाइलों और खुफिया डोजियर में वह एक नहीं, बल्कि चार अलग-अलग नामों—अबू बिलाल, अबू सरवर, फिरदौस और राजू—से जाना जाता है।",
       "7 सितंबर 2011 को राजधानी दिल्ली के सबसे संवेदनशील न्यायिक परिसरों में से एक दिल्ली हाईकोर्ट के गेट नंबर-5 पर हुए भीषण ब्रीफकेस बम विस्फोट (जिसमें 15 निर्दोष लोगों की जान गई थी और 70 से अधिक घायल हुए थे) में मुख्य हमलावरों में से एक के रूप में गुलाम सरवर का नाम सामने आया। सीमा पार से घुसपैठ कर जम्मू-कश्मीर के किश्तवाड़ और उधमपुर के दुर्गम इलाकों में स्लीपर सेल खड़ा करने से लेकर देश की राजधानी में धमाका करने और फिर गुमनामी के अंधेरे में गायब हो जाने तक—गुलाम सरवर की कहानी खुफिया तंत्र, सीमा पार की साजिशों और एक अनसुलझे शिकंजे का सनसनीखेज दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Shahwar A",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg"
   },
   {
     "id": "art-crime-038",
@@ -3248,10 +3409,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:21 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: रूपनचक गांव और छात्र राजनीति से सफर की शुरुआत",
@@ -3333,7 +3494,12 @@
     "body": [
       "बिहार के सारण प्रमंडल और विशेष रूप से गोपालगंज जिले के राजनीतिक और आपराधिक गलियारों में मई 2020 का महीना एक ऐसे रक्तरंजित मोड़ के रूप में दर्ज है जिसने पूरे राज्य की सियासत को हिलाकर रख दिया था। इस खूनी संघर्ष के केंद्र में जो सबसे चर्चित और विवादास्पद किरदार उभरा, वह नाम है जयप्रकाश यादव उर्फ 'जेपी यादव'।",
       "एक तरफ वह छात्र राजनीति से निकला भाकपा माले (CPI-ML) का युवा नेता और जिला परिषद अध्यक्ष पद का दावेदार था, जिसकी आंखों के सामने मई 2020 की एक शाम उसके बूढ़े माता-पिता और बड़े भाई को गोलियों से भून दिया गया; तो दूसरी तरफ पुलिस रिकॉर्ड्स में वह कुख्यात गैंगस्टर विशाल सिंह सिंडिकेट का वह खूंखार सरगना बना जिस पर हत्या, रंगदारी, लूट और अवैध हथियार (Mini Gun Factory) बनाने तक के 10 से अधिक संगीन मुकदमे दर्ज हुए। राजनीति की महत्वाकांक्षा, पूरे परिवार के उजड़ने का दर्द और प्रतिशोध की आग में झुलसकर मोस्ट वांटेड बनने की जेपी यादव की कहानी बिहार के बाहुबल और गैंगवार का एक बेहद सनसनीखेज दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-039",
@@ -3350,10 +3516,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:20 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: फाजिल्का की जमींदारी और 90 के दशक का उभार",
@@ -3419,7 +3585,12 @@
     "body": [
       "पंजाब की राजनीति और संगठित अपराध (Organized Crime) के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने 'गैंगस्टर से माननीय' बनने की सबसे महत्वाकांक्षी और सफल कोशिश की—और जिसकी एक हत्या ने पूरे पंजाब के अंडरवर्ल्ड को हमेशा के लिए दो हिस्सों में बांटकर सोशल मीडिया पर मौत का जश्न मनाने की परंपरा शुरू की—तो सबसे ऊपर नाम उभरता है जसविंदर सिंह उर्फ 'रॉकी' (Jaswinder Singh Rocky) का।",
       "फाजिल्का के एक संपन्न कृषि परिवार से निकलकर 1990 के दशक में अपराध की दुनिया में कदम रखने, उत्तर प्रदेश के कुख्यात बाहुबली मुख्तार अंसारी के साथ गहरे संबंध बनाने, 23 संगीन मुकदमों में से 18 में बरी होकर 2012 के पंजाब विधानसभा चुनाव में बतौर निर्दलीय उम्मीदवार 39,000 से अधिक वोट हासिल करने और अंततः 30 अप्रैल 2016 को हिमाचल प्रदेश के परवाणू में अपने ही पुराने साथियों (जयपाल भुल्लर और गुरप्रीत सेखों) की गोलियों का शिकार होने तक—जसविंदर सिंह रॉकी की कहानी पंजाब में 'खादी और कारतूस' के गठजोड़ का सबसे चर्चित और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-040",
@@ -3436,10 +3607,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:19 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: बवाना गांव की मिट्टी और 'नीतू दाबोदिया' की पाठशाला",
@@ -3516,7 +3687,12 @@
     "body": [
       "बाहरी दिल्ली (Outer Delhi) और हरियाणा के संगठित अपराध के इतिहास में जब भी किसी ऐसे गैंगस्टर का जिक्र होता है जिसने एक ही गांव की मिट्टी से उठकर अपने ही पुराने साथी और हमनाम प्रतिद्वंद्वी नीरज सहरावत उर्फ 'नीरज बवानिया' के खिलाफ आर-पार की खूनी जंग छेड़ दी—और सलाखों के पीछे रहकर भी लॉरेंस बिश्नोई व जितेंद्र गोगी सिंडिकेट के साथ हाथ मिलाकर दिल्ली के अंडरवर्ल्ड का पूरा नक्शा बदल दिया—तो सबसे ऊपर नाम आता है राजेश उर्फ 'कर्मबीर' उर्फ 'राजेश बवानिया'।",
       "43 से अधिक हत्या, रंगदारी, लूट और मकोका (MCOCA) के संगीन मुकदमों का सामना कर रहे राजेश बवानिया की कहानी दिल्ली के देहाती इलाकों में प्रॉपर्टी, टोल वसूली, सट्टा बाजार और 'एक ही गुरु के दो चेलों' के बीच छिड़े सबसे रक्तरंजित गृहयुद्ध का एक सनसनीखेज दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-041",
@@ -3533,10 +3709,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:18 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: अखाड़े की मिट्टी से 'पहलवान' का खिताब",
@@ -3608,7 +3784,12 @@
     ],
     "body": [
       "दिल्ली-एनसीआर और पश्चिमी उत्तर प्रदेश के अपराध इतिहास में जब 1990 के दशक के अंत और 2000 के दशक की शुरुआत में संगठित अपराध का नया दौर शुरू हुआ, तो कई ऐसे चेहरे उभरे जिन्होंने पारंपरिक अखाड़ों और देहाती रसूख को छोड़कर आधुनिक हथियारों और हाईवे डकैती का रास्ता चुना। इन्हीं कुख्यात नामों में एक था विजय सिंह उर्फ 'पहलवान'। बहुत कम लोग जानते हैं कि दिल्ली के हाई-प्रोफाइल सेक्स सिंडिकेट की सरगना बनी गीता अरोड़ा उर्फ 'सोनू पंजाबन' के अपराध की दुनिया में कदम रखने के पीछे सबसे बड़ा मोड़ इसी शख्स की शादी और फिर उसका खूनी अंत था। अखाड़े में दांव-पेंच आजमाने वाले एक कद्दावर पहलवान से लेकर दिल्ली, हरियाणा और यूपी पुलिस के लिए 'मोस्ट वांटेड' बनने और फिर उत्तर प्रदेश स्पेशल टास्क फोर्स (UP STF) की गोलियों का शिकार होने तक—विजय सिंह उर्फ पहलवान की कहानी जुर्म, वर्चस्व और अधूरे अंजाम का एक चौंकाने वाला अध्याय है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-042",
@@ -3625,10 +3806,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:17 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: अमृतसर से कनाडा के ब्रैम्पटन का मीडिया व खेल प्रमोटर",
@@ -3695,7 +3876,12 @@
     "body": [
       "पंजाब की मिट्टी का सबसे लोकप्रिय पारंपरिक खेल कबड्डी जब करोड़ों रुपये के अंतरराष्ट्रीय टूर्नामेंटों, सट्टेबाजी और एनआरआई (NRI) फेडरेशनों की चमक-दमक में बदला, तो इसके पीछे अपराध और वर्चस्व की एक बेहद खूनी बिसात भी बिछ गई। इस काले खेल का सबसे चर्चित और विवादास्पद नाम उभरा कनाडा के ब्रैम्पटन में रहने वाला भारतीय मूल का मीडिया संचालक व कबड्डी प्रमोटर—सनोवर ढिल्लों (जिसे पुलिस फाइलों और मीडिया में 'स्नोवर ढिल्लों' या 'सनोबर ढिल्लों' के नाम से जाना जाता है)।",
       "14 मार्च 2022 की शाम जालंधर के मल्लियां खुर्द गांव में चल रहे कबड्डी टूर्नामेंट के दौरान अंतरराष्ट्रीय कबड्डी खिलाड़ी और 'मेजर लीग कबड्डी फेडरेशन' के अध्यक्ष संदीप सिंह संधू उर्फ 'संदीप नांगल अंबियां' ('Gladiator') की दिनदहाड़े गोलियों से भूनकर हत्या कर दी गई। पंजाब पुलिस की जांच में जब इस हत्याकांड की परतें खुलीं, तो चौंकाने वाला खुलासा हुआ कि इसकी साजिश पंजाब की गलियों में नहीं, बल्कि हजारों किलोमीटर दूर कनाडा में बैठे सनोवर ढिल्लों द्वारा रची गई थी। अमृतसर से कनाडा जाकर टीवी-रेडियो प्रोड्यूसर बनने से लेकर, कबड्डी फेडरेशनों पर कब्जे की जंग और उत्तर भारत के सबसे खूंखार गैंगस्टरों (कौशल चौधरी, अमित डागर, लक्की पटियाल और सुखा दुनेके) के साथ हाथ मिलाने तक—सनोवर ढिल्लों की कहानी खेल, मीडिया, राजनीति और अंतरराष्ट्रीय अंडरवर्ल्ड के गठजोड़ का एक सनसनीखेज दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-043",
@@ -3712,10 +3898,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:16 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/court_law.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "बॉम्बे हाई कोर्ट परिसर — प्रतीकात्मक न्यायिक व कानून रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: सैंटो डोमिंगो की गलियों से नाइटक्लब साम्राज्य तक",
@@ -3783,7 +3969,12 @@
       "(नोट: अंतरराष्ट्रीय नारकोटिक्स और FBI/DEA के डोजियर में 'सीजर अर्तिज़ु' के नाम से चर्चित कैरेबियन का सबसे कुख्यात ड्रग लॉर्ड सीजर एमिलियो पेराल्टा उर्फ 'सीजर एल अबुसाडोर' (César Emilio Peralta / 'The Abuser') है, जो सैंटो डोमिंगो और अमेरिका के बीच कोकीन व सिंथेटिक ड्रग्स का सबसे बड़ा साम्राज्य चलाता था।)",
       "वैश्विक ड्रग कार्टेल और कैरेबियन अंडरवर्ल्ड के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने एक साधारण नाइटक्लब कर्मचारी और बाउंसर के रूप में शुरुआत कर महज एक दशक के भीतर पूरे डोमिनिकन रिपब्लिक, प्यूर्टो रिको और अमेरिका के पूर्वी तट (New York, Miami) तक कोकीन तस्करी का एक समानांतर साम्राज्य खड़ा कर लिया—तो सबसे ऊपर नाम उभरता है सीजर एमिलियो पेराल्टा (सीजर अर्तिज़ु / 'सीजर एल अबुसाडोर') का।",
       "एक तरफ वह सैंटो डोमिंगो के सबसे महंगे नाइटक्लबों और वीआईपी लाउंज का मालिक बनकर राजनेताओं, पुलिस अधिकारियों और सेलिब्रिटीज की मेजबानी करता था, तो दूसरी तरफ उसके गुप्त कंटेनरों और स्पीडबोट्स के जरिए दक्षिण अमेरिका (कोलंबिया और वेनेजुएला) से हजारों किलो कोकीन अमेरिका पहुंचाई जाती थी। अमेरिकी ट्रेजरी विभाग द्वारा 'नार्को-किंगपिन' घोषित किए जाने से लेकर, 2019 में बेसबॉल दिग्गज डेविड ऑर्टिज़ (David Ortiz) पर हुए जानलेवा हमले में नाम उछलने और अंततः कोलंबिया के कार्टाजेना (Cartagena) में एक गुप्त ऑपरेशन में दबोचे जाने तक—सीजर की दास्तान सत्ता, चमक-दमक और सफेद पाउडर के काले खेल का सबसे सनसनीखेज दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Aleksandr Zykov from Russia",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:View_of_Bombay_High_court_from_Oval_Maidan.jpg"
   },
   {
     "id": "art-crime-044",
@@ -3800,10 +3991,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:15 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_2",
     "highlights": [
       "पारिवारिक व व्यक्तिगत पृष्ठभूमि: मऊ की जमीन और जरायम की दुनिया में कदम",
@@ -3871,7 +4062,12 @@
     ],
     "body": [
       "उत्तर प्रदेश के पूर्वांचल—खासकर मऊ, जौनपुर, वाराणसी, गाजीपुर और सीमावर्ती बिहार के अपराध इतिहास में जब अत्याधुनिक ऑटोमैटिक असॉल्ट राइफलों (AK-47) से चलने वाले सुपारी किलिंग सिंडिकेट का नाम आता है, तो सबसे कुख्यात चेहरों में गिना जाता है सुमित सिंह उर्फ 'मोनू चवन्नी'। मुख्तार अंसारी और बृजेश सिंह जैसे पुराने माफिया सिंडिकेट्स के कमजोर पड़ने के बाद उभरी नई पीढ़ी के अपराधियों में सुमित सिंह वह खूंखार कांट्रैक्ट किलर था जिसने पूर्वांचल के सफेदपोश नेताओं, ठेकेदारों और कोल माफियाओं के लिए दर्जनों खूनी वारदातों को अंजाम दिया। यूपी और बिहार पुलिस के लिए सिरदर्द बने इस ₹1,00,000 के इनामी शूटर का अंत जौनपुर के बदलापुर में यूपी एसटीएफ के साथ हुई भीषण मुठभेड़ में हुआ।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-045",
@@ -3888,10 +4084,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:14 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/court_law.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "बॉम्बे हाई कोर्ट परिसर — प्रतीकात्मक न्यायिक व कानून रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: महरूपुर की मिट्टी और मुख्तार से बेहद करीबी रिश्तेदारी",
@@ -3963,7 +4159,12 @@
     "body": [
       "उत्तर प्रदेश के पूर्वांचल माफिया सिंडिकेट (गैंग IS-191) के खूनी इतिहास में मुन्ना बजरंगी, संजीव जीवा और मुख्तार अंसारी जैसे नामों ने भले ही अखबारों और टीवी चैनलों पर सबसे ज्यादा सुर्खियां बटोरी हों, लेकिन इस पूरे काले साम्राज्य का असली 'थिंक-टैंक', 'फाइनेंस प्लानर' और सबसे घातक निशानेबाज पर्दे के पीछे छिपा रहा। अपराध की फाइलों और खुफिया एजेंसियों (CBI, IB और UP STF) के डोजियर में उस शख्स को अताउर्रहमान उर्फ 'बाबू' उर्फ 'सिकंदर' के नाम से जाना जाता है।",
       "जहाँ गिरोह के बाकी गुर्गे खुलेआम असलहे लहराते और दहशत फैलाते थे, वहीं सिकंदर सूट-बूट पहनकर, हाथ में नंबर लॉक वाली अटैची लिए एक संभ्रांत कॉरपोरेट बिजनेसमैन के भेष में घूमता था। 1993 के दिल्ली अपहरण कांड से लेकर 1997 के नंदकिशोर रूंगटा मर्डर और 2005 के सनसनीखेज कृष्णानंद राय हत्याकांड तक, हर बड़े ऑपरेशन की फुल-प्रूफ पटकथा इसी शख्स ने लिखी। पिछले करीब तीन दशकों से सीबीआई और यूपी पुलिस के लिए वह एक ऐसा 'अदृश्य भूत' बना हुआ है, जिसकी केवल एक 30 साल पुरानी धुंधली ब्लैक-एंड-व्हाइट तस्वीर ही पुलिस रिकॉर्ड्स में मौजूद है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Aleksandr Zykov from Russia",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:View_of_Bombay_High_court_from_Oval_Maidan.jpg"
   },
   {
     "id": "art-crime-046",
@@ -3980,10 +4181,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:13 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "पारिवारिक व व्यक्तिगत पृष्ठभूमि: मेरठ से जरायम की दुनिया में कदम",
@@ -4061,7 +4262,12 @@
     ],
     "body": [
       "दिल्ली-एनसीआर, हरियाणा और पश्चिमी उत्तर प्रदेश के संगठित अपराध गलियारे में जब पुराने डॉन जेलों में बंद हुए, तो कमउम्र शार्पशूटरों के एक नए और खूंखार नेटवर्क ने पुलिस और व्यापारियों में दहशत फैला दी। इस आधुनिक और हाई-टेक क्राइम सिंडिकेट का एक प्रमुख चेहरा बना अतुल उर्फ 'मोटा'। मेरठ की तंग गलियों से सुपारी किलिंग की शुरुआत करने वाला अतुल मोटा, अपने साथी सन्नी काकरान के साथ मिलकर दिल्ली के कुख्यात जितेंद्र गोगी और दीपक बॉक्सर गिरोह का मुख्य शूटर बन गया। तीन राज्यों की पुलिस के लिए सिरदर्द बने और ₹1.20 लाख के इनामी अतुल मोटा का आपराधिक इतिहास आधुनिक अंडरवर्ल्ड के बदलते तौर-तरीकों की एक सनसनीखेज तस्वीर पेश करता है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-047",
@@ -4078,10 +4284,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:12 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: 'सुंदर डाकू' के गांव की मिट्टी और पहला कत्ल",
@@ -4152,7 +4358,12 @@
     ],
     "body": [
       "उत्तर प्रदेश के ग्रेटर नोएडा, गाजियाबाद और पश्चिमी यूपी के अपराध इतिहास में जब भी किसी ऐसे गैंगस्टर का जिक्र होता है जिसने जेल की सलाखों के पीछे बैठकर भी बाहर गोलियों की बौछार करवाई और चुनाव जीते, तो सबसे पहला नाम उभरता है अनिल नागर उर्फ 'अनिल दुजाना'। कभी पश्चिमी यूपी के कुख्यात माफिया सुंदर भाटी का जानी दुश्मन रहा दुजाना, अपने बेखौफ अंदाज, AK-47 राइफल चलाने के जुनून और अदालत परिसर में सगाई करने जैसी नाटकीय घटनाओं के कारण दिल्ली-एनसीआर के अंडरवर्ल्ड में 'पश्चिमी यूपी का छोटा शकील' कहलाता था। 18 हत्याओं समेत 62 से अधिक संगीन मुकदमों में वांछित रहे इस खूंखार अपराधी का साम्राज्य मई 2023 में मेरठ के पास यूपी एसटीएफ (UP STF) की गोलियों के साथ हमेशा के लिए समाप्त हो गया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-048",
@@ -4169,10 +4380,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:11 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/security_border.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "कश्मीर घाटी / सीमावर्ती पहाड़ियां — प्रतीकात्मक राष्ट्रीय सुरक्षा रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत जीवन: स्पेशल फोर्स से जिहाद की राह",
@@ -4241,7 +4452,12 @@
     ],
     "body": [
       "दक्षिण एशिया में आतंकी नेटवर्क, गुरिल्ला युद्ध और सीमा पार हमलों के सबसे घातक चेहरों में मोहम्मद इलियास कश्मीरी का नाम शीर्ष पर आता है। वह आतंकी संगठन हरकत-उल-जिहाद-अल-इस्लामी (HuJI) के कश्मीर विंग और अपनी घातक यूनिट '313 ब्रिगेड' का प्रमुख था। सैन्य प्रशिक्षण, गुरिल्ला रणनीति और अंतरराष्ट्रीय आतंकी सिंडिकेट के साथ गठजोड़ के दम पर वह उस मुकाम तक पहुंचा जहाँ पश्चिमी मीडिया और खुफिया एजेंसियों ने उसे \"दुनिया का सबसे खतरनाक गुरिल्ला कमांडर\" तक करार दिया था।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Shahwar A",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg"
   },
   {
     "id": "art-crime-049",
@@ -4258,10 +4474,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:10 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: भायखला की गलियां और 'बचकाना' उपनाम का राज",
@@ -4327,7 +4543,12 @@
     "body": [
       "1990 के दशक की मुंबई—जब दक्षिण मुंबई की हर गली, हर बार और हर फिल्म स्टूडियो पर अंडरवर्ल्ड डॉन दाऊद इब्राहिम, छोटा शकील और छोटा राजन की गोलियों का राज चलता था—उस दौर में कुछ ऐसे नाम उभरे जो खुद डॉन की कुर्सी पर तो नहीं बैठे, लेकिन उनके एक इशारे पर मुंबई की सड़कों पर खून की नदियां बह जाती थीं। इस फेहरिस्त का सबसे निर्दयी और बेखौफ नाम था—इलियास बचकाना (Ilyas Bachkana)।",
       "कम उम्र और दुबले-पतले कद के कारण अंडरवर्ल्ड में 'बचकाना' के नाम से कुख्यात हुए इस शार्पशूटर ने कैसे दक्षिण मुंबई के भायखला और नागपाड़ा की झुग्गियों से निकलकर दाऊद इब्राहिम और छोटा शकील के सबसे भरोसेमंद 'हिटमैन' के रूप में पहचान बनाई, फिर कैसे अंडरवर्ल्ड की आपसी फूट (दाऊद बनाम छोटा राजन और सुभाष सिंह ठाकुर गुट) के बीच उसने अपना अलग खौफ कायम किया, और अंततः इंटरपोल व मुंबई क्राइम ब्रांच के शिकंजे में फंसकर सलाखों के पीछे पहुंचा—पढ़िए इलियास बचकाना की पूरी, तथ्यात्मक और अनकही दास्तान।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-050",
@@ -4450,10 +4671,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:08 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत जीवन: कुनार की पहाड़ियों से बॉम्बे की गलियों तक",
@@ -4534,7 +4755,12 @@
     ],
     "body": [
       "मुंबई अंडरवर्ल्ड के इतिहास में जब 'डी-कंपनी' का वजूद भी नहीं था, तब मायानगरी की सड़कों पर छह फीट से ऊंचे, चौड़े सीने और पठानी सूट पहनने वाले पश्तूनों की एक आवाज पर पूरा बाजार थम जाता था। इस खौफनाक दौर का बेताज बादशाह था अब्दुल करीम शेर खान उर्फ 'करीम लाला'। अफगानिस्तान के पहाड़ों से आकर बॉम्बे के डॉक्स पर कुली का काम करने से लेकर देश के पहले संगठित माफिया सिंडिकेट 'पठान गैंग' की नींव रखने वाले करीम लाला की कहानी अपराध, कबायली वफादारी और खूनी गैंगवार का एक ऐतिहासिक दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-052",
@@ -4551,10 +4777,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:07 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत जीवन: तिलक नगर की गलियों से अपराध की शुरुआत",
@@ -4635,7 +4861,12 @@
     ],
     "body": [
       "मुंबई अंडरवर्ल्ड के इतिहास में दाऊद इब्राहिम के वर्चस्व को जिसने सबसे कड़ी और खूनी चुनौती दी, वह नाम है राजेंद्र सदाशिव निखलजे उर्फ 'छोटा राजन'। कभी दाऊद के सबसे भरोसेमंद सिपहसालार रहे राजन ने 1993 के मुंबई बम धमाकों के बाद डी-कंपनी से बगावत कर खुद को 'देशभक्त डॉन' के रूप में पेश किया। मुंबई के उपनगरों से लेकर दुबई, बैंकॉक, जकार्ता और अंततः दिल्ली की तिहाड़ जेल तक फैला उसका जीवन अपराध, प्रतिशोध और खुफिया तंत्र की जटिल दुनिया का एक बड़ा अध्याय है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-053",
@@ -4652,10 +4883,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:06 IST",
     "readTime": "9 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "पारिवारिक पृष्ठभूमि: गांव का लड़का और अपराध की पहली सीढ़ी",
@@ -4800,7 +5031,12 @@
     ],
     "body": [
       "दिल्ली-एनसीआर के अंडरवर्ल्ड में जब पारंपरिक सिंडिकेट कमजोर पड़े, तो उत्तर भारत में गैंगवार का एक नया और हिंसक दौर शुरू हुआ। इस नए दौर का सबसे चर्चित और खूंखार चेहरा बना नीरज सहरावत उर्फ 'नीरज बवाना'। दिल्ली के बाहरी इलाके से उठकर तिहाड़ जेल की हाई-सिक्योरिटी सेल तक पहुंचने वाले नीरज बवाना ने रंगदारी, सुपारी किलिंग, जमीन कब्जों और जेल वैन के भीतर तक चलने वाली खूनी गैंगवार से दिल्ली पुलिस और सुरक्षा एजेंसियों के लिए सिरदर्द खड़ा कर दिया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-054",
@@ -4817,10 +5053,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:05 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत जीवन: प्रशासनिक परिवार से खाकी की कमान",
@@ -4909,7 +5145,12 @@
     ],
     "body": [
       "महाराष्ट्र पुलिस और भारतीय नौकरशाही के इतिहास में ऐसा शायद ही कभी हुआ हो कि देश की आर्थिक राजधानी का एक मौजूदा पुलिस कमिश्नर अपने ही गृह मंत्री पर 100 करोड़ रुपये प्रति माह की अवैध वसूली का लिखित आरोप लगा दे, खुद कई आपराधिक मुकदमों में घिरकर महीनों तक लापता हो जाए और अदालत उसे 'भगोड़ा' घोषित कर दे। यह पूरी पटकथा 1988 बैच के आईपीएस अधिकारी परमबीर सिंह के इर्द-गिर्द घूमती है—एक ऐसा आईपीएस अफसर जिसने अपने तीन दशकों से ज्यादा के करियर में अंडरवर्ल्ड के खात्मे, हाई-प्रोफाइल एनकाउंटर्स, सियासी रसूख और प्रशासनिक पतन के सबसे नाटकीय मोड़ देखे।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-055",
@@ -4926,10 +5167,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:04 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/chambal_badlands.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "चंबल नदी क्षेत्र (कोटा बैराज) — प्रतीकात्मक चंबल व दस्यु इतिहास फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत जीवन: शोषण, बाल विवाह और उत्पीड़न की भट्टी",
@@ -4983,7 +5224,12 @@
     ],
     "body": [
       "चंबल के बीहड़ों से निकलकर देश की सर्वोच्च लोकतांत्रिक संस्था यानी संसद तक का सफर तय करने वाली फूलन देवी का जीवन केवल एक बागी की कहानी नहीं है। यह जातिगत उत्पीड़न, लिंगभेद, बदले की भीषण आग और सामाजिक न्याय की जटिल राजनीति का ऐसा कच्चा दस्तावेज है, जिसने पूरी दुनिया का ध्यान खींचा।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Piyush Tripathi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kota_Barrage_l_Chambal_River.jpg"
   },
   {
     "id": "art-crime-056",
@@ -5000,10 +5246,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:03 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: बिकरू गांव का 'पंडित जी' और बचपन की दबंगई",
@@ -5080,7 +5326,12 @@
     "body": [
       "उत्तर प्रदेश के कानपुर और आसपास के जिलों के राजनीतिक व आपराधिक इतिहास में जब भी किसी ऐसे बाहुबली का जिक्र होता है जिसने खाकी और खादी के गठजोड़ से अपने गांव में एक 'समानांतर सरकार' खड़ी कर ली थी—और जो खुद भी अचूक निशानेबाज (Sharpshooter) व भारी हथियारों का शौकीन था—तो सबसे ऊपर नाम उभरता है विकास दुबे का।",
       "30 वर्षों तक 60 से अधिक हत्या, लूट, अपहरण और रंगदारी के संगीन मुकदमों में नामजद रहने के बावजूद जिस शख्स पर कानून का हाथ नहीं पहुंच सका, उसी विकास दुबे ने 2-3 जुलाई 2020 की दरमियानी रात अपने ही गांव बिकरू में दबिश देने आई पुलिस टीम पर जेसीबी (JCB) से रास्ता रोककर और छतों से अंधाधुंध गोलियां बरसाकर 8 पुलिसकर्मियों (एक डीएसपी समेत) को शहीद कर दिया। इस 'बिकरू कांड' के बाद ₹5 लाख का इनामी बनने से लेकर, मध्य प्रदेश के उज्जैन में महाकाल मंदिर परिसर से नाटकीय गिरफ्तारी और फिर 10 जुलाई 2020 को कानपुर के भौंती हाईवे पर यूपी एसटीएफ (UP STF) की मुठभेड़ में मारे जाने तक—विकास दुबे की कहानी उत्तर प्रदेश के अपराध-राजनीति मॉडल के उदय और अंत का सबसे चर्चित दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-057",
@@ -5097,10 +5348,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:02 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: जठेड़ी गांव की मिट्टी और 'काला' उपनाम का राज",
@@ -5167,7 +5418,12 @@
     "body": [
       "उत्तर भारत (हरियाणा, दिल्ली, पंजाब, राजस्थान और पश्चिमी उत्तर प्रदेश) के संगठित अपराध (Organized Crime) के इतिहास में जब भी किसी ऐसे गैंगस्टर का जिक्र होता है जिसने एक छोटे से गांव के केबल ऑपरेटर से शुरुआत कर महज एक दशक के भीतर 200 से अधिक शूटरों का सिंडिकेट खड़ा कर लिया—और जिसे दिल्ली, हरियाणा व राजस्थान की पुलिस ने 'मकोका (MCOCA)' और ₹7 लाख के इनाम के साथ भारत का सबसे खतरनाक मोस्ट वांटेड अपराधी घोषित किया—तो सबसे ऊपर नाम उभरता है संदीप उर्फ 'काला जठेड़ी' का।",
       "संदीप के जेल में बंद लॉरेंस बिश्नोई का सबसे बड़ा रणनीतिक साझेदार बनने से लेकर, फरवरी 2020 में हरियाणा एसटीएफ के शिकंजे से फिल्मी अंदाज में फरार होने, फिर नेपाल और थाईलैंड के रास्ते दुबई (UAE) पहुंचकर वहां से दिल्ली-एनसीआर में हत्याएं व रंगदारी करवाने, जुलाई 2021 में सहारनपुर के एक ढाबे से गिरफ्तारी और मार्च 2024 में राजस्थान की कुख्यात लेडी डॉन अनुराधा चौधरी उर्फ 'मैडम मिंज' के साथ पुलिस के कड़े पहरे में शादी करने तक—काला जठेड़ी की कहानी जरायम, सियासत और फिल्मी रोमांच का सबसे अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-058",
@@ -5184,10 +5440,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:01 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत जीवन: शांत वादियों से जुर्म की राह",
@@ -5256,7 +5512,12 @@
     ],
     "body": [
       "उत्तराखंड और पश्चिमी उत्तर प्रदेश के अपराध इतिहास में जब भी 1990 और 2000 के शुरुआती दशक के गैंगवार की बात होती है, तो देहरादून की शांत वादियों में खौफ का पर्याय बने संदीप थापा का नाम सबसे ऊपर आता है। शांत पर्यटन स्थल के रूप में पहचानी जाने वाली दून घाटी को रंगदारी, जमीन कब्जाने और गैंगवार के खूनी दलदल में धकेलने वाले संदीप थापा का जीवन अपराध, राजनीतिक रसूख और व्यवस्था के अंतर्विरोधों का एक स्याह अध्याय है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-059",
@@ -5273,10 +5534,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 03:00 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: इनरपतपुर का दबंग और मुखिया पति का रसूख",
@@ -5343,7 +5604,12 @@
     ],
     "body": [
       "बिहार के शाहाबाद क्षेत्र (भोजपुर, रोहतास और बक्सर) के खूनी अपराध इतिहास में बाहुबल और स्थानीय सियासत का गठजोड़ हमेशा से गहरा रहा है। इसी इलाके में जब सुनील पांडेय और अन्य बाहुबलियों का दबदबा था, तब भोजपुर के पीरो और हसनबाजार इलाके में एक ऐसा हिस्ट्रीशीटर उभरा जिसने हत्या, लूट और रंगदारी के दम पर पुलिस की 'टॉप-5 मोस्ट वांटेड' सूची में अपनी जगह बनाई। वह नाम था सभा यादव। दबंगई के दम पर पत्नी को मुखिया बनवाने से लेकर कर्नाटक के मैसूर से स्पेशल फ्लाइट के जरिए हथकड़ी में बिहार लाए जाने तक—सभा यादव का आपराधिक सफर बिहार के ग्रामीण बाहुबल की एक चौंकाने वाली तस्वीर पेश करता है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-060",
@@ -5360,10 +5626,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:59 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत जीवन: संस्कृत का छात्र और 'डॉक्टरेट' की डिग्री",
@@ -5429,7 +5695,12 @@
     ],
     "body": [
       "बिहार की राजनीति में जब 1990 के दशक और 2000 के शुरुआती वर्षों के बाहुबलियों का जिक्र होता है, तो शाहाबाद (भोजपुर और रोहतास) के इलाके से एक नाम सबसे प्रमुखता से उभरता है—नरेंद्र कुमार पांडे उर्फ 'सुनील पांडे'। चार बार के विधायक रहे सुनील पांडे बिहार के उन चुनिंदा बाहुबली नेताओं में गिने जाते हैं, जिनके नाम के आगे एक तरफ 'डॉक्टरेट' (Ph.D.) की डिग्री जुड़ी है, तो दूसरी तरफ हत्या, अपहरण, रंगदारी और जातीय सेनाओं के खूनी संघर्ष का लंबा आपराधिक इतिहास।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-061",
@@ -5446,10 +5717,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:58 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/cyber_crime.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "डेटा सेंटर / साइबर नेटवर्क — प्रतीकात्मक साइबर अपराध फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: अल्जीरिया का कंप्यूटर साइंस ग्रेजुएट और 'BX1' का जन्म",
@@ -5527,7 +5798,12 @@
     "body": [
       "इंटरनेट और साइबर अपराध (Cybercrime) के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने बिना किसी बंदूक या खून-खराबे के, महज एक लैपटॉप और कीबोर्ड के सहारे दुनिया के सबसे सुरक्षित बैंकों और वित्तीय संस्थानों की नींव हिला दी—और जिसे गिरफ्तार किए जाने के बाद भी कैमरों के सामने उसकी मुस्कान ने पूरी दुनिया में 'साइबर रॉबिनहुड' की बहस छेड़ दी—तो सबसे पहले नाम उभरता है अल्जीरिया के कुख्यात हैकर हमजा बेंडेलज (Hamza Bendelladj) का, जिसे डार्क वेब और हैकिंग की दुनिया में 'BX1' के नाम से जाना जाता था।",
       "2013 में बैंकॉक के सुवर्णभूमि एयरपोर्ट पर जब वह अपनी पत्नी और मासूम बच्ची के साथ ट्रांजिट में था, तब इंटरपोल और एफबीआई (FBI) के घेरे में आने के बाद भी उसके चेहरे पर शिकन तक नहीं आई। 'स्पाईआई' (SpyEye) नामक खतरनाक बैंकिंग ट्रोजन के जरिए 217 से अधिक बैंकों से करोड़ों-अरबों डॉलर उड़ाने के आरोप से लेकर, सोशल मीडिया पर फिलिस्तीनी चैरिटी को पैसे बांटने और फांसी की सजा दिए जाने की वायरल अफवाहों तक—हमजा बेंडेलज की कहानी तकनीक, विचारधारा, साइबर अपराध और झूठी खबरों के मायाजाल का सबसे सनसनीखेज दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Victorgrigas",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_21.jpg"
   },
   {
     "id": "art-crime-062",
@@ -5544,10 +5820,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:57 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: सीकर की मेधावी छात्रा, BCA-MBA की डिग्री और ₹2 करोड़ का कर्ज",
@@ -5614,7 +5890,12 @@
     "body": [
       "भारतीय अंडरवर्ल्ड और संगठित अपराध (Organized Crime) के इतिहास में जब भी किसी ऐसी महिला गैंगस्टर का जिक्र होता है जिसने न तो किसी पारंपरिक अपराध पृष्ठभूमि वाले परिवार में जन्म लिया और न ही मजबूरी में हथियार उठाया—बल्कि फर्राटेदार अंग्रेजी बोलने, कॉरपोरेट सूट पहनने और कंप्यूटर एप्लीकेशन व मैनेजमेंट (BCA/MBA) की उच्च शिक्षा हासिल करने के बाद AK-47 असॉल्ट राइफल थामकर राजस्थान, हरियाणा और दिल्ली के सबसे खूंखार गिरोहों की 'दिमाग' (Mastermind) बन गई—तो सबसे ऊपर नाम उभरता है अनुराधा चौधरी (Anuradha Choudhary) का, जिसे जरायम की दुनिया में 'मैडम मिंज' (Madam Minz) और 'रिवॉल्वर रानी' के नाम से जाना जाता है।",
       "सीकर की एक मेधावी छात्रा से शेयर ट्रेडिंग में करोड़ों के कर्ज में डूबने, फिर राजस्थान के सबसे बड़े गैंगस्टर आनंदपाल सिंह की सबसे भरोसेमंद रणनीतिकार बनने, आनंदपाल के एनकाउंटर के बाद लॉरेंस बिश्नोई व काला जठेड़ी सिंडिकेट से जुड़ने और मार्च 2024 में दिल्ली के द्वारका में 250 कमांडो व पुलिसकर्मियों के पहरे में काला जठेड़ी से शादी करने तक—अनुराधा चौधरी की कहानी ग्लैमर, महत्वाकांक्षा, प्रतिशोध और अंडरवर्ल्ड का सबसे सनसनीखेज व अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-063",
@@ -5631,10 +5912,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:56 IST",
     "readTime": "8 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: जालंधर से मेरठ का सफर और 'लक्जरी लाइफस्टाइल' का जुनून",
@@ -5712,7 +5993,12 @@
     "body": [
       "उत्तर प्रदेश के अंडरवर्ल्ड और बाहुबली अपराधियों की फेहरिस्त में जब भी किसी ऐसे गैंगस्टर का जिक्र होता है जो पारंपरिक देसी अपराधी जैसा नहीं, बल्कि किसी हॉलीवुड फिल्म के विलेन या अरबपति उद्योगपति जैसा दिखता था—जो महंगे डिजाइनर टक्सीडो (Tuxedo), रिफ्लेक्टिव एविएटर चश्मा, इम्पोर्टेड घड़ियां और BMW व मर्सिडीज कारों के काफिले में चलता था—तो सबसे ऊपर नाम उभरता है बदन सिंह उर्फ 'बद्दो' (Badan Singh Baddo) का।",
       "पंजाब के जालंधर से आकर मेरठ में ट्रक चलाने वाले एक साधारण पिता के घर जन्म लेने से लेकर, शराब तस्करी व 40 से अधिक हत्या-डकैती के मुकदमों में नामजद होने, अपनी पत्नी जैसमिन से अलग होने के बाद मेरठ और गुरुग्राम की तीन हाई-प्रोफाइल प्रेमिकाओं की मदद से 28 मार्च 2019 को पुलिस कस्टडी से फिल्मी अंदाज में फरार होने, और नवंबर 2026 तक ₹5,00,000 (पांच लाख रुपये) का इनामी रहते हुए विदेश में बैठकर अमेरिका के कैलिफोर्निया निवासी एनआरआई (NRI) से रंगदारी मांगने तक—बदन सिंह बद्दो की कहानी अपराध, ग्लैमर, इश्क और सत्ता के गठजोड़ का सबसे सनसनीखेज व अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-064",
@@ -5729,10 +6015,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:55 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: पानन महुअवा गांव और तीन उपनामों का रहस्य",
@@ -5800,7 +6086,12 @@
     "body": [
       "बिहार के गोपालगंज और उत्तर प्रदेश के देवरिया व कुशीनगर की सीमा (UP-Bihar Border) पर पिछले ढाई दशकों में जिन अपराधियों ने अपनी समानांतर दहशत कायम की, उनमें सबसे रहस्यमयी और खूंखार नाम है मुन्ना मिश्रा उर्फ दिलीप मिश्रा। पुलिस की फाइलों में मनोज मिश्रा और एकनयन मिश्रा के उपनामों से भी दर्ज इस कुख्यात गैंगस्टर ने 1998 से 2021 के बीच करीब 30 से अधिक हत्या, लूट, अपहरण और रंगदारी की वारदातों से दोनों राज्यों की पुलिस की नींद उड़ा रखी थी।",
       "बिना मोबाइल फोन का इस्तेमाल किए 6 साल तक एसटीएफ (STF) को चकमा देने से लेकर, ₹8 लाख में खरीदी गई AK-47 असॉल्ट राइफल के दम पर ठेकेदारों से 15 दिन के भीतर रंगदारी वसूलने, कभी पंडित तो कभी शिक्षक का रूप धरकर यूपी के शहरों में छिपने और फरवरी 2025 में गोपालगंज की अदालत से 10 साल की कठोर सजा पाने तक—मुन्ना मिश्रा की कहानी सीमावर्ती जरायम और बाहुबल का एक बेहद सनसनीखेज और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-065",
@@ -5817,10 +6108,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:54 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/chambal_badlands.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "चंबल नदी क्षेत्र (कोटा बैराज) — प्रतीकात्मक चंबल व दस्यु इतिहास फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_3",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: पंकज सिंह पुंडीर से 'शेर सिंह राणा' बनने का सफर",
@@ -5899,7 +6190,12 @@
       "(नोट: भारतीय अपराध और राजनीति के इतिहास में 'शेर सिंह' नाम से सबसे चर्चित और विवादास्पद राष्ट्रीय चेहरा शेर सिंह राणा उर्फ पंकज सिंह पुंडीर ही है, जिसका जीवन अपराध, जातीय प्रतिशोध, अंतरराष्ट्रीय फरारी और राजनीति के बेहद नाटकीय मोड़ों से भरा रहा है।)",
       "भारतीय अपराध, न्यायपालिका और जातीय राजनीति के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने देश की राजधानी दिल्ली के सबसे सुरक्षित वीआईपी इलाके (अशोका रोड) में एक मौजूदा सांसद की दिनदहाड़े हत्या कर पूरे देश में सनसनी फैला दी—और फिर भारत की सबसे अभेद्य मानी जाने वाली तिहाड़ जेल से फिल्मी अंदाज में फरार होकर बांग्लादेश, दुबई होते हुए अफगानिस्तान तक जा पहुंचा—तो सबसे ऊपर नाम उभरता है शेर सिंह राणा (जन्म नाम: पंकज सिंह पुंडीर)।",
       "रुड़की के एक सामान्य राजपूत परिवार में जन्मे इस युवा का सफर बेहद विवादास्पद और नाटकीय रहा है। चंबल की पूर्व दस्यु सुंदरी और मिर्जापुर की तत्कालीन समाजवादी पार्टी सांसद फूलन देवी की हत्या के जुर्म में आजीवन कारावास की सजा पाने से लेकर, कंधार (अफगानिस्तान) से सम्राट पृथ्वीराज चौहान की अस्थियां भारत लाने के दावे करने, शादी में दहेज के 10 करोड़ रुपये ठुकराकर सिर्फ 1 चांदी का सिक्का लेने और अंततः अपनी खुद की राजनीतिक पार्टी बनाने तक—शेर सिंह राणा की कहानी अपराध, वैचारिक कट्टरता और सियासी महत्वाकांक्षा का एक अनूठा और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Piyush Tripathi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kota_Barrage_l_Chambal_River.jpg"
   },
   {
     "id": "art-crime-066",
@@ -5916,10 +6212,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:53 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: मुंजासर की मिट्टी और शराब कारोबार से शुरुआत",
@@ -5993,7 +6289,12 @@
     "body": [
       "पश्चिमी राजस्थान (मारवाड़) और विशेष रूप से जोधपुर व फलोदी के ग्रामीण अंचल में पिछले एक दशक के दौरान जिस तरह से युवा पीढ़ी नंबरों वाले आपराधिक गिरोहों (जैसे 0029 गैंग, 007 गैंग, सोपू ग्रुप) और शराब-टोल सिंडिकेट की रक्तरंजित लड़ाई में उलझी है, उस पूरे घटनाक्रम का सबसे चर्चित और केंद्रबिंदु किरदार है—अनिल कुमार मांजू (Anil Manju)।",
       "जोधपुर जिले के लोहावट थाना क्षेत्र स्थित मुंजासर और मोरिया गांवों की रेतीली धरती से उठकर लोहावट थाने का कुख्यात हिस्ट्रीशीटर बनने, प्रतिद्वंद्वी 007 गैंग (श्यामलाल पूनिया और राजू मांजू गुट) से शराब के ठेकों को लेकर आर-पार की जंग छेड़ने, पुलिस की सरकारी गाड़ी पर सरेआम फायरिंग करने और सोशल मीडिया पर पंजाब के गैंगस्टर लॉरेंस बिश्नोई के साथ वीडियो कॉल व गठजोड़ वायरल होने तक—अनिल मांजू की कहानी मारवाड़ के बदलते अंडरवर्ल्ड का एक बेहद सनसनीखेज और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-067",
@@ -6010,10 +6311,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:52 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत जीवन: डोंगरी की गलियों से भाई के साए तक",
@@ -6082,7 +6383,12 @@
     ],
     "body": [
       "अंडरवर्ल्ड डॉन दाऊद इब्राहिम के खौफ और अपराध सिंडिकेट 'डी-कंपनी' में जहाँ छोटा शकील को गिरोह का मुख्य शूटर और ऑपरेशनल कमांडर माना जाता था, वहीं इस पूरे आपराधिक साम्राज्य की तिजोरी और बिजनेस नेटवर्क संभालने वाला चेहरा रहा दाऊद का सगा छोटा भाई—अनीस इब्राहिम कास्कर। अपराध जगत में 'छोटे सेठ' के नाम से पहचाने जाने वाले अनीस ने अवैध धंधों को सफेद कारोबार में बदलने, हवाला नेटवर्क चलाने और नार्को-टेररिज्म के वित्तीय ढांचे को नियंत्रित करने में अहम भूमिका निभाई।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-068",
@@ -6099,10 +6405,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:51 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: मुंबई की गलियों से दुबई का 'बिजनेस टाइकून'",
@@ -6168,7 +6474,12 @@
     "body": [
       "भारतीय अंडरवर्ल्ड और राष्ट्रीय सुरक्षा के इतिहास में जब 12 मार्च 1993 के मुंबई सीरियल बम धमाकों के गुनहगारों की सूची खंगाली जाती है, तो टाइगर मेमन और दाऊद इब्राहिम के बाद पर्दे के पीछे सबसे बड़ी और निर्णायक भूमिका निभाने वाले किरदारों में एक नाम दर्ज है—अबू बकर (जिसे खुफिया फाइलों व आम बोलचाल में 'अबू बर्क' या 'अबू बकर अब्दुल गफूर शेख' के नाम से भी जाना जाता है)।",
       "जहाँ गिरोह के बाकी शूटर मुंबई की सड़कों पर गोलियां चलाते थे, वहीं अबू बकर दुबई और कराची के बीच समुद्री और हवाई तस्करी के पूरे नेटवर्क का 'बैकबोन' (रीढ़) था। पाकिस्तान अधिकृत कश्मीर (PoK) में हथियारों व विस्फोटकों की विशेष ट्रेनिंग लेने से लेकर महाराष्ट्र के समुद्र तट पर आरडीएक्स (RDX) की खेप उतरवाने, 1997 में इंटरपोल का रेड कॉर्नर नोटिस जारी होने, दुबई में एक ईरानी महिला से शादी कर आलीशान कारोबार खड़ा करने और अंततः 29 साल की लंबी फरारी के बाद संयुक्त अरब अमीरात (UAE) में भारतीय एजेंसियों के जाल में फंसने तक—अबू बकर की दास्तान अंडरवर्ल्ड के सबसे रहस्यमयी मोहरों में से एक है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-069",
@@ -6185,10 +6496,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:50 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: सीवान की मिट्टी और शहाबुद्दीन की 'प्राइवेट आर्मी'",
@@ -6254,7 +6565,12 @@
     "body": [
       "बिहार के सारण प्रमंडल और विशेष रूप से सीवान (Siwan) जिले के राजनीतिक व आपराधिक इतिहास में 1990 से 2016 तक का दौर बाहुबली पूर्व सांसद मोहम्मद शहाबुद्दीन की समानांतर सत्ता के लिए जाना जाता है। लेकिन किसी भी बाहुबली के साम्राज्य की असली ताकत वे चेहरे होते हैं जो पर्दे के पीछे और सड़कों पर उसके हर हुक्म को गोलियों और खौफ में तब्दील करते हैं। शहाबुद्दीन के इसी खूंखार 'ऑपरेशनल कोर ग्रुप' का सबसे भरोसेमंद और बेखौफ फ्रंटलाइन शूटर था—आजाद अली (Azad Ali)।",
       "सीवान के कुख्यात 2004 के तेजाब कांड (जिसमें चंदा बाबू के दो बेटों गिरीश और सतीश को तेजाब से नहलाकर मार डाला गया था) से लेकर मई 2016 में वरिष्ठ पत्रकार राजदेव रंजन की सनसनीखेज हत्या तक, आजाद अली का नाम हर उस बड़ी वारदात में गूंजा जिसने पूरे देश की राजनीति और न्यायपालिका को हिलाकर रख दिया। शहाबुद्दीन के प्रति अंधी वफादारी, प्रतापपुर की हवेली के गुप्त तहखानों से लेकर सीवान जेल और सीबीआई की विशेष अदालतों तक—आजाद अली की कहानी बिहार के बाहुबल और प्रतिशोध का एक बेहद खौफनाक व अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-070",
@@ -6271,10 +6587,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:49 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: हेरोइन तस्करी की विरासत और 'राजवंती-अमरनाथ' का कुनबा",
@@ -6341,7 +6657,12 @@
     "body": [
       "उत्तर प्रदेश के पूर्वांचल—खासकर गाजीपुर और वाराणसी के राजनीतिक व आपराधिक इतिहास में कुछ परिवार ऐसे रहे हैं जिन्होंने नशे की तस्करी (Narcotics) और बाहुबल से अथाह दौलत कमाई और फिर उसी काले साम्राज्य को बचाने के लिए खादी का चोला ओढ़ लिया। इस फेहरिस्त में सबसे चर्चित और सनसनीखेज नाम है गाजीपुर के करंडा विकासखंड के दो बार के ब्लॉक प्रमुख आशीष यादव का।",
       "पूर्वांचल के कुख्यात हेरोइन तस्कर रहे अमरनाथ यादव के घर जन्म लेने वाले आशीष यादव की कहानी किसी क्राइम थ्रिलर से कम नहीं है। पिता को पुलिस हिरासत से फरार करवाने के आरोप में सलाखों के पीछे जाने से लेकर, वाराणसी के पहड़िया में पिता की दिनदहाड़े गोलियों से भूनकर हत्या किए जाने के बाद खुद करंडा ब्लॉक प्रमुख की कुर्सी पर काबिज होने और अंततः उत्तर प्रदेश सरकार के 'ऑपरेशन माफिया' के तहत वाराणसी स्थित अपनी 2 करोड़ की आलीशान कोठी गंवाने तक—आशीष यादव का जीवन अपराध, सियासत और खूनी रंजिश का एक बेहद पेचीदा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-071",
@@ -6448,10 +6769,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:47 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: मालवा का रसूखदार जाट और कॉलेज की छात्र राजनीति",
@@ -6531,7 +6852,12 @@
     ],
     "body": [
       "पंजाब में आज जिस सोशल मीडिया, विदेशी हथियारों और अंतरराज्यीय सिंडिकेट वाले 'गैंगस्टर कल्चर' की चर्चा होती है, उसकी असल नींव 1990 के दशक में जिस शख्स ने रखी थी, वह नाम था अमनदीप सिंह उर्फ 'डिम्पी चांदभान'। फरीदकोट के एक साधारण गांव से निकलकर पंजाब, हरियाणा, राजस्थान और उत्तर प्रदेश तक अपहरण व फिरौती का साम्राज्य फैलाने वाला डिम्पी चांदभान पहला ऐसा अपराधी था जिसने अंडरवर्ल्ड और पंजाब की मुख्यधारा की सियासत के बीच के फासले को पूरी तरह मिटा दिया था।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-073",
@@ -6548,10 +6874,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:46 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/chambal_badlands.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "चंबल नदी क्षेत्र (कोटा बैराज) — प्रतीकात्मक चंबल व दस्यु इतिहास फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत जीवन: खेड़ा राठौर से बीहड़ों का रास्ता",
@@ -6617,7 +6943,12 @@
     ],
     "body": [
       "चंबल के बीहड़ों में जब बंदूकों की आवाज गूंजती थी, तो उस दौर में तहसीलदार सिंह का नाम आतंक और बगावत का दूसरा नाम था। दस्यु सम्राट मान सिंह के सबसे बड़े बेटे तहसीलदार सिंह न केवल अपने पिता के गिरोह के मुख्य रणनीतिकार और शार्पशूटर थे, बल्कि वे चंबल के इतिहास में उस अद्वितीय शांति आंदोलन के मुख्य सूत्रधार भी बने, जिसने आचार्य विनोबा भावे और जयप्रकाश नारायण (जेपी) के जरिए सैकड़ों खूंखार बागियों का ऐतिहासिक आत्मसमर्पण करवाया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Piyush Tripathi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kota_Barrage_l_Chambal_River.jpg"
   },
   {
     "id": "art-crime-074",
@@ -6634,10 +6965,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:45 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: मीरगंज का हरखौली गांव और जरायम की शुरुआत",
@@ -6710,7 +7041,12 @@
     "body": [
       "बिहार के सारण प्रमंडल—खासकर गोपालगंज जिले के राजनीतिक और आपराधिक इतिहास में मई 2020 का महीना एक ऐसे रक्तरंजित अध्याय के रूप में दर्ज है जिसने पूरे सूबे की सियासत को हिलाकर रख दिया था। इस खूनी संघर्ष में एक तरफ थे कुचायकोट के बाहुबली जेडीयू विधायक अमरेंद्र कुमार पांडेय उर्फ 'पप्पू पांडेय' और उनका कुनबा, तो दूसरी तरफ थे भाकपा माले (CPI-ML) नेता जेपी यादव और कुख्यात विशाल सिंह गिरोह के शार्पशूटर। इसी प्रतिशोध की आग और गैंगवार की अगली कतार में जो सबसे खतरनाक और वांटेड चेहरा उभरा, वह नाम है परमेंद्र यादव।",
       "विधायक के फुफेरे भाई मुन्ना तिवारी की दिनदहाड़े हत्या से लेकर इंजीनियर प्रखर दुबे हत्याकांड तक, गोपालगंज से यूपी के कुशीनगर और नेपाल के वीरगंज तक पुलिस को छकाने वाले परमेंद्र यादव की कहानी बिहार के सीमावर्ती बाहुबल और बदला लेने की मानसिकता का सबसे सटीक दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-075",
@@ -6727,10 +7063,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:44 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "शुरुआती जीवन और व्यक्तिगत पहचान",
@@ -6778,7 +7114,12 @@
     ],
     "body": [
       "बिहार के समकालीन सामाजिक और राजनीतिक इतिहास में ब्रह्मेश्वर सिंह उर्फ 'ब्रह्मेश्वर मुखिया' एक ऐसा नाम है, जो 1990 के दशक के खूनी जातीय संघर्ष और वर्चस्व की राजनीति का केंद्र बिंदु रहा। एक साधारण ग्रामीण पृष्ठभूमि से निकलकर एक खतरनाक निजी सेना के प्रमुख बनने और फिर राजनीति के हाशिए पर रहस्यमयी अंत तक, उनकी कहानी बिहार के इतिहास का एक विवादित और अशांत अध्याय है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-076",
@@ -6982,10 +7323,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:41 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: पढ़ाई में अव्वल, राजनीति शास्त्र में पीएचडी और बाहुबल की शुरुआत",
@@ -7071,7 +7412,12 @@
     ],
     "body": [
       "बिहार के राजनीतिक और आपराधिक इतिहास में जब भी 'बाहुबली' और समानांतर हुकूमत की बात होती है, तो सबसे पहला और सबसे ताकतवर नाम उभरता है डॉ. मोहम्मद शहाबुद्दीन उर्फ 'साहेब' उर्फ 'छोटे सरकार'। सीवान की धरती पर करीब दो दशकों तक शहाबुद्दीन का ऐसा खौफ और दबदबा रहा कि वहां अदालतें, पुलिस, प्रशासन और चुनावी समीकरण सब उसके इशारे पर तय होते थे। राजनीति विज्ञान में एमए और पीएचडी करने से लेकर 4 बार सांसद, 2 बार विधायक बनने और तेजाब कांड जैसे दिल दहला देने वाले अपराधों के बाद तिहाड़ जेल में आखिरी सांस लेने तक—शहाबुद्दीन की कहानी भारतीय राजनीति के 'क्रिमिनलाइजेशन' का सबसे बड़ा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-079",
@@ -7169,7 +7515,8 @@
     ],
     "body": [
       "मध्य प्रदेश के ग्वालियर और उत्तर प्रदेश के बुंदेलखंड इलाके के क्राइम रिकॉर्ड में जब भी किसी बहुरूपिए और ठंडे दिमाग से कत्ल करने वाले शातिर का नाम लिया जाता है, तो सबसे चौंकाने वाला चेहरा सामने आता है राजेश कमरिया उर्फ राजेंद्र मेहरा/राजेंद्र यादव. 10 साल तक नाम, भेष और पहचान बदलकर पॉश सोसायटियों में रहने वाला, रईस महिलाओं को प्रेम जाल में फंसाकर उनकी करोड़ों की संपत्तियां हड़पने वाला और अपने ही दोस्त समेत एक ही परिवार के 4 लोगों को बेरहमी से मौत के घाट उतारने वाला राजेश कमरिया अपराध की दुनिया का एक ऐसा दरिंदा था जिसकी असलियत का पर्दाफाश किसी पुलिस ऑपरेशन से नहीं, बल्कि उसकी अपनी ही पत्नी की जासूसी और हिम्मत से हुआ."
-    ]
+    ],
+    "isSymbolicTheme": false
   },
   {
     "id": "art-crime-080",
@@ -7186,10 +7533,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:39 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "पारिवारिक पृष्ठभूमि और छात्र राजनीति का भटकाव",
@@ -7245,7 +7592,12 @@
     ],
     "body": [
       "21वीं सदी के भारतीय अंडरवर्ल्ड का चेहरा पारंपरिक माफिया डॉन से पूरी तरह अलग है। इस नए दौर के संगठित अपराध का सबसे बड़ा और चर्चित केंद्र है—लॉरेंस बिश्नोई। जेल की हाई-सिक्योरिटी बैरकों में बंद रहकर देश-विदेश में हत्याओं की साजिश रचने, सोशल मीडिया के जरिए खौफ फैलाने और अंतरराष्ट्रीय स्तर पर सिंडिकेट चलाने वाला लॉरेंस आज भारतीय सुरक्षा एजेंसियों के लिए एक बड़ी चुनौती बन चुका है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-081",
@@ -7348,7 +7700,8 @@
     ],
     "body": [
       "देश की राजधानी दिल्ली के सबसे कुख्यात रेड-लाइट इलाके जी.बी. रोड (स्वामी श्रद्धानंद मार्ग) के इतिहास में कई दलालों और कोठा संचालकों के नाम दर्ज हैं, लेकिन संगठित अपराध और मानव तस्करी का सबसे बड़ा और कॉरपोरेट जैसा जाल जिस महिला ने बुना, वह नाम था शायरा बेगम (सायरा बेगम)। खुद वेश्यावृत्ति के दलदल में धकेले जाने से लेकर 5000 से ज्यादा मासूम लड़कियों की तस्करी करने वाली 'माफिया क्वीन' बनने तक, और पति अफाक हुसैन के साथ मिलकर अरबों रुपये का बेनामी साम्राज्य खड़ा करने वाली शायरा बेगम की कहानी जुर्म के सबसे काले अध्यायों में गिनी जाती है।"
-    ]
+    ],
+    "isSymbolicTheme": false
   },
   {
     "id": "art-crime-082",
@@ -7365,10 +7718,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:37 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/security_border.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "कश्मीर घाटी / सीमावर्ती पहाड़ियां — प्रतीकात्मक राष्ट्रीय सुरक्षा रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: इंदौर का शिक्षित परिवार और इंजीनियरिंग की पढ़ाई",
@@ -7434,7 +7787,12 @@
     ],
     "body": [
       "भारतीय सुरक्षा एजेंसियों (NIA, CBI और ATS) की 'मोस्ट वांटेड' सूची में जब भी ऐसे नामों का जिक्र होता है जो बिना किसी आपराधिक पारिवारिक पृष्ठभूमि के सीधे देश के सबसे संवेदनशील बम धमाकों के मामलों में मुख्य साजिशकर्ता के तौर पर सामने आए, तो सबसे रहस्यमयी नाम उभरता है संदीप डांगे। मध्य प्रदेश के इंदौर शहर की एक शांत, शिक्षित और मध्यमवर्गीय कॉलोनी से निकलकर इंजीनियरिंग की डिग्री हासिल करने वाला यह युवा कैसे 2007 और 2008 के बीच हुए चार बड़े सिलसिलेवार धमाकों—समझौता एक्सप्रेस, मक्का मस्जिद, अजमेर शरीफ दरगाह और मालेगांव विस्फोट—की जांच के केंद्र में आ गया, और कैसे पिछले करीब दो दशकों से वह भारतीय खुफिया एजेंसियों के लिए एक ऐसा 'अदृश्य भूत' बना हुआ है जिसका कोई सुराग नहीं मिल सका—पढ़िए संदीप डांगे की पूरी, तथ्यात्मक और अनकही दास्तान।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Shahwar A",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg"
   },
   {
     "id": "art-crime-083",
@@ -7451,10 +7809,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:36 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत जीवन: सामान्य शुरुआत से अपराध का भटकाव",
@@ -7514,7 +7872,12 @@
     ],
     "body": [
       "पंजाब में अपराध के इतिहास को अगर दो हिस्सों में बांटा जाए—एक सोशल मीडिया से पहले का दौर और दूसरा सोशल मीडिया के बाद का दौर—तो इस बदलाव का सबसे बड़ा चेहरा सुक्खा काहलवां (वास्तविक नाम: सुखबीर सिंह काहलवां) था। 2000 के दशक में उभरा यह गैंगस्टर केवल गोलियों की तड़तड़ाहट के लिए नहीं, बल्कि अपराध का खुलेआम डिजिटल प्रदर्शन करने और युवाओं के बीच 'गन कल्चर' को ग्लैमराइज करने के लिए जाना गया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-084",
@@ -7531,10 +7894,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:35 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/india_highway_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "यमुना एक्सप्रेसवे / उत्तर भारत हाइवे — प्रतीकात्मक अपराध रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत जीवन: साधारण लड़की से 'विधवा डॉन' बनने का सफर",
@@ -7612,7 +7975,12 @@
     ],
     "body": [
       "देश की राजधानी दिल्ली और एनसीआर के अपराध इतिहास में जब भी संगठित ह्यूमन ट्रैफिकिंग और हाई-प्रोफाइल सेक्स सिंडिकेट का नाम आता है, तो सबसे कुख्यात चेहरा उभरता है गीता अरोड़ा उर्फ 'सोनू पंजाबन'। तीन गैंगस्टर पतियों के पुलिस एनकाउंटर में मारे जाने के बाद जुर्म की दुनिया में खुद अपनी सल्तनत खड़ी करने वाली सोनू पंजाबन ने उत्तरी भारत के कॉरपोरेट जगत, सफेदपोश राजनेताओं और रईसजादों के लिए लड़कियों की खरीद-फरोख्त का ऐसा सिंडिकेट बनाया, जिस पर दिल्ली पुलिस को पहली बार किसी महिला के खिलाफ मकोका (MCOCA) जैसा सख्त कानून लगाना पड़ा।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Qirille",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg"
   },
   {
     "id": "art-crime-085",
@@ -7629,10 +7997,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:34 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "पारिवारिक पृष्ठभूमि: कांस्टेबल की बेटी और सामान्य शुरुआत",
@@ -7722,7 +8090,12 @@
     ],
     "body": [
       "मुंबई अंडरवर्ल्ड में जब भी 'डी-कंपनी' और दाऊद इब्राहिम का नाम लिया जाता है, तो पुरुषों के खूनी सिंडिकेट की तस्वीर सामने आती है। लेकिन 1993 के मुंबई सीरियल ब्लास्ट के बाद जब दाऊद देश छोड़कर भाग गया, तब दक्षिण मुंबई की गलियों से लेकर रियल एस्टेट के अरबों के सौदों को संभालने वाली एक बुर्के वाली महिला सामने आई। पुलिस फाइलों में उसका नाम था हसीना पारकर उर्फ 'गॉडमदर ऑफ नागपाड़ा' और अंडरवर्ल्ड में उसे सिर्फ एक नाम से जाना जाता था—'आपा'।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-086",
@@ -7739,10 +8112,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:33 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_4",
     "highlights": [
       "व्यक्तिगत जीवन: तमिलनाडु के गांव से बॉम्बे डॉक्स का कुली",
@@ -7820,7 +8193,12 @@
     ],
     "body": [
       "मुंबई अंडरवर्ल्ड के इतिहास में जब खून-खराबा, सुपारी किलिंग और नार्को-टेररिज्म का दौर शुरू नहीं हुआ था, तब शहर के समुद्र और बंदरगाहों पर एक ऐसे शख्स का राज था जिसने कभी खुद गोली नहीं चलाई, लेकिन पूरी मुंबई उसके इशारों पर चलती थी। वह नाम था मस्तान हैदर मिर्जा उर्फ 'हाजी मस्तान'। सफेद मर्सिडीज, सफेद कुरता-पायजामा, महंगी सिगरेट और बॉलीवुड सितारों के साथ उठक-बैठक—हाजी मस्तान ने अपराध को एक ग्लैमरस चोला पहनाया और भारत का पहला 'सेलिब्रिटी माफिया' बन गया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-087",
@@ -7930,10 +8308,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 04:31 IST",
     "readTime": "6 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: डोंगरी-कोंकण की गलियों से खाड़ी देशों का सफर",
@@ -7998,7 +8376,12 @@
     "body": [
       "भारतीय अंडरवर्ल्ड और राष्ट्रीय सुरक्षा के इतिहास में जब भी दाऊद इब्राहिम की 'डी-कंपनी' और 12 मार्च 1993 के मुंबई सीरियल बम धमाकों का जिक्र होता है, तो अक्सर चर्चा केवल दाऊद, टाइगर मेमन, छोटा शकील या अबू सलेम तक सिमट कर रह जाती है। लेकिन भारत सरकार द्वारा पाकिस्तान को सौंपी गई 'टॉप-50 मोस्ट वांटेड भगोड़ों' (India's 50 Most Wanted Fugitives) और केंद्रीय जांच ब्यूरो (CBI) व इंटरपोल के डोजियर में दो ऐसे बेहद रहस्यमयी नाम साथ-साथ दर्ज रहे हैं जिन्होंने पर्दे के पीछे रहकर पूरे तस्करी, हवाला और विस्फोटक नेटवर्क को अंजाम तक पहुंचाया—इशाक (इशाक अता हुसैन उर्फ 'अली मूसा') और इरफान (इरफान अहमद गुलजार चौगुले)।",
       "जहाँ एक तरफ दक्षिण मुंबई की गलियों से निकले इशाक उर्फ 'अली मूसा' ने फर्जी पासपोर्ट, विदेशी मुद्रा तस्करी और डी-कंपनी के वित्तीय साम्राज्य की कमान संभाली, वहीं दूसरी तरफ कोंकण-मुंबई बेल्ट के इरफान चौगुले ने दुबई और कराची से भेजे गए विस्फोटकों, हथियारों और स्थानीय स्लीपर मॉड्यूल को जमीन पर उतारने का काम किया। पिछले तीन दशकों से भारतीय खुफिया एजेंसियों के लिए पहेली बने इशाक और इरफान की कहानी अंडरवर्ल्ड की उस अनकही दुनिया को उजागर करती है जहाँ चेहरों से ज्यादा 'कोडनेम' और 'फर्जी पहचान' का राज चलता है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-089",
@@ -8100,10 +8483,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:29 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/court_law.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "बॉम्बे हाई कोर्ट परिसर — प्रतीकात्मक न्यायिक व कानून रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: कर्ज, घरेलू कलह और चीट-फंड का पतन",
@@ -8191,7 +8574,12 @@
     ],
     "body": [
       "भारतीय अपराध इतिहास में जब भी सीरियल किलर्स का जिक्र होता है, तो अक्सर पुरुषों के खूंखार चेहरे सामने आते हैं। लेकिन कर्नाटक की राजधानी बेंगलुरु और आसपास के धार्मिक स्थलों में 1999 से 2007 के बीच एक ऐसी महिला ने दहशत का खूनी तांडव रचा जिसने आस्था, पूजा-पाठ और अंधविश्वास को अपने शिकार का हथियार बनाया। पुलिस रिकॉर्ड और मीडिया में उसे नाम मिला के. डी. केम्पम्मा उर्फ 'सायनाइड मल्लिका'—भारत की पहली आधिकारिक रूप से सजायाफ्ता महिला सीरियल किलर।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Aleksandr Zykov from Russia",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:View_of_Bombay_High_court_from_Oval_Maidan.jpg"
   },
   {
     "id": "art-crime-091",
@@ -8208,10 +8596,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:28 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "जितेंद्र मान उर्फ 'गोगी' (दिल्ली)",
@@ -8286,7 +8674,12 @@
     ],
     "body": [
       "उत्तर भारत के संगठित अपराध (दिल्ली, हरियाणा, पंजाब, राजस्थान और पश्चिमी उत्तर प्रदेश) के इतिहास में जब 2015 से 2021 के बीच सबसे खतरनाक और हाई-टेक आपराधिक गठजोड़ की बात होती है, तो सबसे पहले नाम लिया जाता है 'गोगी–काला जठेड़ी सिंडिकेट' का। जहां एक तरफ दिल्ली के अलीपुर का पूर्व वॉलीबॉल खिलाड़ी जितेंद्र मान उर्फ 'गोगी' अपने बचपन के दोस्त टिल्लू ताजपुरिया के साथ खूनी कॉलेज रंजिश के बाद राजधानी का सबसे बड़ा गैंगस्टर बना, वहीं दूसरी तरफ हरियाणा के सोनीपत का रहने वाला संदीप उर्फ 'काला जठेड़ी' दुबई और थाईलैंड जैसे देशों में बैठकर इस पूरे सिंडिकेट को अंतरराष्ट्रीय फंडिंग, हथियार और लॉजिस्टिक्स उपलब्ध कराता रहा। लॉरेंस बिश्नोई गिरोह के साथ हाथ मिलाकर उत्तर भारत के 'डी-कंपनी' मॉडल को खड़ा करने की कोशिश करने वाले इस सिंडिकेट की कहानी कॉलेज चुनाव, ओलंपियन सुशील कुमार से टकराव, राजस्थान की 'लेडी डॉन' अनुराधा चौधरी से शादी और भरी अदालत में गोलियों की बौछार का एक रोंगटे खड़े कर देने वाला दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-092",
@@ -8303,10 +8696,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:27 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: डोंगरी का ट्रैवल एजेंट और दाऊद से मुलाकात",
@@ -8381,7 +8774,12 @@
     ],
     "body": [
       "मुंबई अंडरवर्ल्ड की 'डी-कंपनी' में जब दाऊद इब्राहिम ने खुद को एक अंतरराष्ट्रीय चेहरा बना लिया, तब जमीन पर गोलियां चलवाने, बिल्डरों से करोड़ों की रंगदारी वसूलने, बॉलीवुड की फिल्मों में पैसा लगाने और देश भर में सुपारी किलिंग का नेटवर्क चलाने की असली कमान जिस शख्स के हाथ में थी, वह नाम है मोहम्मद शकील बाबू मोहिद्दीन शेख उर्फ 'छोटा शकील'। जहां छोटा राजन और अबू सलेम जैसे दाऊद के करीबी सिपहसालार उससे अलग होकर दुश्मन बन गए, वहीं छोटा शकील पिछले चार दशकों से दाऊद की परछाई बनकर उसके काले साम्राज्य का असली 'सीईओ' (CEO) बना हुआ है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-093",
@@ -8398,10 +8796,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:26 IST",
     "readTime": "5 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/mumbai_night.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "मुंबई मरीन ड्राइव रात्रि दृश्य — प्रतीकात्मक अंडरवर्ल्ड डेस्क फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत जीवन: विभाजन का दंश और डोंगरी में संघर्ष",
@@ -8482,7 +8880,12 @@
     ],
     "body": [
       "मुंबई अंडरवर्ल्ड के शुरुआती इतिहास में जब शहर पर सिर्फ पुरुष गैंगस्टरों—हाजी मस्तान, करीम लाला और वरदराजन मुदलियार का दबदबा माना जाता था, तब डोंगरी की संकरी गलियों में एक ऐसी बुर्के वाली महिला बैठी थी जिसके दरबार में बड़े से बड़े डॉन भी सिर झुकाकर पेश होते थे। वह नाम था जैनाब मुल्ला उर्फ 'जेनाबाई दारूवाली'। राशन के चावल की तस्करी से शुरुआत कर अवैध शराब की महारानी बनने और बाद में पूरे मुंबई अंडरवर्ल्ड की सर्वोच्च 'मध्यस्थ' (पंच) का दर्जा हासिल करने वाली जेनाबाई का जीवन अपराध, सियासत और सत्ता के समानांतर समीकरणों की एक अनोखी कहानी है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Av9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg"
   },
   {
     "id": "art-crime-094",
@@ -8499,10 +8902,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:25 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत और शैक्षणिक पृष्ठभूमि: प्रतापुर का मेधावी छात्र और छात्र राजनीति",
@@ -8586,7 +8989,12 @@
     ],
     "body": [
       "भारतीय लोकतंत्र और अपराध के गठजोड़ के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने एक पूरे जिले को अपनी निजी रियासत में तब्दील कर दिया था, तो सबसे पहला नाम उभरता है डॉ. मोहम्मद शहाबुद्दीन उर्फ 'साहेब' उर्फ 'छोटे सरकार'। बिहार के सीवान जिले में करीब दो दशकों तक शहाबुद्दीन की तूती इस कदर बोली कि वहां सरकारी फाइलें, पुलिस की चार्जशीट, डॉक्टरों की फीस और चुनावों के नतीजे सब प्रतापुर गांव स्थित उसके घर से तय होते थे। राजनीति विज्ञान में एमए और पीएचडी की डिग्री हासिल करने वाला यह मेधावी छात्र कैसे देश के सबसे खूंखार बाहुबलियों में शुमार हुआ, और कैसे सुप्रीम कोर्ट के एक आदेश ने उसके अभेद्य किले को ढहाकर उसे दिल्ली की तिहाड़ जेल पहुंचाया—पढ़िए शहाबुद्दीन की पूरी, अनकही और तथ्यात्मक दास्तान।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-095",
@@ -8603,10 +9011,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:24 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/court_law.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "बॉम्बे हाई कोर्ट परिसर — प्रतीकात्मक न्यायिक व कानून रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "पारिवारिक व व्यक्तिगत पृष्ठभूमि: साधारण शुरुआत से बाहुबल की राह",
@@ -8682,7 +9090,12 @@
     ],
     "body": [
       "महाराष्ट्र के पश्चिमी अपराध गलियारे—खासकर पुणे, पिंपरी-चिंचवड़ और ग्रामीण इलाकों में जब जमीन के सौदों, रियल एस्टेट बूम और इंडस्ट्रियल स्क्रैप के ठेकों पर खूनी कब्जे का दौर चल रहा था, तब पुरुषों के वर्चस्व वाले इस अंडरवर्ल्ड में एक महिला ने अपनी दहशत की गहरी छाप छोड़ी। उस महिला का नाम था बेला औती उर्फ 'बेला ताई'। कमर में लोडेड पिस्टल, साथ में बाउंसरों और गुर्गों का भारी दस्ता, विवादित जमीनों के कब्जों में सीधी दखलंदाजी और स्थानीय सफेदपोश राजनीति में गहरी पैठ—बेला औती ने महाराष्ट्र के जुर्म इतिहास में एक खूंखार 'लेडी डॉन' के रूप में अपनी पहचान बनाई।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Aleksandr Zykov from Russia",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:View_of_Bombay_High_court_from_Oval_Maidan.jpg"
   },
   {
     "id": "art-crime-096",
@@ -8699,10 +9112,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:23 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "अपराधियों की व्यक्तिगत पृष्ठभूमि: जुर्म की दुनिया के दो आवारा चेहरे",
@@ -8771,7 +9184,12 @@
     ],
     "body": [
       "भारतीय अपराध के इतिहास में कुछ ऐसी घटनाएं दर्ज हैं जिन्होंने समाज की सुरक्षा की पूरी अवधारणा को हमेशा के लिए बदलकर रख दिया। ऐसा ही एक मामला था 1978 का कुख्यात 'रंगा-बिल्ला कांड' (संजय और गीता चोपड़ा हत्याकांड)। यह केवल दो मासूम भाई-बहन की नृशंस हत्या नहीं थी, बल्कि इस मामले ने देश की राजनीति, न्याय व्यवस्था, पुलिसिंग और फॉरेंसिक जांच के इतिहास में एक नया मोड़ ला दिया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-097",
@@ -8788,10 +9206,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:22 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/chambal_badlands.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "चंबल नदी क्षेत्र (कोटा बैराज) — प्रतीकात्मक चंबल व दस्यु इतिहास फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत जीवन: गोपीनाथम से जंगलों के अंधेरे तक",
@@ -8851,7 +9269,12 @@
     ],
     "body": [
       "दक्षिण भारत के घने जंगलों—सत्यमंगलम, मलाई महादेश्वरा और नीलगिरि की पहाड़ियों में तीन दशकों तक एक ही नाम का सिक्का चलता था—कूज मुनिस्वामी वीरप्पन। बड़ी-बड़ी घुमावदार मूंछें, खाकी वर्दी, कंधे पर एसएलआर राइफल और माथे पर तिलक। वीरप्पन केवल एक शिकारी या तस्कर नहीं था, बल्कि वह कर्नाटक, तमिलनाडु और केरल की सरकारों के लिए एक समानांतर सत्ता बन चुका था जिसने दशकों तक सुरक्षा बलों और सियासत को अपनी शर्तों पर नचाया।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Piyush Tripathi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kota_Barrage_l_Chambal_River.jpg"
   },
   {
     "id": "art-crime-098",
@@ -8945,7 +9368,8 @@
     ],
     "body": [
       "देश की राजधानी दिल्ली के अपराध इतिहास में जब भी महिला अपराधियों की चर्चा होती है, तो सीलमपुर, शकरपुर और पूर्वी दिल्ली की तंग गलियों से एक ऐसा नाम सामने आता है जिसने अपनी दबंगई से पूरे इलाके में खौफ पैदा कर दिया। पुलिस फाइलों में दर्ज यह नाम है शकीला उर्फ 'दिल्ली की लेडी डॉन'। एक समय फुटपाथ पर सब्जी बेचने वाली महिला से लेकर सट्टे, जुए, अवैध शराब और खूंखार 'छेनू पहलवान गैंग' के बैकअप सिंडिकेट की सरगना बनने वाली शकीला की कहानी दिल्ली के अंडरवर्ल्ड का एक चौंकाने वाला अध्याय है।"
-    ]
+    ],
+    "isSymbolicTheme": false
   },
   {
     "id": "art-crime-099",
@@ -8962,10 +9386,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:20 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: मदनगीर की झुग्गियां और दिहाड़ी मजदूरी से जरायम का सफर",
@@ -9043,7 +9467,12 @@
       "(नोट: दिल्ली पुलिस के मोस्ट वांटेड रिकॉर्ड्स में 'शाहरुख' नाम से सबसे कुख्यात और इनामी गैंगस्टर दक्षिण दिल्ली के मदनगीर का रहने वाला शाहरुख है, जिस पर ₹2 लाख का इनाम घोषित था। इसके अलावा 2020 के उत्तर-पूर्वी दिल्ली दंगों में पुलिसकर्मी पर पिस्तौल तानने वाला शाहरुख पठान भी सुर्खियों में रहा है—नीचे मुख्य रूप से दिल्ली के अंडरवर्ल्ड डॉन और इनामी गैंगस्टर शाहरुख (मदनगीर / हाशिम बाबा सिंडिकेट) की पूरी, तथ्यात्मक और अनकही दास्तान दी गई है।)",
       "राजधानी दिल्ली के संगठित अपराध (Delhi Underworld) के इतिहास में जब भी किसी ऐसे अपराधी का जिक्र होता है जिसने महज एक गरीब दिहाड़ी मजदूर (Juvenile Labourer) के रूप में अपनी जिंदगी शुरू की, लेकिन बंदूक उठाने के बाद न केवल भरी अदालत (कड़कड़डूमा कोर्ट) में जज के सामने गोलियां चलवाईं, बल्कि यमुनापार के डॉन हाशिम बाबा के जेल जाने के बाद उसके पूरे सिंडिकेट की कमान भी संभाल ली—तो सबसे ऊपर नाम उभरता है शाहरुख (Shahrukh) का।",
       "दक्षिण दिल्ली के मदनगीर की संकरी गलियों से निकलकर शिव शक्ति नायडू और अब्दुल नासिर गिरोह का सबसे खूंखार मोहरा बनने, कनाडा बैठे गोल्डी बराड़ के संपर्क में आकर सिद्धू मूसेवाला हत्याकांड की प्रारंभिक रेकी व शूटरों की कड़ी से जुड़ने और दिल्ली पुलिस की स्पेशल सेल द्वारा ₹2,00,000 (दो लाख रुपये) के इनाम के साथ गिरफ्तार किए जाने तक—शाहरुख की कहानी राजधानी के अंडरवर्ल्ड का एक बेहद रक्तरंजित और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-100",
@@ -9060,10 +9489,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:19 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत जीवन: सेना का सपना और अपराध का दलदल",
@@ -9121,7 +9550,12 @@
     ],
     "body": [
       "बिहार की राजनीति में 'टाल' क्षेत्र (मोकामा और बेगूसराय) का इतिहास हमेशा से बाहुबल और बंदूक की नोक पर तय होता रहा है। इस इलाके में जिसने दिलीप सिंह ('बड़े सरकार') के अपराजेय समझे जाने वाले साम्राज्य को ध्वस्त कर सीधे सत्ता के केंद्र में अपनी जगह बनाई, वह नाम है—सूरजभान सिंह। अपराध से लेकर सियासत, रेलवे टेंडरों के एकाधिकार और हाई-प्रोफाइल राजनीतिक हत्याकांडों तक, सूरजभान सिंह का जीवन बिहार के 'जंगलराज' दौर के सबसे प्रभावशाली सिंडिकेट का आईना है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-101",
@@ -9138,10 +9572,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:18 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "जन्म और पृष्ठभूमि: जहां से शुरू हुआ खौफनाक सफर",
@@ -9206,7 +9640,12 @@
     ],
     "body": [
       "मोकामा की धरती पर एक ऐसा नाम गूंजता है जिसे सुनकर रीढ़ की हड्डी में सिहरन दौड़ती है — 'छोटे सरकार'। अनंत कुमार सिंह, जिनके नाम के आगे बाहुबली लगाना ही कम पड़ जाता है, वो इसलिए कि इस शब्द ने उनकी कहानी के वो अकल्पनीय पन्ने समेटे हैं जो एक फिल्म की स्क्रिप्ट से ज्यादा डरावने और एक उपन्यास से ज्यादा चौंकाने वाले हैं।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-102",
@@ -9223,10 +9662,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:17 IST",
     "readTime": "3 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/security_border.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "कश्मीर घाटी / सीमावर्ती पहाड़ियां — प्रतीकात्मक राष्ट्रीय सुरक्षा रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: सिविल सेवा का सपना और कट्टरपंथ का झुकाव",
@@ -9286,7 +9725,12 @@
     ],
     "body": [
       "कश्मीर घाटी में तीन दशकों से अधिक समय तक फैले आतंक, सीमा पार की साजिशों और हिंसा की आग के केंद्र में जो नाम सबसे प्रमुखता से दर्ज है, वह है मोहम्मद यूसुफ शाह उर्फ 'सैयद सलाहुद्दीन'। प्रतिबंधित आतंकी संगठन हिजबुल मुजाहिद्दीन और यूनाइटेड जिहाद काउंसिल (UJC) का प्रमुख सलाहुद्दीन भारतीय सुरक्षा एजेंसियों की 'मोस्ट वांटेड' सूची में शामिल है। चुनावी राजनीति से शुरू होकर हथियार उठाने और पाकिस्तान की पनाह में आतंकी सिंडिकेट चलाने तक, उसका जीवन कश्मीर के आधुनिक इतिहास का एक बेहद अशांत पन्ना है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Shahwar A",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg"
   },
   {
     "id": "art-crime-103",
@@ -9303,10 +9747,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:16 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "मोहम्मद शहाबुद्दीन का दौर: 'बाहुबली' सियासत और समानांतर सरकार",
@@ -9373,7 +9817,12 @@
     "body": [
       "बिहार की राजनीति में सिवान जिले का नाम आते ही एक अलग ही तरह की राजनीतिक गर्माहट महसूस होने लगती है। यह वह भूमि है जहाँ लंबे समय तक दिवंगत पूर्व सांसद मोहम्मद शहाबुद्दीन का एकछत्र साम्राज्य रहा। उनके निधन के बाद अब उनके बेटे ओसामा शाहब ने सक्रिय राजनीति में कदम रखकर इस विरासत को आगे बढ़ाना शुरू कर दिया है।",
       "यह पूरा राजनीतिक सफर कई मायनों में विवादों, ताकत, पारिवारिक वफादारी और लोकतांत्रिक प्रणालियों के सबसे जटिल पहलुओं को समेटे हुए है। आइए इस पूरे घटनाक्रम के सभी पहलुओं (विरासत, आपराधिक रिकॉर्ड और चुनावी जीत) पर विस्तार से नजर डालते हैं।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-104",
@@ -9390,10 +9839,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:15 IST",
     "readTime": "4 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/supreme_court.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "सुप्रीम कोर्ट ऑफ इंडिया, नई दिल्ली — प्रतीकात्मक राजनीतिक व कानूनी रिपोर्ट फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत पृष्ठभूमि: मुहम्मदाबाद का महरूपुर गांव और मुख्तार से रिश्तेदारी",
@@ -9459,7 +9908,12 @@
     ],
     "body": [
       "उत्तर प्रदेश के पूर्वांचल माफिया सिंडिकेट (गैंग IS-191) के इतिहास में मुन्ना बजरंगी, संजीव जीवा और अतीक अहमद जैसे चेहरों ने भले ही सुर्खियां बटोरी हों, लेकिन मुख्तार अंसारी के पूरे आपराधिक साम्राज्य की सबसे बड़ी प्लानिंग और हत्याओं की पटकथा जिस शख्स ने पर्दे के पीछे लिखी, वह नाम है अताउर्रहमान उर्फ 'बाबू' उर्फ 'सिकंदर'। 1997 के नंदकिशोर रूंगटा अपहरण-हत्याकांड से लेकर 2005 के सनसनीखेज कृष्णानंद राय हत्याकांड तक, हर बड़े ऑपरेशन का मुख्य सूत्रधार रहा सिकंदर भारतीय जांच एजेंसियों (CBI, UP STF और IB) के लिए पिछले दो दशकों से एक ऐसा 'अदृश्य भूत' बना हुआ है जिसकी केवल एक 30 साल पुरानी धुंधली तस्वीर पुलिस रिकॉर्ड्स में मौजूद है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Subhashish Panigrahi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
   },
   {
     "id": "art-crime-105",
@@ -9551,7 +10005,8 @@
     ],
     "body": [
       "देश की राजधानी दिल्ली के सबसे घने और अनधिकृत रिहायशी इलाकों में शुमार संगम विहार की तंग गलियों में एक ऐसा दौर आया जब इस इलाके को स्थानीय लोग डर के मारे 'संकट विहार' कहने लगे थे। इस खौफ के पीछे कोई पुरुष बाहुबली नहीं, बल्कि 62 वर्षीय एक बुजुर्ग महिला बैठी थी। पुलिस की क्राइम डायरी में उसे नाम मिला बसीरन उर्फ 'मम्मी'। अपने 8 सगे बेटों को जुर्म की राह पर धकेलकर अपनी निजी 'प्राइवेट आर्मी' बनाने, सरकारी बोरवेल्स पर कब्जा कर पानी माफिया बनने और सुपारी किलिंग से लेकर 113 मुकदमों का साम्राज्य चलाने वाली बसीरन की कहानी दिल्ली पुलिस के इतिहास का सबसे अनोखा और खौफनाक अध्याय है।"
-    ]
+    ],
+    "isSymbolicTheme": false
   },
   {
     "id": "art-crime-106",
@@ -9568,10 +10023,10 @@
     "authorRole": "क्राइम डेस्क",
     "publishedAt": "1 जनवरी 2027 • 05:13 IST",
     "readTime": "7 मिनट",
-    "image": "/images/vayuora-crime-card.svg",
-    "isFallbackImage": true,
-    "hideWatermark": true,
-    "imageCaption": "Vayuora Media — क्राइम डेस्क विशेष रिपोर्ट।",
+    "image": "/images/crime/themes/chambal_badlands.jpg",
+    "isFallbackImage": false,
+    "hideWatermark": false,
+    "imageCaption": "चंबल नदी क्षेत्र (कोटा बैराज) — प्रतीकात्मक चंबल व दस्यु इतिहास फ़ोटो (Wikimedia Commons)।",
     "sourceBatch": "batch_5",
     "highlights": [
       "व्यक्तिगत व पारिवारिक पृष्ठभूमि: खेड़ा राठौर की मिट्टी और 'दस्यु सम्राट मान सिंह' का परिवार",
@@ -9638,7 +10093,12 @@
     "body": [
       "भारतीय अपराध और चंबल के बीहड़ों (Chambal Ravines) के इतिहास में जब भी किसी ऐसे शख्स का जिक्र होता है जिसने एक ही जीवन में दो बिल्कुल विपरीत चरम देखे—पहले वह आजाद भारत के सबसे खूंखार डाकू गिरोह का 'मास्टरमाइंड' बना जिसके नाम से उत्तर प्रदेश, मध्य प्रदेश और राजस्थान की सरकारें थर्राती थीं, और फिर फांसी के फंदे से ठीक पहले जेल के भीतर उसका ऐसा हृदय परिवर्तन हुआ कि उसने न केवल अपनी कलम से चंबल के खून-खराबे का अंत किया, बल्कि खुद आगे बढ़कर चंबल के सबसे खतरनाक डाकुओं के हथियार डलवा दिए—तो सबसे ऊपर नाम उभरता है तहसीलदार सिंह (Tahsildar Singh) का।",
       "आगरा जिले के बाह क्षेत्र स्थित खेड़ा राठौर की मिट्टी से निकलकर अपने पिता दस्यु सम्राट मान सिंह के दाहिने हाथ बनने, 1939 से 1955 के बीच चंबल की घाटियों में समानांतर सरकार चलाने, 1955 में एक भयंकर मुठभेड़ के बाद घायल अवस्था में गिरफ्तार होने, अदालत से मृत्युदंड (Death Sentence) पाने और फिर आचार्य विनोबा भावे व लोकनायक जयप्रकाश नारायण (JP) की प्रेरणा से 1960 के ऐतिहासिक चंबल आत्मसमर्पण का सूत्रधार बनने तक—तहसीलदार सिंह की कहानी भारतीय इतिहास का सबसे अनोखा, रोमांचक और अनकहा दस्तावेज है।"
-    ]
+    ],
+    "isSymbolicTheme": true,
+    "watermarkVariant": "badge",
+    "imageCredit": "Piyush Tripathi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kota_Barrage_l_Chambal_River.jpg"
   },
   {
     "id": "art-crime-107",

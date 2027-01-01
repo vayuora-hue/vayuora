@@ -85,3 +85,19 @@ All 9 landmark Crime stories from `/Volumes/Data/Blip/Big Crime Article/` use vi
 | `bundelkhand-crime-history` | `/images/crime/bundelkhand-crime-history.jpg` | `CC BY 3.0` | Biswarup Ganguly | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Water_Well_-_Manikpur_-_Chitrakoot_2014-07-06_7236.JPG) | 438 KB |
 | `burari-deaths-case-2018` | `/images/crime/burari-deaths-case-2018.jpg` | `CC BY-SA 3.0` | Daniel VILLAFRUELA | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Old_Delhi-Kinari_Bazar-1-20131006.jpg) | 278 KB |
 | `bhopal-gas-tragedy-1984` | `/images/crime/bhopal-gas-tragedy-1984.jpg` | `CC BY-SA 2.0` | Bhopal Medical Appeal, Martin Stott | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Union_Carbide_pesticide_factory,_Bhopal,_India,_1985.jpg) | 280 KB |
+
+## 7. Symbolic Crime Sub-Theme Photos (`public/images/crime/themes/`)
+
+Used strictly as **labeled symbolic editorial photos** (*"प्रतीकात्मक फ़ोटो"*) for Crime stories without a verified free-license portrait of the subject. Unmatched stories continue using the Vayuora Media fallback brand card (`/images/vayuora-crime-card.svg`).
+
+| Theme Key | Image File | License | Credit | Source | Stories Mapped |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| `mumbai_night` | `/images/crime/themes/mumbai_night.jpg` | `CC BY-SA 4.0` | Av9 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_Marine_Drive_Night.jpg) | 15 |
+| `cyber_crime` | `/images/crime/themes/cyber_crime.jpg` | `CC BY-SA 3.0` | Victorgrigas | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_21.jpg) | 3 |
+| `court_law` | `/images/crime/themes/court_law.jpg` | `CC BY-SA 2.0` | Aleksandr Zykov from Russia | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_of_Bombay_High_court_from_Oval_Maidan.jpg) | 5 |
+| `supreme_court` | `/images/crime/themes/supreme_court.jpg` | `CC BY-SA 4.0` | Subhashish Panigrahi | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg) | 25 |
+| `india_highway_night` | `/images/crime/themes/india_highway_night.jpg` | `CC BY-SA 4.0` | Qirille | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Taj_Mahal_Sign.jpg) | 24 |
+| `chambal_badlands` | `/images/crime/themes/chambal_badlands.jpg` | `CC BY-SA 4.0` | Piyush Tripathi | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kota_Barrage_l_Chambal_River.jpg) | 9 |
+| `security_border` | `/images/crime/themes/security_border.jpg` | `CC BY-SA 4.0` | Shahwar A | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg) | 10 |
+
+- **Summary across 117 Crime stories in `crimeStories.json`:** 21 subject/landmark photos, 91 symbolic theme photos, 5 Vayuora fallback brand cards.
