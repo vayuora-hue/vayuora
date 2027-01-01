@@ -58,3 +58,22 @@ All 26 files from `/Volumes/Data/Blip/vayuora_images/` were audited by EXIF meta
 - All English Wikipedia fair-use lead images (Phoolan Devi, Jarnail Singh Bhindranwale, Chhota Rajan, Haji Mastan, Karim Lala, Masood Azhar, Vikas Dubey, Brahmeshwar Singh, Santokben Jadeja, Haseena Parkar, Chhota Shakeel, Ilyas Kashmiri, Natwarlal) were automatically skipped by our strict Commons-only filter.
 
 _Note: Existing editorial photos outside the Crime batch remain logged in [IMAGE_CREDITS_AUTO.md](./IMAGE_CREDITS_AUTO.md)._
+
+## 5. Big Crime Case Studies (9 Thematic Free-License Photos)
+
+All 9 landmark Crime stories from `/Volumes/Data/Blip/Big Crime Article/` use visually verified, landscape, watermark-free Wikimedia Commons photos:
+
+| Story Slug | Image File | License | Credit | Source | Size |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| `1993-mumbai-serial-blast` | `/images/crime/1993-mumbai-serial-blast.jpg` | `CC BY-SA 3.0` | BSEINDIA | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BSE_building_at_Dalal_Street.JPG) | 299 KB |
+| `26-11-mumbai-taj-attack` | `/images/crime/26-11-mumbai-taj-attack.jpg` | `CC BY-SA 4.0` | Ronakshah1990 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Taj_Mahal_Palace_Hotel_and_Gateway_of_India_-_2.jpg) | 319 KB |
+| `aarushi-hemraj-case` | `/images/crime/aarushi-hemraj-case.jpg` | `CC BY-SA 4.0` | Subhashish Panigrahi | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Allahabad-High-Court-innner-block.jpg) | 272 KB |
+| `chambal-valley-ravines` | `/images/crime/chambal-valley-ravines.jpg` | `CC BY 3.0` | Biswarup Ganguly | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chambal_Ravines_-_Rajasthan_-_2013-02-22_4603.JPG) | 303 KB |
+| `tandoor-kand-naina-sahni-case` | `/images/crime/tandoor-kand-naina-sahni-case.jpg` | `CC BY 4.0` | Vyacheslav Argenberg | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Delhi,_India,_Rain_at_night.jpg) | 261 KB |
+| `telgi-stamp-paper-scam` | `/images/crime/telgi-stamp-paper-scam.jpg` | `CC BY-SA 3.0` | Reserve Bank of India / YVSREDDY | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indian_One_Rupee_Note_(YS).JPG) | 328 KB |
+| `nithari-case-noida` | `/images/crime/nithari-case-noida.jpg` | `CC BY 2.0` | Franck Michel from Antibes, France | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dark_Alley_%5E2_(Explored)_-_Flickr_-_Franck_Michel.jpg) | 346 KB |
+| `nirbhaya-case-2012` | `/images/crime/nirbhaya-case-2012.jpg` | `CC BY-SA 4.0` | Sourabh.biswas003 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PXL_20231127_142319433_India_Gate_at_Night_Kartavya_Path,_New_Delhi,_Delhi_110001_02.jpg) | 256 KB |
+| `purulia-arms-drop-1995` | `/images/crime/purulia-arms-drop-1995.jpg` | `CC BY-SA 4.0` | [[User:Ad Meskens/Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens. Example: © Ad Meskens / Wikimedia Commons If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated. This image is not in the public domain. A statement such as "From Wikimedia Commons" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license. ]] | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Berlin_Gatow_Luftwaffenmuseum_Antonov_AN-26_T_Curl_03.jpg) | 157 KB |
+
+- Temp lock file ignored: `~$11 Mumbai Taj Hotel Blast.docx`.
+- Replaced initial automated mismatches during visual audit: `Indices S&P BSE 500 (2015 to 2020).png` (replaced with real BSE building photo) and US Air Force courtroom photo for `aarushi-hemraj-case` (replaced with Allahabad High Court photo).
