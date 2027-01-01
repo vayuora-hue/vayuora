@@ -101,3 +101,14 @@ Used strictly as **labeled symbolic editorial photos** (*"प्रतीका�
 | `security_border` | `/images/crime/themes/security_border.jpg` | `CC BY-SA 4.0` | Shahwar A | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Northern_Mountains_in_Kashmir.jpg) | 10 |
 
 - **Summary across 117 Crime stories in `crimeStories.json`:** 21 subject/landmark photos, 91 symbolic theme photos, 5 Vayuora fallback brand cards.
+
+## 8. World Desk — Pakistan Reports (`public/images/world/`)
+
+| Story Slug | Image File | License | Credit | Source | Size |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| `pakistan-reko-diq-balochistan-security-2027` | `/images/world/pakistan-reko-diq-balochistan-security-2027.jpg` | `CC BY-SA 4.0` | Crosji | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Winder_River_Balochistan.jpg) | 226 KB |
+| `pakistan-afghanistan-163-strikes-durand-line-2027` | `/images/world/pakistan-afghanistan-163-strikes-durand-line-2027.jpg` | `Public domain` | Jeff Schmaltz, MODIS Land Rapid Response Team at NASA GSFC | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hindu_Kush_satellite_image.jpg) | 538 KB |
+| `pakistan-economy-inflation-kse100-2027` | `/images/world/pakistan-economy-inflation-kse100-2027.jpg` | `CC BY-SA 3.0` | Bilalhassan88 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Karachi_from_above.jpg) | 325 KB |
+| `pakistan-gcc-saudi-fta-deal-2027` | `/images/world/pakistan-gcc-saudi-fta-deal-2027.jpg` | `CC BY-SA 4.0` | Unknown photographer; Saudi Press Agency (SPA) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Riyadh_skyline_illuminated_in_green_for_Saudi_National_Day_(2026).jpg) | 305 KB |
+
+- Note: The 5th requested story (*Pakistan New Year 2027 & petrol*) was not attached or present in `/Users/shankey/Downloads/` and has not been added yet.

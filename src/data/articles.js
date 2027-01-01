@@ -3,6 +3,7 @@
  * Easily replaceable with WordPress REST API (/wp-json/wp/v2/posts?_embed)
  */
 import crimeStories from './crimeStories.json';
+import worldStories from './worldStories.json';
 
 export const BREAKING_TICKER = [
   {
@@ -2241,6 +2242,7 @@ export const ARTICLES = [
     ],
   },
   ...crimeStories,
+  ...worldStories,
 ];
 
 export const WEB_STORIES = [
