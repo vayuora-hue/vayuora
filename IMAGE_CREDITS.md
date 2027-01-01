@@ -77,3 +77,11 @@ All 9 landmark Crime stories from `/Volumes/Data/Blip/Big Crime Article/` use vi
 
 - Temp lock file ignored: `~$11 Mumbai Taj Hotel Blast.docx`.
 - Replaced initial automated mismatches during visual audit: `Indices S&P BSE 500 (2015 to 2020).png` (replaced with real BSE building photo) and US Air Force courtroom photo for `aarushi-hemraj-case` (replaced with Allahabad High Court photo).
+
+## 6. Additional 3 Big Crime & Tragedy Case Studies
+
+| Story Slug | Image File | License | Credit | Source | Size |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| `bundelkhand-crime-history` | `/images/crime/bundelkhand-crime-history.jpg` | `CC BY 3.0` | Biswarup Ganguly | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Water_Well_-_Manikpur_-_Chitrakoot_2014-07-06_7236.JPG) | 438 KB |
+| `burari-deaths-case-2018` | `/images/crime/burari-deaths-case-2018.jpg` | `CC BY-SA 3.0` | Daniel VILLAFRUELA | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Old_Delhi-Kinari_Bazar-1-20131006.jpg) | 278 KB |
+| `bhopal-gas-tragedy-1984` | `/images/crime/bhopal-gas-tragedy-1984.jpg` | `CC BY-SA 2.0` | Bhopal Medical Appeal, Martin Stott | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Union_Carbide_pesticide_factory,_Bhopal,_India,_1985.jpg) | 280 KB |
