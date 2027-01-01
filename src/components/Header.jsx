@@ -58,7 +58,7 @@ export default function Header({ onOpenSearch }) {
             <WidgetErrorBoundary
               fallback={
                 <span className="text-xs font-medium text-gray-600 whitespace-nowrap">
-                  रांची 19°C
+                  मौसम लोड हो रहा है…
                 </span>
               }
             >

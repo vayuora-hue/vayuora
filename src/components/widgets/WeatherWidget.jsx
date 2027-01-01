@@ -10,6 +10,7 @@ import {
   Thermometer,
   ChevronDown,
   LocateFixed,
+  RefreshCw,
 } from 'lucide-react';
 import { WEATHER_CITIES } from '../../data/liveWidgets';
 import { fetchWeatherForCity } from '../../services/liveData';
@@ -65,10 +66,10 @@ export default function WeatherWidget() {
     };
   }, []);
 
-  // Poll Open-Meteo every 10 minutes (pauses when tab is hidden)
-  const { data: weather, loading } = usePolling(
+  // Poll Open-Meteo every 3 minutes (pauses when tab is hidden)
+  const { data: weather, loading, refresh } = usePolling(
     () => fetchWeatherForCity(selected),
-    600000,
+    180000,
     [selected]
   );
 
@@ -101,7 +102,12 @@ export default function WeatherWidget() {
       {/* Compact Top Utility Bar Chip */}
       <button
         type="button"
-        onClick={() => setOpen((v) => !v)}
+        onClick={() => {
+          setOpen((v) => {
+            if (!v) refresh();
+            return !v;
+          });
+        }}
         aria-expanded={open}
         aria-label="मौसम विवरण खोलें"
         className="inline-flex items-center gap-1.5 text-[12px] sm:text-[12.5px] text-gray-700 hover:text-brand-primary transition-colors whitespace-nowrap shrink-0 py-0.5 px-1.5 rounded hover:bg-gray-200/60"
@@ -112,10 +118,10 @@ export default function WeatherWidget() {
           <>
             <WeatherIcon code={weather?.code ?? 0} className="w-3.5 h-3.5 text-amber-500 shrink-0" />
             <span className="font-semibold num-tabular">
-              {weather?.cityName || 'रांची'} {weather?.temp ?? 19}°C
+              {weather?.cityName || 'रांची'} {weather?.temp ?? '--'}°C
             </span>
             <span className="hidden md:inline text-gray-500">
-              • {weather?.condition || 'साफ़ मौसम'}
+              • {weather?.condition || 'अपडेट हो रहा है'}
             </span>
             <ChevronDown
               className={`w-3 h-3 text-gray-400 transition-transform ${open ? 'rotate-180' : ''}`}
@@ -146,9 +152,20 @@ export default function WeatherWidget() {
               </div>
             </div>
             <div className="text-right">
-              <p className="text-2xl font-extrabold text-brand-charcoal leading-none num-tabular">
-                {weather?.temp ?? 19}°C
-              </p>
+              <div className="flex items-center justify-end gap-1.5">
+                <button
+                  type="button"
+                  onClick={refresh}
+                  aria-label="मौसम ताज़ा करें"
+                  title="ताज़ा करें"
+                  className="p-1 rounded-md text-gray-400 hover:text-brand-primary hover:bg-brand-primary-light/60 transition-colors"
+                >
+                  <RefreshCw className={`w-3.5 h-3.5 ${loading ? 'animate-spin' : ''}`} />
+                </button>
+                <p className="text-2xl font-extrabold text-brand-charcoal leading-none num-tabular">
+                  {weather?.temp ?? '--'}°C
+                </p>
+              </div>
               <span
                 className="inline-block text-[10.5px] font-bold px-1.5 py-0.5 rounded mt-1 num-tabular"
                 style={{
@@ -156,7 +173,7 @@ export default function WeatherWidget() {
                   backgroundColor: weather?.aqiBg || '#ECFDF5',
                 }}
               >
-                AQI {weather?.aqi ?? 74} • {weather?.aqiLabel || 'संतोषजनक'}
+                AQI {weather?.aqi ?? '--'} • {weather?.aqiLabel || '—'}
               </span>
             </div>
           </div>
@@ -167,21 +184,21 @@ export default function WeatherWidget() {
               <Thermometer className="w-3.5 h-3.5 text-brand-primary mx-auto mb-0.5" />
               <p className="text-[10.5px] text-gray-500">महसूस</p>
               <p className="text-xs font-extrabold text-gray-900 num-tabular">
-                {weather?.feelsLike ?? 18}°C
+                {weather?.feelsLike ?? '--'}°C
               </p>
             </div>
             <div className="bg-brand-surface rounded-lg p-2">
               <Droplets className="w-3.5 h-3.5 text-blue-600 mx-auto mb-0.5" />
               <p className="text-[10.5px] text-gray-500">नमी</p>
               <p className="text-xs font-extrabold text-gray-900 num-tabular">
-                {weather?.humidity ?? 52}%
+                {weather?.humidity ?? '--'}%
               </p>
             </div>
             <div className="bg-brand-surface rounded-lg p-2">
               <Wind className="w-3.5 h-3.5 text-slate-600 mx-auto mb-0.5" />
               <p className="text-[10.5px] text-gray-500">हवा</p>
               <p className="text-xs font-extrabold text-gray-900 num-tabular">
-                {weather?.windSpeed ?? 9} km/h
+                {weather?.windSpeed ?? '--'} km/h
               </p>
             </div>
           </div>
@@ -226,8 +243,15 @@ export default function WeatherWidget() {
             {locStatus && (
               <p className="text-[11px] text-amber-700 text-center font-medium">{locStatus}</p>
             )}
-            <p className="text-[10px] text-gray-400 text-center">
-              स्रोत: Open-Meteo {weather?.isLive ? '(लाइव)' : '(ऑफ़लाइन फ़ॉलबैक)'}
+            <p className="text-[10px] text-gray-400 text-center flex items-center justify-center gap-1.5 flex-wrap">
+              {weather?.isLive && (
+                <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500" aria-hidden="true" />
+              )}
+              <span>
+                Open-Meteo {weather?.isLive ? 'लाइव' : 'ऑफ़लाइन'}
+                {weather?.updatedAt && weather.isLive ? ` • ${weather.updatedAt}` : ''}
+                {weather?.isAqiLive && weather?.pm25 !== null ? ` • PM2.5: ${weather.pm25}` : ''}
+              </span>
             </p>
           </div>
         </div>

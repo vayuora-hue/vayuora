@@ -18,20 +18,50 @@ const WMO_HINDI_MAP = {
   2: 'आंशिक बादल',
   3: 'घने बादल',
   45: 'हल्की धुंध / कोहरा',
-  48: 'कोहरा',
+  48: 'घना कोहरा',
   51: 'हल्की बूंदाबांदी',
+  53: 'मध्यम बूंदाबांदी',
+  55: 'तेज़ बूंदाबांदी',
+  56: 'ठंडी बूंदाबांदी',
+  57: 'घनी ठंडी बूंदाबांदी',
   61: 'हल्की बारिश',
   63: 'मध्यम बारिश',
   65: 'तेज़ बारिश',
+  66: 'ठंडी बारिश',
+  67: 'तेज़ ठंडी बारिश',
+  71: 'हल्की बर्फबारी',
+  73: 'मध्यम बर्फबारी',
+  75: 'तेज़ बर्फबारी',
+  77: 'बर्फीले कण',
   80: 'बारिश की बौछारें',
+  81: 'तेज़ बौछारें',
+  82: 'मूसलाधार बौछारें',
   95: 'आंधी-तूफ़ान',
+  96: 'ओलावृष्टि व आंधी',
+  99: 'तेज़ ओलावृष्टि व तूफ़ान',
 };
+
+function formatIsoTimeIST(isoStr) {
+  if (typeof isoStr === 'string' && isoStr.includes('T')) {
+    const timePart = isoStr.split('T')[1]?.slice(0, 5);
+    if (timePart) return `${timePart} IST`;
+  }
+  return (
+    new Date().toLocaleTimeString('en-IN', {
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: false,
+      timeZone: 'Asia/Kolkata',
+    }) + ' IST'
+  );
+}
 
 function getAqiBadge(aqiValue) {
   if (aqiValue <= 50) return { label: 'अच्छा', color: '#0D5C34', bg: '#E8F3EC' };
   if (aqiValue <= 100) return { label: 'संतोषजनक', color: '#15803D', bg: '#ECFDF5' };
   if (aqiValue <= 200) return { label: 'मध्यम', color: '#B45309', bg: '#FFFBEB' };
-  return { label: 'खराब', color: '#EA580C', bg: '#FFF7ED' };
+  if (aqiValue <= 300) return { label: 'खराब', color: '#EA580C', bg: '#FFF7ED' };
+  return { label: 'बहुत खराब', color: '#B91C1C', bg: '#FEF2F2' };
 }
 
 /**
@@ -80,17 +110,41 @@ export async function fetchWeatherForCity(cityOrCoords) {
 
   try {
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 5000);
+    const timeoutId = setTimeout(() => controller.abort(), 7000);
 
-    const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&timezone=Asia%2FKolkata`;
-    const res = await fetch(url, { signal: controller.signal });
+    const weatherUrl = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&timezone=Asia%2FKolkata`;
+    const aqiUrl = `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=us_aqi,pm2_5,pm10&timezone=Asia%2FKolkata`;
+
+    const [weatherRes, aqiRes] = await Promise.allSettled([
+      fetch(weatherUrl, { signal: controller.signal, cache: 'no-store' }),
+      fetch(aqiUrl, { signal: controller.signal, cache: 'no-store' }),
+    ]);
     clearTimeout(timeoutId);
 
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const json = await res.json();
+    if (weatherRes.status !== 'fulfilled' || !weatherRes.value.ok) {
+      throw new Error('Weather API unavailable');
+    }
+    const json = await weatherRes.value.json();
     const cur = json.current || {};
 
-    const aqiValue = fallbackMock.aqi;
+    let aqiValue = fallbackMock.aqi;
+    let isAqiLive = false;
+    let pm25 = null;
+    if (aqiRes.status === 'fulfilled' && aqiRes.value.ok) {
+      try {
+        const aqiJson = await aqiRes.value.json();
+        const aqiCur = aqiJson.current || {};
+        if (typeof aqiCur.us_aqi === 'number' && Number.isFinite(aqiCur.us_aqi)) {
+          aqiValue = Math.round(aqiCur.us_aqi);
+          isAqiLive = true;
+        }
+        if (typeof aqiCur.pm2_5 === 'number' && Number.isFinite(aqiCur.pm2_5)) {
+          pm25 = Math.round(aqiCur.pm2_5);
+        }
+      } catch {
+        // fallback to indicative AQI if AQI parse fails
+      }
+    }
     const aqiMeta = getAqiBadge(aqiValue);
 
     return {
@@ -103,9 +157,12 @@ export async function fetchWeatherForCity(cityOrCoords) {
       code: cur.weather_code ?? fallbackMock.code,
       condition: WMO_HINDI_MAP[cur.weather_code] || fallbackMock.condition,
       aqi: aqiValue,
+      pm25,
+      isAqiLive,
       aqiLabel: aqiMeta.label,
       aqiColor: aqiMeta.color,
       aqiBg: aqiMeta.bg,
+      updatedAt: formatIsoTimeIST(cur.time),
       isLive: true,
     };
   } catch {
@@ -114,8 +171,11 @@ export async function fetchWeatherForCity(cityOrCoords) {
       cityName: displayName,
       cityId: matchedCity ? matchedCity.id : 'ranchi',
       ...fallbackMock,
+      pm25: null,
+      isAqiLive: false,
       aqiColor: aqiMeta.color,
       aqiBg: aqiMeta.bg,
+      updatedAt: 'ऑफ़लाइन',
       isLive: false,
     };
   }

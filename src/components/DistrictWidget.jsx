@@ -4,12 +4,19 @@ import { ChevronDown, MapPin, ShieldCheck, Clock, ArrowRight } from 'lucide-reac
 import { JHARKHAND_DISTRICTS } from '../data/categories';
 import { CONSTITUENCIES, HOMEPAGE_AC_HIGHLIGHTS, PARTY_META } from '../data/constituencies';
 import { ARTICLES } from '../data/articles';
+import { fetchWeatherForCity } from '../services/liveData';
+import { usePolling } from '../hooks/usePolling';
 
 export default function DistrictWidget() {
   const [selectedDistrict, setSelectedDistrict] = useState('ranchi');
   const navigate = useNavigate();
 
   const districtObj = JHARKHAND_DISTRICTS.find((d) => d.id === selectedDistrict);
+  const { data: liveDistrictWeather } = usePolling(
+    () => fetchWeatherForCity(selectedDistrict),
+    180000,
+    [selectedDistrict]
+  );
   const districtArticles = ARTICLES.filter((a) => a.district === selectedDistrict).slice(0, 2);
 
   const highlightCards = HOMEPAGE_AC_HIGHLIGHTS.map((code) =>
@@ -130,9 +137,9 @@ export default function DistrictWidget() {
       {districtObj && (
         <div className="mt-4 pt-3.5 border-t border-dashed border-gray-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2 min-w-0">
-            <span className="inline-flex items-center gap-1.5 text-[12.5px] font-bold text-brand-primary bg-brand-primary-light px-2.5 py-1 rounded-md shrink-0">
+            <span className="inline-flex items-center gap-1.5 text-[12.5px] font-bold text-brand-primary bg-brand-primary-light px-2.5 py-1 rounded-md shrink-0 num-tabular">
               <MapPin className="w-3.5 h-3.5" />
-              {districtObj.name} ({districtObj.temp})
+              {districtObj.name} ({liveDistrictWeather ? `${liveDistrictWeather.temp}°C` : '—'})
             </span>
             <div className="flex flex-col sm:flex-row sm:items-center gap-x-4 gap-y-1.5 min-w-0">
               {districtArticles.map((art) => (
